@@ -1,0 +1,11 @@
+customer_id,gender,age,category,purchase_amount,shipping_type,subscription_status,discount_applied,rating,previous_purchases
+C001,Male,28,Electronics,1200.50,Express,Yes,No,4.5,12
+C002,Female,34,Clothing,350.20,Standard,No,Yes,4.0,5
+C003,Male,45,Home,800.00,Standard,Yes,No,3.8,2
+C004,Female,22,Electronics,950.00,Next Day,No,No,5.0,20
+C005,Male,31,Clothing,120.00,Standard,Yes,Yes,3.2,0
+C006,Female,55,Electronics,2100.00,Express,Yes,No,4.8,15
+C007,Male,19,Clothing,45.00,Standard,No,Yes,2.5,1
+C008,Female,29,Home,340.00,Next Day,No,No,4.2,6
+C009,Male,42,Electronics,50.00,Standard,Yes,Yes,3.9,4
+C010,Female,38,Clothing,210.00,Express,Yes,No,4.6,8

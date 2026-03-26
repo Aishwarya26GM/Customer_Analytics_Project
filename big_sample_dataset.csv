@@ -1,0 +1,2501 @@
+customer_id,gender,age,category,purchase_amount,shipping_type,subscription_status,discount_applied,rating,previous_purchases
+C0001,Female,59,Clothing,158.12,Standard,No,Yes,3.0,0
+C0002,Male,20,Home,421.96,Express,Yes,No,3.6,5
+C0003,Male,42,Clothing,200.11,Standard,No,No,4.4,10
+C0004,Male,40,Beauty,707.93,Express,Yes,No,3.7,44
+C0005,Male,31,Home,194.68,Next Day,Yes,No,4.7,23
+C0006,Female,49,Home,1055.75,Express,Yes,No,4.7,19
+C0007,Non-binary,26,Beauty,1105.88,Standard,Yes,No,3.7,18
+C0008,Male,43,Electronics,2545.15,Next Day,Yes,No,4.0,14
+C0009,Non-binary,44,Electronics,931.03,Standard,No,Yes,2.1,9
+C0010,Female,45,Books,980.02,Next Day,Yes,No,3.9,26
+C0011,Female,50,Clothing,129.78,Standard,Yes,Yes,4.6,48
+C0012,Male,20,Electronics,2327.36,Standard,No,Yes,4.0,3
+C0013,Female,35,Clothing,406.81,Express,Yes,No,4.9,9
+C0014,Male,29,Clothing,386.68,Standard,No,Yes,3.0,6
+C0015,Male,55,Beauty,692.71,Next Day,Yes,No,4.1,30
+C0016,Male,22,Sports,595.15,Standard,No,Yes,2.6,9
+C0017,Female,21,Electronics,2199.65,Next Day,No,Yes,4.3,3
+C0018,Female,45,Electronics,2364.95,Standard,No,Yes,1.9,0
+C0019,Female,25,Electronics,1828.21,Standard,No,Yes,1.7,6
+C0020,Female,35,Electronics,394.3,Standard,No,Yes,2.7,3
+C0021,Female,23,Books,265.55,Standard,No,Yes,1.6,2
+C0022,Female,45,Clothing,431.85,Express,No,Yes,2.2,1
+C0023,Male,58,Clothing,415.53,Standard,No,Yes,3.5,5
+C0024,Male,21,Electronics,240.82,Standard,No,Yes,3.1,6
+C0025,Female,52,Home,875.13,Express,No,No,3.9,0
+C0026,Male,18,Clothing,413.02,Express,No,Yes,2.7,1
+C0027,Female,19,Electronics,1489.0,Express,No,Yes,4.0,6
+C0028,Male,35,Home,227.22,Express,No,No,2.8,5
+C0029,Female,42,Electronics,2687.97,Standard,No,Yes,1.3,9
+C0030,Male,27,Home,763.77,Standard,No,Yes,2.5,10
+C0031,Male,44,Home,1051.33,Express,Yes,No,3.6,29
+C0032,Male,37,Electronics,3268.25,Standard,No,Yes,1.4,10
+C0033,Female,28,Sports,562.97,Standard,No,Yes,3.6,7
+C0034,Female,43,Home,1136.47,Express,Yes,No,4.4,33
+C0035,Female,53,Clothing,253.27,Express,No,Yes,1.6,3
+C0036,Female,30,Electronics,134.66,Standard,No,Yes,4.4,8
+C0037,Female,24,Electronics,627.37,Express,No,Yes,2.8,6
+C0038,Male,46,Books,682.88,Express,No,No,2.9,7
+C0039,Male,33,Sports,1134.95,Standard,Yes,No,3.8,14
+C0040,Male,30,Electronics,2051.48,Express,No,No,4.2,2
+C0041,Male,19,Clothing,87.18,Next Day,No,Yes,3.1,1
+C0042,Female,43,Electronics,2385.61,Standard,No,Yes,3.5,3
+C0043,Male,43,Electronics,1093.68,Express,Yes,No,4.4,39
+C0044,Female,44,Home,831.52,Standard,No,Yes,2.4,6
+C0045,Male,68,Home,808.61,Express,No,Yes,3.3,10
+C0046,Female,29,Electronics,2405.49,Express,Yes,No,4.1,23
+C0047,Female,33,Clothing,135.24,Standard,No,No,1.4,10
+C0048,Female,18,Home,1031.7,Express,No,Yes,3.7,7
+C0049,Prefer not to say,37,Clothing,100.0,Standard,No,Yes,2.6,2
+C0050,Female,67,Beauty,491.38,Express,No,No,2.8,10
+C0051,Female,28,Electronics,3091.61,Express,Yes,No,4.0,12
+C0052,Female,48,Clothing,385.45,Standard,Yes,No,4.9,12
+C0053,Female,34,Beauty,463.17,Next Day,Yes,No,4.4,16
+C0054,Non-binary,24,Clothing,42.23,Next Day,Yes,No,4.0,33
+C0055,Female,26,Books,794.04,Express,Yes,No,3.9,34
+C0056,Female,33,Books,411.5,Express,Yes,No,4.0,20
+C0057,Female,16,Clothing,75.33,Express,Yes,No,4.3,34
+C0058,Female,36,Electronics,1894.48,Next Day,No,Yes,2.5,9
+C0059,Male,27,Home,585.86,Next Day,Yes,No,3.6,32
+C0060,Female,59,Clothing,380.81,Express,No,Yes,1.5,0
+C0061,Female,44,Clothing,469.18,Standard,Yes,Yes,5.0,18
+C0062,Male,50,Beauty,245.15,Standard,Yes,No,4.4,35
+C0063,Female,61,Beauty,57.24,Express,Yes,No,4.7,27
+C0064,Female,27,Electronics,1050.2,Express,Yes,Yes,4.7,11
+C0065,Male,19,Electronics,848.83,Express,No,Yes,1.3,7
+C0066,Female,16,Clothing,63.52,Standard,No,No,4.0,1
+C0067,Male,28,Clothing,338.83,Standard,No,Yes,2.2,3
+C0068,Female,33,Electronics,2783.15,Standard,No,Yes,3.4,10
+C0069,Male,41,Sports,1173.53,Next Day,Yes,No,3.7,47
+C0070,Male,18,Clothing,321.88,Next Day,Yes,No,4.5,11
+C0071,Female,38,Electronics,2706.41,Express,No,No,3.9,6
+C0072,Male,18,Electronics,2214.71,Express,No,No,1.5,0
+C0073,Male,43,Electronics,3007.9,Express,No,Yes,2.9,7
+C0074,Male,53,Home,276.16,Express,No,Yes,4.4,6
+C0075,Male,61,Beauty,958.84,Next Day,Yes,No,4.8,38
+C0076,Female,40,Electronics,3286.54,Standard,No,Yes,2.7,3
+C0077,Female,24,Home,1033.5,Next Day,Yes,No,4.7,11
+C0078,Female,29,Home,1170.14,Standard,No,Yes,2.3,4
+C0079,Male,36,Electronics,1194.72,Express,Yes,No,3.6,26
+C0080,Male,21,Beauty,393.6,Standard,No,No,4.5,1
+C0081,Female,20,Clothing,90.25,Standard,No,Yes,2.9,0
+C0082,Female,33,Clothing,294.63,Standard,No,Yes,2.9,10
+C0083,Male,23,Electronics,3176.12,Next Day,Yes,No,3.9,44
+C0084,Female,32,Books,950.33,Express,No,Yes,1.4,8
+C0085,Male,44,Electronics,2773.74,Next Day,No,Yes,2.8,1
+C0086,Female,35,Electronics,2664.23,Express,Yes,No,3.7,42
+C0087,Female,17,Clothing,211.87,Express,No,Yes,2.6,3
+C0088,Female,43,Electronics,433.9,Standard,No,Yes,1.6,1
+C0089,Male,36,Electronics,1116.78,Express,Yes,No,3.5,18
+C0090,Male,48,Clothing,101.55,Express,Yes,No,3.6,36
+C0091,Male,35,Home,1097.71,Express,No,Yes,4.2,5
+C0092,Female,56,Books,1092.3,Standard,No,Yes,1.1,5
+C0093,Female,32,Clothing,66.64,Next Day,No,Yes,3.6,0
+C0094,Female,37,Books,287.08,Standard,No,No,2.9,10
+C0095,Female,29,Clothing,100.84,Standard,No,No,3.4,0
+C0096,Female,33,Home,1153.21,Express,Yes,No,3.8,38
+C0097,Male,32,Home,310.32,Express,Yes,No,4.9,41
+C0098,Female,67,Home,748.07,Standard,Yes,No,4.7,31
+C0099,Female,27,Electronics,191.8,Express,Yes,No,3.8,18
+C0100,Female,33,Electronics,135.85,Standard,No,Yes,3.1,9
+C0101,Female,33,Electronics,1613.95,Standard,No,Yes,1.4,2
+C0102,Male,50,Clothing,109.76,Express,No,Yes,1.2,1
+C0103,Female,61,Sports,407.55,Express,No,Yes,3.3,2
+C0104,Male,28,Clothing,43.81,Express,Yes,No,4.0,19
+C0105,Female,19,Electronics,1225.39,Next Day,Yes,No,3.5,43
+C0106,Female,25,Clothing,458.51,Standard,No,No,2.3,6
+C0107,Male,35,Clothing,274.87,Express,No,Yes,2.5,8
+C0108,Female,48,Books,768.34,Standard,No,No,2.2,1
+C0109,Male,28,Electronics,272.0,Standard,No,Yes,4.2,10
+C0110,Male,66,Beauty,521.74,Standard,No,Yes,2.9,3
+C0111,Female,55,Beauty,1095.3,Standard,No,No,3.9,5
+C0112,Female,26,Electronics,2868.28,Standard,No,Yes,4.2,6
+C0113,Male,48,Beauty,1136.15,Standard,No,No,2.3,4
+C0114,Female,51,Sports,856.28,Standard,No,Yes,1.6,6
+C0115,Female,21,Home,539.3,Standard,No,No,1.9,3
+C0116,Female,40,Home,736.69,Standard,No,Yes,2.5,2
+C0117,Female,37,Clothing,221.66,Standard,No,Yes,1.8,6
+C0118,Female,56,Books,822.97,Standard,No,Yes,1.6,2
+C0119,Female,42,Clothing,131.31,Standard,No,No,2.9,2
+C0120,Female,29,Home,1044.74,Standard,No,Yes,1.4,7
+C0121,Female,27,Electronics,2990.99,Express,No,Yes,2.0,2
+C0122,Male,29,Electronics,1226.99,Standard,No,Yes,3.7,2
+C0123,Female,35,Clothing,74.09,Next Day,Yes,No,4.0,43
+C0124,Male,44,Clothing,278.42,Express,No,Yes,4.5,3
+C0125,Male,59,Clothing,481.19,Standard,No,Yes,3.8,4
+C0126,Male,37,Electronics,1990.22,Standard,No,Yes,3.5,6
+C0127,Male,20,Clothing,177.98,Next Day,No,Yes,2.6,9
+C0128,Female,23,Clothing,225.21,Express,No,Yes,3.9,6
+C0129,Female,41,Books,766.28,Standard,No,Yes,4.1,5
+C0130,Male,70,Home,341.64,Express,Yes,No,3.5,38
+C0131,Female,26,Home,14.6,Standard,No,Yes,2.3,4
+C0132,Female,25,Home,797.98,Standard,No,Yes,1.6,3
+C0133,Male,24,Books,101.27,Standard,No,No,1.9,1
+C0134,Female,33,Clothing,188.1,Express,Yes,No,4.3,38
+C0135,Male,34,Electronics,1885.41,Standard,No,Yes,3.1,5
+C0136,Male,23,Beauty,979.43,Standard,No,No,3.7,7
+C0137,Male,19,Electronics,1596.61,Standard,No,Yes,1.1,1
+C0138,Male,38,Clothing,406.4,Express,Yes,No,4.9,13
+C0139,Female,19,Electronics,110.89,Standard,No,No,3.9,5
+C0140,Female,47,Home,610.15,Next Day,Yes,No,4.4,24
+C0141,Male,24,Beauty,623.18,Standard,No,No,4.1,2
+C0142,Male,29,Clothing,460.17,Standard,No,Yes,3.9,10
+C0143,Female,55,Clothing,269.48,Standard,No,Yes,1.4,10
+C0144,Female,38,Home,707.93,Next Day,Yes,No,4.7,33
+C0145,Female,50,Sports,134.45,Express,No,Yes,2.0,1
+C0146,Male,65,Sports,18.26,Standard,No,Yes,1.3,9
+C0147,Female,48,Books,76.43,Standard,No,Yes,2.7,1
+C0148,Female,23,Clothing,397.92,Standard,No,No,1.5,9
+C0149,Male,48,Clothing,277.28,Express,Yes,No,3.9,41
+C0150,Male,35,Sports,720.55,Standard,No,Yes,1.3,5
+C0151,Male,59,Home,79.19,Next Day,Yes,No,4.5,25
+C0152,Female,26,Electronics,1677.97,Express,Yes,No,3.6,47
+C0153,Female,49,Clothing,388.12,Standard,No,No,2.2,8
+C0154,Female,34,Clothing,162.84,Express,No,Yes,4.3,1
+C0155,Male,16,Clothing,400.63,Standard,No,No,1.7,10
+C0156,Female,27,Electronics,3054.08,Express,No,Yes,1.7,5
+C0157,Female,24,Beauty,158.02,Standard,No,No,2.0,3
+C0158,Male,43,Clothing,418.6,Standard,No,Yes,2.1,2
+C0159,Male,50,Sports,662.98,Next Day,Yes,No,3.6,44
+C0160,Male,46,Clothing,115.14,Next Day,Yes,Yes,3.9,30
+C0161,Female,29,Electronics,2584.99,Next Day,Yes,Yes,3.8,17
+C0162,Female,32,Clothing,482.98,Express,No,Yes,1.7,3
+C0163,Female,34,Clothing,351.04,Standard,No,No,2.8,9
+C0164,Male,19,Clothing,172.98,Express,Yes,No,4.8,48
+C0165,Male,60,Sports,64.49,Express,No,No,4.2,0
+C0166,Female,27,Clothing,335.41,Standard,No,Yes,4.5,0
+C0167,Female,59,Home,1021.71,Standard,No,Yes,3.2,6
+C0168,Male,43,Clothing,399.08,Standard,No,Yes,4.1,1
+C0169,Female,26,Home,958.26,Express,Yes,No,3.6,26
+C0170,Male,24,Home,308.87,Standard,No,Yes,4.1,10
+C0171,Female,19,Electronics,1702.34,Express,No,Yes,3.4,2
+C0172,Male,18,Clothing,367.26,Standard,No,No,1.5,9
+C0173,Male,34,Electronics,1786.56,Standard,No,Yes,1.3,0
+C0174,Prefer not to say,52,Beauty,1137.04,Next Day,Yes,No,3.7,24
+C0175,Male,49,Sports,776.4,Express,No,Yes,4.0,2
+C0176,Prefer not to say,41,Electronics,619.47,Standard,No,Yes,2.7,9
+C0177,Female,30,Electronics,953.24,Express,No,Yes,4.1,9
+C0178,Male,23,Clothing,288.86,Standard,No,No,1.2,4
+C0179,Female,55,Beauty,254.8,Next Day,Yes,No,3.7,45
+C0180,Male,57,Clothing,177.51,Next Day,Yes,No,3.5,42
+C0181,Female,44,Electronics,2355.91,Express,No,Yes,4.3,7
+C0182,Female,44,Beauty,351.58,Next Day,Yes,No,3.7,47
+C0183,Male,42,Electronics,343.71,Standard,No,Yes,2.4,3
+C0184,Male,32,Electronics,2504.23,Next Day,Yes,No,4.9,39
+C0185,Male,35,Electronics,656.31,Express,No,No,4.1,2
+C0186,Female,48,Clothing,181.19,Standard,No,Yes,3.0,3
+C0187,Female,26,Beauty,433.69,Express,No,Yes,1.4,8
+C0188,Female,54,Home,851.71,Next Day,No,Yes,2.9,0
+C0189,Non-binary,22,Sports,631.82,Express,No,Yes,3.7,5
+C0190,Female,21,Electronics,125.8,Next Day,Yes,No,4.8,42
+C0191,Male,32,Electronics,2427.05,Express,Yes,No,3.7,18
+C0192,Female,62,Home,726.95,Standard,No,No,3.3,0
+C0193,Male,37,Beauty,259.34,Next Day,Yes,No,3.6,47
+C0194,Male,20,Electronics,1657.33,Standard,No,Yes,2.5,2
+C0195,Female,49,Clothing,291.12,Standard,No,No,2.3,3
+C0196,Female,22,Electronics,3475.54,Standard,No,Yes,3.0,9
+C0197,Male,36,Electronics,2603.08,Standard,No,Yes,4.3,2
+C0198,Male,58,Clothing,414.46,Express,No,Yes,2.7,0
+C0199,Male,42,Electronics,2721.48,Express,Yes,No,3.6,47
+C0200,Male,39,Clothing,40.29,Standard,No,Yes,3.1,8
+C0201,Male,27,Sports,197.12,Next Day,Yes,No,4.1,50
+C0202,Female,22,Electronics,441.6,Next Day,Yes,No,4.5,45
+C0203,Female,45,Clothing,396.46,Standard,No,Yes,2.0,9
+C0204,Non-binary,19,Electronics,2804.56,Express,Yes,No,4.7,18
+C0205,Male,21,Books,121.8,Next Day,No,Yes,3.6,6
+C0206,Female,44,Electronics,246.38,Express,No,Yes,3.0,2
+C0207,Male,26,Electronics,1449.86,Standard,No,Yes,2.7,1
+C0208,Male,57,Home,213.51,Express,No,Yes,1.6,9
+C0209,Male,24,Books,26.55,Express,Yes,No,3.9,16
+C0210,Male,25,Electronics,2814.83,Standard,No,Yes,2.4,9
+C0211,Male,42,Beauty,833.84,Standard,No,Yes,4.5,3
+C0212,Male,69,Sports,535.76,Next Day,Yes,No,4.6,34
+C0213,Female,38,Electronics,134.53,Next Day,No,Yes,1.7,1
+C0214,Non-binary,22,Beauty,126.68,Express,No,Yes,2.5,1
+C0215,Prefer not to say,40,Clothing,42.69,Next Day,No,Yes,3.3,4
+C0216,Female,33,Clothing,442.97,Standard,No,Yes,1.4,5
+C0217,Male,55,Sports,293.23,Express,Yes,No,4.1,32
+C0218,Male,22,Sports,453.62,Standard,No,Yes,3.4,5
+C0219,Female,18,Electronics,2040.55,Next Day,No,Yes,3.9,3
+C0220,Female,64,Beauty,397.02,Express,Yes,No,4.3,44
+C0221,Male,35,Electronics,2087.79,Express,Yes,No,3.6,5
+C0222,Female,40,Electronics,318.47,Standard,No,Yes,1.9,7
+C0223,Female,39,Clothing,179.82,Next Day,Yes,No,4.3,12
+C0224,Male,64,Books,856.25,Express,Yes,No,4.4,31
+C0225,Female,52,Books,50.89,Express,Yes,No,4.8,41
+C0226,Male,48,Clothing,155.42,Next Day,Yes,Yes,3.9,42
+C0227,Male,18,Clothing,469.54,Standard,No,No,2.9,7
+C0228,Male,43,Electronics,605.25,Next Day,Yes,No,3.7,26
+C0229,Female,44,Clothing,87.79,Express,No,Yes,3.8,0
+C0230,Prefer not to say,34,Clothing,20.41,Express,No,Yes,3.0,5
+C0231,Male,34,Electronics,835.79,Next Day,Yes,No,4.4,16
+C0232,Male,45,Clothing,184.78,Standard,No,No,4.4,4
+C0233,Male,47,Clothing,204.82,Standard,No,Yes,3.7,10
+C0234,Male,42,Sports,506.83,Next Day,Yes,No,4.2,18
+C0235,Prefer not to say,33,Beauty,629.39,Express,No,Yes,1.7,6
+C0236,Female,66,Sports,1007.62,Standard,No,Yes,1.0,2
+C0237,Female,23,Electronics,2475.23,Standard,No,Yes,1.7,9
+C0238,Male,41,Clothing,492.29,Express,Yes,No,4.9,21
+C0239,Female,39,Sports,721.74,Express,No,Yes,1.8,1
+C0240,Male,37,Electronics,1820.12,Standard,No,No,2.0,2
+C0241,Male,30,Home,1114.64,Standard,No,Yes,2.7,1
+C0242,Female,64,Beauty,955.72,Standard,No,Yes,2.1,3
+C0243,Male,23,Books,455.03,Next Day,Yes,No,4.4,42
+C0244,Male,18,Electronics,2821.69,Next Day,Yes,No,4.3,25
+C0245,Female,42,Electronics,2496.28,Standard,No,Yes,1.3,1
+C0246,Female,37,Electronics,1466.87,Next Day,Yes,No,3.6,49
+C0247,Male,18,Electronics,2980.87,Express,No,Yes,2.7,0
+C0248,Male,48,Clothing,378.58,Express,Yes,No,4.6,35
+C0249,Female,43,Electronics,1121.48,Standard,No,Yes,4.4,0
+C0250,Male,57,Sports,833.44,Standard,No,Yes,4.2,9
+C0251,Male,26,Books,928.97,Standard,Yes,No,5.0,29
+C0252,Male,17,Clothing,46.34,Standard,No,No,1.4,8
+C0253,Female,60,Beauty,829.66,Express,Yes,No,3.9,34
+C0254,Female,44,Sports,1026.77,Standard,No,Yes,4.3,0
+C0255,Female,41,Electronics,3200.45,Next Day,Yes,No,4.2,41
+C0256,Female,33,Books,1169.29,Standard,No,Yes,2.3,6
+C0257,Male,59,Clothing,89.75,Standard,No,Yes,3.9,3
+C0258,Male,20,Clothing,358.01,Standard,No,Yes,1.1,1
+C0259,Female,28,Electronics,3316.34,Next Day,Yes,No,3.8,7
+C0260,Male,54,Clothing,271.13,Standard,No,Yes,4.1,1
+C0261,Male,37,Beauty,951.65,Standard,No,Yes,4.1,5
+C0262,Female,51,Books,308.36,Express,Yes,No,4.4,12
+C0263,Male,19,Home,340.92,Express,Yes,Yes,4.4,20
+C0264,Male,38,Electronics,1896.59,Next Day,Yes,No,4.8,48
+C0265,Female,42,Electronics,123.37,Standard,No,No,3.9,7
+C0266,Male,45,Electronics,2765.02,Standard,No,No,4.5,6
+C0267,Female,22,Electronics,247.66,Standard,No,No,4.3,7
+C0268,Female,29,Books,695.01,Next Day,Yes,No,4.6,14
+C0269,Prefer not to say,47,Beauty,87.1,Standard,No,Yes,3.3,4
+C0270,Male,22,Sports,350.45,Express,No,No,2.4,3
+C0271,Female,17,Clothing,183.2,Express,Yes,No,4.3,41
+C0272,Male,27,Electronics,836.25,Standard,No,Yes,2.3,0
+C0273,Female,64,Home,1185.87,Standard,Yes,No,4.9,36
+C0274,Male,60,Clothing,242.01,Standard,Yes,No,4.3,30
+C0275,Male,65,Books,773.76,Express,No,Yes,1.7,1
+C0276,Male,49,Beauty,230.21,Standard,No,No,3.1,9
+C0277,Female,66,Beauty,310.58,Express,Yes,No,4.5,42
+C0278,Female,18,Electronics,560.49,Express,No,Yes,2.4,1
+C0279,Female,28,Electronics,1912.87,Standard,No,Yes,2.6,5
+C0280,Male,26,Home,449.69,Next Day,Yes,No,3.8,10
+C0281,Female,27,Electronics,2566.26,Express,No,Yes,2.3,3
+C0282,Female,23,Electronics,259.08,Next Day,Yes,No,4.4,50
+C0283,Non-binary,33,Sports,245.04,Express,Yes,No,3.5,48
+C0284,Male,32,Electronics,1476.07,Standard,Yes,No,3.6,20
+C0285,Male,43,Sports,717.22,Next Day,Yes,Yes,3.9,19
+C0286,Female,62,Beauty,270.91,Express,Yes,Yes,4.6,23
+C0287,Male,32,Electronics,856.69,Standard,No,Yes,2.4,7
+C0288,Male,53,Home,980.54,Standard,No,Yes,2.0,1
+C0289,Female,61,Home,913.77,Express,Yes,No,3.7,44
+C0290,Female,41,Electronics,2619.15,Express,Yes,No,4.8,47
+C0291,Female,51,Books,1105.24,Standard,No,No,2.3,8
+C0292,Male,46,Clothing,229.68,Next Day,Yes,No,3.9,29
+C0293,Female,29,Electronics,1459.0,Standard,No,Yes,1.7,2
+C0294,Female,42,Books,367.39,Standard,No,Yes,3.1,5
+C0295,Male,36,Home,1112.49,Standard,No,No,2.6,4
+C0296,Female,36,Books,677.31,Standard,Yes,No,3.9,21
+C0297,Male,39,Clothing,143.53,Next Day,Yes,No,3.9,8
+C0298,Female,32,Books,263.16,Next Day,Yes,No,4.2,32
+C0299,Male,27,Clothing,190.27,Next Day,Yes,No,3.8,27
+C0300,Male,62,Sports,897.42,Standard,No,Yes,1.4,2
+C0301,Female,18,Home,1020.17,Express,Yes,No,3.7,16
+C0302,Female,23,Clothing,174.05,Standard,No,Yes,4.5,5
+C0303,Male,26,Books,671.58,Standard,No,Yes,4.1,4
+C0304,Male,43,Electronics,1056.93,Standard,No,No,2.0,4
+C0305,Male,67,Sports,357.14,Express,Yes,No,4.0,9
+C0306,Male,28,Electronics,2215.32,Express,No,No,4.0,2
+C0307,Male,19,Home,874.67,Express,Yes,No,3.8,23
+C0308,Female,34,Clothing,406.36,Standard,No,No,4.2,1
+C0309,Female,19,Electronics,2827.01,Express,No,Yes,3.1,2
+C0310,Non-binary,49,Clothing,62.16,Standard,No,Yes,2.8,8
+C0311,Male,57,Home,523.66,Standard,No,Yes,2.0,7
+C0312,Male,58,Home,199.54,Standard,No,No,2.7,0
+C0313,Male,27,Electronics,1440.94,Standard,No,Yes,1.1,3
+C0314,Female,43,Electronics,189.77,Next Day,Yes,No,4.9,20
+C0315,Male,33,Electronics,3015.68,Standard,No,Yes,4.3,10
+C0316,Female,39,Home,578.53,Standard,No,Yes,2.2,0
+C0317,Female,34,Clothing,90.9,Next Day,Yes,No,4.1,14
+C0318,Male,69,Books,836.97,Express,Yes,No,4.1,42
+C0319,Female,58,Home,1039.12,Express,No,No,4.3,8
+C0320,Female,16,Clothing,471.69,Next Day,Yes,No,4.9,11
+C0321,Female,32,Electronics,3269.52,Standard,No,Yes,2.7,5
+C0322,Male,59,Clothing,410.34,Standard,No,Yes,2.2,5
+C0323,Female,28,Electronics,879.07,Standard,No,Yes,1.9,0
+C0324,Male,27,Clothing,35.59,Express,Yes,No,4.7,17
+C0325,Male,40,Home,561.67,Standard,No,No,1.8,10
+C0326,Male,38,Home,807.68,Next Day,Yes,No,4.5,5
+C0327,Female,48,Home,503.54,Standard,No,Yes,3.6,1
+C0328,Female,31,Electronics,3151.38,Standard,No,No,4.1,0
+C0329,Male,36,Electronics,1706.61,Standard,No,Yes,1.6,3
+C0330,Male,34,Electronics,2743.2,Standard,No,Yes,3.6,0
+C0331,Male,60,Clothing,85.15,Standard,Yes,No,4.6,39
+C0332,Female,17,Clothing,201.76,Next Day,Yes,No,4.1,38
+C0333,Female,36,Electronics,2664.46,Standard,No,Yes,2.2,9
+C0334,Male,42,Electronics,3402.71,Express,No,No,3.8,0
+C0335,Female,35,Electronics,3348.02,Next Day,Yes,Yes,3.9,10
+C0336,Male,50,Clothing,192.96,Express,Yes,No,5.0,7
+C0337,Male,45,Electronics,1667.9,Standard,No,No,1.6,6
+C0338,Female,64,Sports,603.73,Next Day,No,No,3.2,1
+C0339,Male,49,Sports,1174.45,Express,No,Yes,3.5,5
+C0340,Male,60,Home,866.78,Standard,No,Yes,2.8,3
+C0341,Female,44,Electronics,3261.52,Next Day,Yes,No,4.5,30
+C0342,Female,34,Electronics,1932.4,Next Day,Yes,No,4.8,25
+C0343,Male,43,Clothing,420.42,Standard,No,Yes,1.8,5
+C0344,Female,55,Sports,160.51,Standard,No,No,3.7,5
+C0345,Male,18,Electronics,2879.06,Next Day,Yes,No,4.5,43
+C0346,Female,27,Clothing,54.95,Standard,No,Yes,1.1,1
+C0347,Male,66,Home,1148.73,Express,No,No,2.9,5
+C0348,Male,27,Electronics,788.28,Standard,No,Yes,3.1,4
+C0349,Male,63,Books,347.08,Standard,No,Yes,2.0,3
+C0350,Male,31,Clothing,176.44,Standard,No,Yes,4.1,9
+C0351,Female,50,Sports,906.19,Next Day,Yes,No,3.6,16
+C0352,Female,36,Electronics,2384.96,Standard,No,Yes,2.4,0
+C0353,Female,37,Home,1021.8,Standard,No,Yes,3.5,9
+C0354,Female,24,Home,825.44,Express,No,Yes,3.4,0
+C0355,Male,53,Clothing,160.51,Standard,No,No,2.2,9
+C0356,Male,24,Home,769.52,Express,No,No,4.3,8
+C0357,Female,52,Clothing,229.94,Standard,No,No,3.1,8
+C0358,Female,16,Clothing,299.48,Express,Yes,No,3.9,11
+C0359,Male,20,Electronics,939.83,Next Day,Yes,Yes,3.7,15
+C0360,Male,36,Books,500.31,Standard,No,Yes,2.6,4
+C0361,Male,60,Home,125.1,Express,No,Yes,4.0,1
+C0362,Female,57,Sports,136.69,Standard,No,No,1.6,2
+C0363,Female,42,Electronics,320.18,Express,No,No,1.9,5
+C0364,Female,20,Sports,707.99,Express,Yes,No,3.8,21
+C0365,Male,32,Home,604.31,Express,No,Yes,4.4,2
+C0366,Male,44,Electronics,127.35,Standard,No,Yes,3.4,3
+C0367,Female,44,Electronics,3114.15,Standard,No,Yes,3.0,7
+C0368,Male,51,Beauty,359.92,Express,Yes,No,4.0,9
+C0369,Female,21,Home,1190.37,Standard,No,No,3.2,5
+C0370,Male,44,Clothing,82.07,Express,Yes,No,5.0,30
+C0371,Male,50,Clothing,81.58,Next Day,Yes,Yes,4.7,9
+C0372,Female,31,Home,819.7,Next Day,Yes,No,4.9,47
+C0373,Female,39,Electronics,3221.2,Next Day,Yes,No,4.5,22
+C0374,Female,25,Clothing,96.83,Standard,Yes,No,3.8,7
+C0375,Male,46,Clothing,177.16,Standard,No,Yes,4.1,7
+C0376,Female,54,Home,507.32,Standard,No,Yes,2.6,1
+C0377,Male,50,Home,786.63,Express,Yes,No,4.4,25
+C0378,Male,41,Books,1093.38,Standard,Yes,No,4.2,19
+C0379,Female,30,Beauty,354.71,Next Day,Yes,No,4.5,42
+C0380,Female,25,Electronics,1038.41,Standard,No,Yes,1.1,0
+C0381,Male,51,Home,421.33,Standard,No,No,3.4,7
+C0382,Female,40,Beauty,85.65,Standard,No,Yes,3.2,0
+C0383,Male,32,Sports,195.01,Express,No,Yes,2.2,10
+C0384,Female,45,Electronics,123.44,Next Day,Yes,No,4.1,33
+C0385,Male,30,Sports,1067.64,Standard,Yes,No,4.0,37
+C0386,Male,45,Electronics,2275.41,Standard,No,Yes,3.2,9
+C0387,Female,22,Electronics,1443.43,Standard,No,Yes,3.3,0
+C0388,Female,24,Home,460.65,Next Day,No,No,3.0,6
+C0389,Male,28,Electronics,3007.49,Standard,No,No,2.9,0
+C0390,Male,58,Beauty,918.32,Next Day,Yes,No,3.6,33
+C0391,Male,36,Clothing,345.87,Standard,No,Yes,3.4,8
+C0392,Non-binary,22,Electronics,1224.69,Standard,Yes,No,3.8,24
+C0393,Male,44,Clothing,208.11,Next Day,Yes,No,4.7,30
+C0394,Female,38,Electronics,2016.21,Express,No,Yes,1.9,8
+C0395,Male,58,Beauty,521.77,Express,Yes,No,4.4,13
+C0396,Female,34,Home,1104.25,Standard,Yes,No,4.7,9
+C0397,Male,43,Electronics,675.76,Standard,No,No,2.6,6
+C0398,Male,22,Electronics,2721.74,Standard,No,Yes,3.0,2
+C0399,Male,60,Clothing,222.28,Express,Yes,No,4.3,26
+C0400,Female,19,Books,1113.05,Next Day,Yes,No,4.4,17
+C0401,Female,18,Home,1178.8,Standard,Yes,No,3.8,25
+C0402,Male,35,Clothing,130.7,Next Day,Yes,No,4.3,22
+C0403,Female,61,Books,1137.58,Express,Yes,No,4.3,16
+C0404,Male,66,Home,168.2,Standard,No,Yes,4.1,8
+C0405,Female,70,Sports,689.95,Express,No,Yes,1.8,2
+C0406,Male,53,Clothing,399.14,Express,Yes,No,4.7,25
+C0407,Female,24,Electronics,2205.88,Next Day,Yes,No,4.3,23
+C0408,Female,32,Clothing,491.92,Express,Yes,Yes,4.7,31
+C0409,Female,27,Clothing,208.39,Standard,No,Yes,2.9,4
+C0410,Male,19,Electronics,1474.03,Standard,No,Yes,3.0,0
+C0411,Female,70,Books,205.4,Next Day,Yes,No,4.6,16
+C0412,Female,40,Sports,281.57,Next Day,Yes,No,4.2,38
+C0413,Female,65,Home,75.89,Standard,No,Yes,1.1,9
+C0414,Male,37,Electronics,2656.1,Express,No,Yes,2.2,2
+C0415,Female,28,Electronics,868.2,Standard,No,No,3.0,1
+C0416,Female,61,Sports,435.26,Express,Yes,No,4.4,21
+C0417,Female,51,Home,481.54,Express,Yes,No,4.0,38
+C0418,Male,25,Electronics,321.41,Standard,No,Yes,4.2,7
+C0419,Male,70,Sports,835.54,Standard,No,Yes,1.3,7
+C0420,Male,44,Books,959.24,Standard,No,Yes,3.8,8
+C0421,Male,26,Electronics,2330.03,Express,Yes,No,4.9,5
+C0422,Male,56,Clothing,378.81,Express,Yes,Yes,3.8,27
+C0423,Male,26,Clothing,234.52,Next Day,Yes,No,4.0,10
+C0424,Female,39,Clothing,411.15,Next Day,Yes,No,5.0,19
+C0425,Male,55,Beauty,1009.49,Express,No,No,3.2,7
+C0426,Female,42,Beauty,900.66,Standard,No,No,3.9,8
+C0427,Male,32,Electronics,1799.0,Standard,Yes,No,4.1,7
+C0428,Male,19,Home,884.4,Express,Yes,No,3.6,12
+C0429,Male,46,Clothing,359.23,Next Day,No,Yes,3.9,4
+C0430,Female,26,Electronics,2303.65,Standard,No,Yes,2.5,6
+C0431,Male,21,Sports,671.18,Next Day,Yes,No,4.7,20
+C0432,Male,47,Home,1101.91,Standard,No,No,1.7,2
+C0433,Male,67,Books,13.34,Next Day,Yes,No,4.2,36
+C0434,Male,35,Home,919.98,Standard,No,No,2.8,0
+C0435,Male,33,Clothing,63.24,Express,Yes,No,4.4,15
+C0436,Female,37,Beauty,267.13,Express,Yes,No,4.7,26
+C0437,Male,19,Clothing,408.04,Next Day,Yes,No,4.1,31
+C0438,Female,50,Sports,164.24,Express,Yes,Yes,4.9,46
+C0439,Male,32,Books,1133.77,Express,Yes,No,4.8,20
+C0440,Female,51,Books,198.89,Express,No,Yes,1.6,5
+C0441,Female,38,Sports,283.03,Express,No,Yes,2.3,4
+C0442,Female,41,Electronics,1028.82,Standard,Yes,No,3.9,24
+C0443,Male,44,Electronics,1666.59,Standard,No,Yes,2.0,8
+C0444,Female,55,Clothing,69.6,Standard,No,Yes,1.9,3
+C0445,Female,33,Electronics,3419.29,Express,Yes,No,3.9,8
+C0446,Female,62,Home,1100.05,Next Day,Yes,Yes,4.1,24
+C0447,Female,20,Home,987.07,Next Day,Yes,Yes,4.8,23
+C0448,Male,29,Electronics,1128.91,Next Day,No,Yes,1.7,7
+C0449,Female,68,Sports,252.82,Express,No,Yes,3.7,1
+C0450,Male,29,Electronics,1116.21,Next Day,Yes,No,3.8,15
+C0451,Male,24,Books,383.4,Standard,Yes,No,3.9,24
+C0452,Female,33,Electronics,2323.69,Standard,No,Yes,4.4,7
+C0453,Female,26,Electronics,305.46,Next Day,No,Yes,2.7,0
+C0454,Male,68,Home,858.7,Next Day,Yes,No,4.3,39
+C0455,Male,40,Home,138.36,Standard,No,No,3.6,6
+C0456,Male,59,Clothing,386.22,Standard,No,Yes,4.0,1
+C0457,Female,57,Sports,1013.79,Standard,No,Yes,3.8,9
+C0458,Male,66,Books,349.59,Standard,No,Yes,4.2,9
+C0459,Male,30,Electronics,2138.25,Next Day,Yes,No,3.7,39
+C0460,Male,37,Home,925.87,Next Day,Yes,No,4.9,6
+C0461,Male,62,Books,192.79,Standard,No,Yes,3.7,1
+C0462,Male,25,Electronics,2181.69,Express,No,Yes,1.5,0
+C0463,Male,33,Clothing,211.21,Standard,No,Yes,3.8,0
+C0464,Female,54,Clothing,27.29,Next Day,No,Yes,1.2,9
+C0465,Female,23,Books,446.98,Standard,No,No,1.8,2
+C0466,Male,46,Home,233.83,Express,Yes,No,3.6,43
+C0467,Female,42,Electronics,1714.13,Express,No,Yes,2.2,8
+C0468,Male,38,Electronics,241.32,Next Day,No,No,1.6,7
+C0469,Female,29,Sports,409.9,Standard,No,No,2.2,4
+C0470,Female,36,Electronics,3351.58,Next Day,Yes,No,4.1,39
+C0471,Female,46,Home,582.16,Standard,No,Yes,1.8,8
+C0472,Female,50,Home,1165.72,Standard,No,Yes,3.2,0
+C0473,Male,44,Clothing,272.23,Express,Yes,No,4.1,32
+C0474,Male,36,Electronics,354.79,Express,Yes,No,3.7,34
+C0475,Female,45,Books,450.84,Standard,Yes,No,4.5,40
+C0476,Male,28,Clothing,200.11,Standard,No,No,2.6,9
+C0477,Female,43,Beauty,450.06,Standard,Yes,No,4.4,38
+C0478,Male,37,Books,229.96,Standard,No,No,2.7,5
+C0479,Prefer not to say,48,Clothing,466.77,Standard,No,Yes,4.2,3
+C0480,Male,28,Home,524.12,Next Day,Yes,No,3.9,21
+C0481,Male,44,Clothing,392.94,Standard,No,Yes,1.3,4
+C0482,Female,45,Clothing,267.21,Express,Yes,No,4.8,33
+C0483,Male,57,Home,994.76,Express,No,Yes,2.2,9
+C0484,Male,63,Sports,39.76,Next Day,Yes,No,4.0,8
+C0485,Male,24,Home,555.08,Standard,No,Yes,2.4,0
+C0486,Female,57,Home,565.5,Standard,No,No,2.0,9
+C0487,Female,22,Electronics,2790.79,Standard,No,Yes,2.8,9
+C0488,Female,70,Sports,310.1,Next Day,Yes,No,3.7,39
+C0489,Female,20,Electronics,874.03,Express,Yes,No,4.1,41
+C0490,Male,16,Clothing,82.18,Standard,Yes,No,3.8,13
+C0491,Female,26,Clothing,241.87,Standard,No,No,1.5,9
+C0492,Female,42,Home,108.05,Next Day,Yes,No,3.7,31
+C0493,Prefer not to say,45,Clothing,413.3,Next Day,Yes,No,4.0,21
+C0494,Female,27,Electronics,2689.29,Standard,No,Yes,2.1,1
+C0495,Male,16,Clothing,381.93,Next Day,Yes,No,4.0,17
+C0496,Male,42,Electronics,3453.18,Next Day,No,Yes,2.9,4
+C0497,Female,47,Beauty,1126.87,Express,Yes,No,4.2,49
+C0498,Male,40,Books,174.25,Standard,No,Yes,2.4,2
+C0499,Female,44,Sports,776.61,Express,No,No,3.0,8
+C0500,Female,70,Home,339.11,Standard,No,Yes,1.2,0
+C0501,Female,31,Books,485.06,Standard,No,Yes,3.8,10
+C0502,Male,40,Beauty,521.76,Standard,Yes,No,3.8,15
+C0503,Female,43,Electronics,473.48,Standard,No,Yes,3.5,6
+C0504,Male,35,Home,195.32,Standard,No,Yes,4.0,3
+C0505,Male,44,Home,32.62,Standard,Yes,No,3.9,27
+C0506,Female,19,Electronics,581.1,Standard,No,Yes,3.2,3
+C0507,Female,35,Clothing,408.69,Standard,No,Yes,4.1,6
+C0508,Female,65,Home,1151.25,Express,No,No,2.6,4
+C0509,Female,64,Books,596.94,Express,No,Yes,1.1,7
+C0510,Male,65,Sports,621.31,Next Day,Yes,No,3.6,45
+C0511,Female,54,Clothing,95.2,Next Day,Yes,No,4.6,26
+C0512,Male,35,Beauty,195.5,Standard,No,Yes,1.4,2
+C0513,Female,18,Sports,671.18,Next Day,Yes,No,4.0,38
+C0514,Male,38,Books,291.08,Next Day,Yes,Yes,3.6,18
+C0515,Female,34,Electronics,1276.9,Next Day,Yes,No,4.9,15
+C0516,Male,41,Electronics,2530.52,Standard,No,Yes,1.5,5
+C0517,Female,57,Beauty,604.17,Standard,No,No,1.7,3
+C0518,Male,34,Clothing,428.2,Express,Yes,No,3.6,11
+C0519,Male,45,Sports,1084.59,Express,Yes,No,4.2,23
+C0520,Female,23,Electronics,2057.0,Standard,No,Yes,1.1,6
+C0521,Prefer not to say,33,Electronics,2810.22,Standard,No,Yes,3.2,10
+C0522,Male,31,Electronics,3231.71,Express,Yes,No,4.0,21
+C0523,Male,23,Electronics,1661.1,Standard,No,No,2.7,4
+C0524,Female,37,Sports,634.12,Standard,Yes,No,4.3,50
+C0525,Male,69,Books,664.87,Standard,No,Yes,3.8,8
+C0526,Female,34,Clothing,246.67,Next Day,Yes,No,4.1,21
+C0527,Female,38,Electronics,3325.22,Next Day,Yes,No,4.5,6
+C0528,Male,37,Clothing,193.45,Standard,No,Yes,2.3,2
+C0529,Male,31,Home,586.23,Standard,No,Yes,3.7,10
+C0530,Prefer not to say,56,Home,498.71,Express,Yes,No,4.1,40
+C0531,Female,52,Clothing,232.98,Express,Yes,No,4.3,8
+C0532,Male,25,Clothing,431.86,Next Day,Yes,No,5.0,46
+C0533,Female,51,Beauty,570.71,Standard,No,Yes,3.9,6
+C0534,Male,30,Beauty,254.33,Standard,No,Yes,1.7,3
+C0535,Non-binary,44,Beauty,229.46,Next Day,Yes,No,4.5,6
+C0536,Prefer not to say,39,Books,771.49,Next Day,Yes,Yes,3.5,20
+C0537,Female,33,Beauty,633.59,Standard,No,No,4.0,5
+C0538,Male,42,Electronics,1283.33,Standard,No,Yes,1.6,1
+C0539,Male,42,Sports,654.56,Next Day,Yes,No,4.1,39
+C0540,Female,20,Clothing,47.43,Express,No,No,4.1,1
+C0541,Female,36,Electronics,2797.63,Next Day,Yes,No,4.5,39
+C0542,Male,28,Electronics,2167.62,Standard,No,Yes,2.3,10
+C0543,Male,48,Beauty,458.74,Standard,No,No,3.8,4
+C0544,Female,24,Beauty,586.92,Next Day,Yes,No,4.2,46
+C0545,Male,52,Clothing,67.97,Express,Yes,No,4.3,19
+C0546,Prefer not to say,30,Electronics,588.7,Standard,No,No,2.6,2
+C0547,Male,30,Electronics,2498.38,Standard,Yes,No,4.9,29
+C0548,Male,45,Clothing,22.44,Next Day,Yes,No,4.1,37
+C0549,Female,70,Sports,506.38,Next Day,Yes,No,4.3,28
+C0550,Female,30,Clothing,448.47,Standard,No,Yes,2.5,10
+C0551,Female,35,Electronics,814.57,Standard,Yes,Yes,3.7,29
+C0552,Male,62,Sports,797.7,Express,Yes,No,4.1,44
+C0553,Female,41,Home,337.63,Standard,No,Yes,4.4,1
+C0554,Male,23,Home,1136.9,Standard,Yes,No,4.9,34
+C0555,Male,18,Books,561.51,Express,No,Yes,2.1,8
+C0556,Female,24,Electronics,2315.41,Standard,No,No,2.9,7
+C0557,Female,27,Electronics,861.54,Next Day,Yes,Yes,4.4,35
+C0558,Male,30,Books,800.25,Express,Yes,No,4.5,25
+C0559,Male,45,Electronics,908.93,Express,No,Yes,2.4,8
+C0560,Female,22,Electronics,1770.68,Next Day,Yes,No,4.9,34
+C0561,Male,52,Sports,349.15,Standard,Yes,Yes,4.1,46
+C0562,Prefer not to say,28,Books,681.13,Next Day,Yes,No,5.0,28
+C0563,Male,25,Home,553.97,Standard,No,Yes,4.0,1
+C0564,Male,66,Beauty,1033.12,Standard,No,Yes,1.6,4
+C0565,Male,41,Clothing,340.48,Express,Yes,No,4.1,31
+C0566,Male,46,Clothing,217.84,Next Day,Yes,No,3.8,34
+C0567,Male,37,Electronics,1677.61,Standard,No,Yes,3.2,0
+C0568,Female,26,Books,600.0,Standard,No,Yes,4.2,7
+C0569,Male,18,Electronics,3170.55,Next Day,Yes,No,3.8,48
+C0570,Male,60,Clothing,469.85,Express,Yes,No,4.8,33
+C0571,Female,26,Electronics,2118.49,Standard,No,No,3.2,1
+C0572,Male,31,Electronics,1672.55,Standard,No,Yes,1.3,6
+C0573,Male,66,Sports,815.04,Express,Yes,No,4.5,13
+C0574,Female,34,Electronics,609.14,Standard,No,Yes,3.0,8
+C0575,Male,59,Clothing,193.36,Express,No,Yes,4.4,5
+C0576,Male,32,Books,934.2,Express,Yes,No,4.6,15
+C0577,Male,45,Clothing,106.66,Standard,No,No,1.7,4
+C0578,Male,25,Clothing,491.56,Next Day,No,No,1.3,5
+C0579,Male,24,Electronics,658.8,Next Day,No,No,1.1,2
+C0580,Female,35,Electronics,3379.69,Standard,No,Yes,3.0,7
+C0581,Male,27,Electronics,3231.19,Standard,No,Yes,3.0,4
+C0582,Female,47,Beauty,929.46,Standard,Yes,No,4.5,36
+C0583,Female,38,Books,925.47,Express,Yes,No,4.3,39
+C0584,Male,43,Electronics,2127.73,Standard,No,Yes,1.8,10
+C0585,Female,34,Clothing,264.61,Next Day,Yes,No,3.8,6
+C0586,Female,40,Clothing,21.46,Standard,No,Yes,1.0,0
+C0587,Male,23,Beauty,1052.48,Express,No,No,3.4,8
+C0588,Male,18,Electronics,1271.51,Next Day,Yes,No,4.3,23
+C0589,Female,58,Books,807.05,Express,Yes,Yes,4.6,46
+C0590,Male,40,Electronics,474.35,Standard,No,No,4.0,4
+C0591,Male,49,Books,429.54,Standard,No,Yes,1.7,10
+C0592,Female,45,Home,741.09,Express,No,No,1.5,3
+C0593,Male,34,Electronics,3439.79,Express,Yes,No,3.9,46
+C0594,Female,47,Clothing,209.07,Standard,No,Yes,2.2,7
+C0595,Male,26,Electronics,2025.37,Express,Yes,No,4.2,34
+C0596,Male,64,Beauty,1014.03,Standard,No,Yes,2.7,5
+C0597,Female,17,Clothing,198.33,Express,Yes,No,4.3,12
+C0598,Female,42,Electronics,330.23,Express,No,No,1.4,4
+C0599,Male,43,Clothing,482.74,Standard,No,Yes,4.5,6
+C0600,Female,16,Clothing,78.94,Standard,No,No,2.7,3
+C0601,Female,41,Sports,691.5,Standard,No,Yes,3.3,3
+C0602,Male,66,Books,809.79,Standard,No,Yes,1.2,4
+C0603,Female,36,Electronics,2240.44,Standard,No,No,3.4,10
+C0604,Female,40,Beauty,811.33,Standard,No,Yes,4.1,0
+C0605,Female,61,Home,53.56,Next Day,Yes,No,4.5,25
+C0606,Male,33,Electronics,1613.11,Next Day,Yes,No,4.6,13
+C0607,Male,25,Electronics,3170.78,Standard,No,Yes,2.9,5
+C0608,Male,29,Beauty,29.98,Next Day,No,No,1.1,6
+C0609,Male,38,Electronics,2387.0,Express,No,Yes,1.3,2
+C0610,Male,51,Sports,763.56,Express,No,Yes,1.7,4
+C0611,Female,32,Electronics,262.27,Next Day,Yes,No,4.7,29
+C0612,Male,55,Clothing,364.38,Standard,No,Yes,2.0,9
+C0613,Male,33,Clothing,362.62,Standard,No,No,4.4,3
+C0614,Female,33,Clothing,413.62,Express,No,No,3.7,8
+C0615,Female,56,Home,823.23,Standard,No,No,1.3,1
+C0616,Female,26,Electronics,2841.68,Next Day,Yes,No,4.2,5
+C0617,Male,42,Electronics,1008.55,Standard,No,Yes,1.7,6
+C0618,Male,43,Home,344.42,Standard,No,Yes,1.3,9
+C0619,Female,30,Sports,145.9,Standard,No,No,2.5,0
+C0620,Male,26,Electronics,3048.9,Standard,No,No,2.1,2
+C0621,Female,35,Electronics,249.03,Standard,No,Yes,3.4,0
+C0622,Female,40,Electronics,2107.34,Standard,No,Yes,2.1,7
+C0623,Male,33,Beauty,284.02,Express,No,No,4.3,6
+C0624,Female,57,Home,657.82,Express,Yes,No,3.8,45
+C0625,Female,27,Electronics,1791.89,Next Day,Yes,Yes,4.1,27
+C0626,Female,25,Electronics,2530.62,Next Day,Yes,No,3.9,32
+C0627,Male,38,Sports,1194.26,Standard,Yes,Yes,3.9,8
+C0628,Female,27,Sports,1002.59,Standard,No,Yes,1.0,7
+C0629,Male,67,Books,385.37,Express,No,Yes,2.4,5
+C0630,Male,27,Electronics,1571.26,Express,No,Yes,3.2,8
+C0631,Female,45,Clothing,116.44,Standard,No,No,2.7,5
+C0632,Female,30,Electronics,2897.34,Next Day,Yes,No,4.9,28
+C0633,Male,18,Beauty,977.31,Next Day,Yes,No,4.6,15
+C0634,Female,21,Sports,686.8,Express,Yes,No,4.8,30
+C0635,Male,56,Home,500.74,Standard,No,No,1.8,4
+C0636,Male,38,Electronics,2970.96,Standard,No,No,1.2,0
+C0637,Female,23,Sports,1157.71,Express,No,No,1.5,8
+C0638,Male,29,Clothing,201.9,Express,No,No,3.7,0
+C0639,Female,60,Home,697.81,Express,No,No,2.0,10
+C0640,Female,41,Clothing,285.98,Next Day,Yes,No,3.8,35
+C0641,Non-binary,51,Books,854.43,Standard,No,Yes,4.2,4
+C0642,Female,57,Clothing,498.6,Express,Yes,No,3.8,38
+C0643,Male,30,Clothing,473.64,Standard,No,No,4.4,1
+C0644,Male,29,Electronics,2559.89,Express,Yes,Yes,4.0,11
+C0645,Male,28,Electronics,838.37,Next Day,Yes,No,4.2,29
+C0646,Male,21,Electronics,3045.04,Standard,No,Yes,1.0,6
+C0647,Male,44,Home,455.85,Standard,No,No,3.5,5
+C0648,Female,55,Beauty,236.43,Next Day,Yes,No,4.2,12
+C0649,Female,39,Sports,1163.09,Next Day,Yes,No,4.7,23
+C0650,Female,45,Sports,756.12,Express,No,Yes,3.1,1
+C0651,Female,28,Electronics,175.8,Standard,No,Yes,3.9,10
+C0652,Female,26,Clothing,466.53,Express,No,Yes,4.5,4
+C0653,Male,52,Books,383.0,Standard,No,Yes,1.9,8
+C0654,Male,48,Books,528.59,Standard,No,Yes,1.8,10
+C0655,Female,70,Beauty,55.75,Express,Yes,No,4.8,39
+C0656,Male,53,Clothing,484.17,Next Day,No,Yes,2.8,2
+C0657,Male,24,Electronics,3239.01,Standard,No,Yes,2.3,9
+C0658,Male,33,Electronics,498.59,Next Day,No,Yes,3.4,4
+C0659,Female,47,Clothing,116.83,Standard,No,Yes,2.4,7
+C0660,Female,28,Electronics,1094.37,Express,Yes,No,4.9,17
+C0661,Female,25,Electronics,2599.2,Express,No,Yes,3.8,10
+C0662,Female,37,Home,568.57,Standard,No,No,4.0,7
+C0663,Female,26,Electronics,404.51,Express,Yes,No,4.5,15
+C0664,Male,39,Beauty,1034.35,Standard,No,No,2.6,1
+C0665,Male,24,Home,1175.02,Next Day,Yes,No,4.0,36
+C0666,Male,19,Electronics,1355.71,Standard,No,No,2.7,1
+C0667,Male,24,Electronics,1077.18,Express,Yes,No,4.9,8
+C0668,Male,57,Clothing,419.6,Express,Yes,No,4.6,48
+C0669,Male,17,Clothing,253.91,Standard,No,Yes,3.8,2
+C0670,Female,54,Clothing,454.04,Express,Yes,No,4.2,7
+C0671,Female,43,Sports,674.76,Standard,No,Yes,2.9,9
+C0672,Male,37,Home,143.93,Next Day,Yes,No,3.9,36
+C0673,Female,29,Electronics,933.24,Next Day,Yes,No,4.5,35
+C0674,Male,62,Sports,14.4,Next Day,Yes,No,4.3,40
+C0675,Male,38,Sports,461.5,Express,No,Yes,3.9,9
+C0676,Male,63,Books,641.07,Express,Yes,No,4.0,9
+C0677,Male,41,Electronics,1746.24,Standard,No,Yes,1.2,2
+C0678,Male,26,Electronics,3156.14,Standard,No,Yes,3.0,7
+C0679,Female,36,Home,212.19,Next Day,Yes,No,4.7,10
+C0680,Male,40,Beauty,107.46,Next Day,No,No,3.4,8
+C0681,Male,58,Clothing,399.88,Standard,Yes,No,4.4,41
+C0682,Male,68,Sports,1199.89,Express,Yes,No,4.5,13
+C0683,Female,33,Electronics,2723.86,Next Day,Yes,Yes,4.1,40
+C0684,Male,19,Clothing,146.51,Express,Yes,No,3.6,31
+C0685,Male,32,Books,361.66,Standard,No,Yes,4.4,2
+C0686,Male,45,Electronics,684.1,Standard,No,Yes,2.4,8
+C0687,Male,59,Beauty,465.92,Standard,No,Yes,4.3,2
+C0688,Male,35,Beauty,500.46,Next Day,Yes,No,4.3,9
+C0689,Male,43,Clothing,407.77,Next Day,Yes,No,4.7,21
+C0690,Female,43,Home,321.42,Express,Yes,No,3.7,19
+C0691,Male,23,Sports,667.53,Standard,No,Yes,3.0,8
+C0692,Male,26,Electronics,2084.62,Next Day,Yes,No,5.0,48
+C0693,Male,24,Electronics,2148.23,Standard,No,Yes,2.7,0
+C0694,Male,24,Electronics,1140.42,Next Day,Yes,No,3.8,12
+C0695,Male,18,Sports,335.6,Standard,No,Yes,1.8,8
+C0696,Female,33,Electronics,957.71,Next Day,No,No,2.1,7
+C0697,Female,42,Clothing,89.86,Standard,No,Yes,1.4,7
+C0698,Female,64,Books,582.94,Standard,No,No,2.2,5
+C0699,Female,23,Home,561.83,Next Day,No,Yes,4.2,6
+C0700,Male,25,Electronics,2765.76,Express,No,No,4.0,4
+C0701,Male,26,Clothing,315.96,Express,Yes,No,3.6,23
+C0702,Male,59,Home,38.46,Standard,No,Yes,3.5,6
+C0703,Female,18,Beauty,922.95,Express,Yes,Yes,4.4,36
+C0704,Male,59,Sports,1091.44,Express,Yes,No,4.0,45
+C0705,Female,43,Electronics,2541.59,Express,No,Yes,1.3,7
+C0706,Male,45,Electronics,3379.2,Express,No,No,4.3,10
+C0707,Female,36,Electronics,2861.87,Standard,No,Yes,2.0,4
+C0708,Female,32,Electronics,1637.24,Standard,No,Yes,1.2,9
+C0709,Male,54,Books,1021.54,Express,Yes,No,4.5,28
+C0710,Female,31,Electronics,1511.43,Express,Yes,No,4.6,39
+C0711,Male,27,Sports,31.03,Next Day,Yes,No,4.5,25
+C0712,Male,27,Electronics,1803.9,Standard,Yes,No,4.0,32
+C0713,Female,55,Clothing,240.06,Standard,No,No,3.5,10
+C0714,Female,43,Home,265.23,Express,No,Yes,2.7,8
+C0715,Female,23,Clothing,473.78,Standard,No,No,4.3,1
+C0716,Male,42,Home,36.55,Next Day,Yes,No,4.4,20
+C0717,Female,35,Clothing,434.82,Standard,No,Yes,1.5,4
+C0718,Female,56,Sports,399.2,Standard,Yes,No,4.8,37
+C0719,Male,58,Sports,939.99,Next Day,Yes,No,3.7,36
+C0720,Female,55,Home,1080.21,Express,Yes,No,3.7,41
+C0721,Male,50,Clothing,230.44,Express,Yes,No,4.1,21
+C0722,Male,46,Clothing,394.8,Standard,No,Yes,2.4,5
+C0723,Female,44,Clothing,148.81,Standard,No,Yes,1.1,7
+C0724,Male,32,Electronics,647.88,Standard,No,No,1.9,10
+C0725,Male,40,Home,573.84,Standard,No,Yes,1.6,3
+C0726,Male,30,Sports,566.8,Standard,No,No,1.5,1
+C0727,Female,29,Electronics,333.07,Standard,No,No,1.7,4
+C0728,Male,34,Clothing,312.84,Next Day,Yes,No,4.8,49
+C0729,Male,30,Books,927.15,Standard,No,Yes,1.6,5
+C0730,Female,26,Electronics,3199.66,Express,No,Yes,1.0,4
+C0731,Male,27,Electronics,1878.34,Express,No,Yes,4.0,4
+C0732,Female,64,Sports,903.72,Standard,No,Yes,2.1,8
+C0733,Male,52,Sports,486.36,Express,Yes,No,3.6,40
+C0734,Male,70,Sports,1038.88,Express,No,No,2.0,8
+C0735,Male,29,Electronics,1936.87,Standard,No,No,2.8,9
+C0736,Female,20,Electronics,3191.03,Standard,No,Yes,2.8,2
+C0737,Male,66,Books,608.12,Standard,No,No,2.0,9
+C0738,Female,18,Clothing,331.02,Express,No,Yes,4.3,1
+C0739,Female,37,Electronics,1122.31,Next Day,Yes,No,4.8,47
+C0740,Female,63,Sports,830.46,Standard,No,Yes,2.5,2
+C0741,Female,64,Sports,1064.46,Next Day,Yes,No,4.6,38
+C0742,Male,26,Clothing,411.98,Express,Yes,No,4.0,46
+C0743,Female,65,Sports,234.14,Next Day,Yes,No,4.8,49
+C0744,Female,21,Electronics,2280.53,Standard,No,Yes,1.3,5
+C0745,Male,28,Home,382.64,Express,Yes,No,4.4,6
+C0746,Male,44,Electronics,3128.45,Standard,Yes,No,4.1,37
+C0747,Female,64,Beauty,154.38,Standard,No,Yes,2.4,10
+C0748,Female,41,Sports,1164.82,Standard,No,Yes,3.8,6
+C0749,Male,32,Clothing,106.78,Express,No,No,4.3,4
+C0750,Male,29,Clothing,52.95,Express,No,No,1.3,6
+C0751,Male,67,Home,928.72,Next Day,Yes,No,3.8,31
+C0752,Male,23,Books,1192.91,Standard,No,No,4.1,7
+C0753,Prefer not to say,21,Electronics,2439.18,Standard,Yes,No,3.9,17
+C0754,Male,52,Home,319.75,Standard,No,No,1.1,9
+C0755,Female,37,Clothing,479.96,Standard,No,Yes,2.9,1
+C0756,Male,30,Electronics,1515.33,Standard,No,Yes,3.6,1
+C0757,Female,25,Beauty,456.94,Standard,No,Yes,3.8,10
+C0758,Male,39,Electronics,1486.54,Standard,No,No,4.2,1
+C0759,Male,56,Clothing,365.14,Standard,No,No,3.8,7
+C0760,Female,35,Electronics,3374.78,Standard,No,Yes,1.2,6
+C0761,Male,21,Beauty,1037.05,Standard,No,Yes,1.0,9
+C0762,Female,32,Sports,435.2,Express,Yes,No,3.9,5
+C0763,Male,26,Home,527.49,Express,Yes,No,4.5,46
+C0764,Female,28,Electronics,1512.57,Express,Yes,No,4.7,17
+C0765,Female,25,Clothing,279.49,Express,Yes,No,3.7,27
+C0766,Female,44,Clothing,470.24,Express,Yes,No,4.7,30
+C0767,Female,55,Beauty,71.09,Express,Yes,No,3.9,31
+C0768,Female,18,Books,727.1,Standard,No,Yes,2.4,5
+C0769,Male,35,Clothing,69.1,Standard,No,Yes,3.3,9
+C0770,Female,16,Clothing,315.39,Express,Yes,No,4.0,39
+C0771,Male,26,Electronics,136.5,Express,Yes,No,3.8,29
+C0772,Male,66,Home,349.52,Express,Yes,No,4.3,20
+C0773,Female,68,Books,595.84,Standard,No,Yes,2.0,8
+C0774,Male,25,Electronics,1639.93,Express,No,Yes,3.1,5
+C0775,Female,70,Home,174.68,Standard,No,Yes,3.5,1
+C0776,Male,31,Clothing,376.31,Next Day,Yes,No,4.0,17
+C0777,Female,43,Home,375.66,Next Day,Yes,No,4.9,16
+C0778,Male,50,Sports,697.2,Express,Yes,No,4.5,6
+C0779,Male,23,Home,740.13,Standard,No,Yes,4.2,6
+C0780,Male,28,Clothing,104.4,Next Day,Yes,No,4.1,8
+C0781,Female,36,Books,388.6,Standard,No,Yes,4.2,2
+C0782,Female,39,Electronics,1318.76,Express,No,Yes,2.9,10
+C0783,Female,36,Books,1197.25,Express,No,Yes,1.7,3
+C0784,Male,33,Beauty,889.82,Express,Yes,No,4.5,22
+C0785,Non-binary,36,Sports,660.8,Standard,No,Yes,2.8,1
+C0786,Male,62,Home,92.58,Next Day,Yes,No,4.8,29
+C0787,Male,56,Beauty,613.06,Express,Yes,No,4.2,23
+C0788,Female,22,Sports,264.14,Express,Yes,No,4.8,25
+C0789,Male,49,Clothing,106.37,Next Day,Yes,No,4.1,34
+C0790,Non-binary,18,Electronics,1823.94,Standard,No,Yes,1.4,7
+C0791,Female,34,Electronics,125.94,Next Day,Yes,No,4.6,44
+C0792,Female,29,Electronics,1236.61,Standard,No,Yes,1.4,5
+C0793,Female,44,Sports,514.95,Standard,No,Yes,1.4,1
+C0794,Female,45,Electronics,1315.2,Standard,Yes,Yes,4.5,44
+C0795,Female,35,Books,573.71,Next Day,Yes,No,4.8,11
+C0796,Male,34,Clothing,337.13,Standard,No,Yes,1.2,3
+C0797,Male,41,Electronics,2387.18,Next Day,Yes,No,4.5,19
+C0798,Female,29,Clothing,96.13,Next Day,Yes,No,3.9,8
+C0799,Female,55,Clothing,320.53,Standard,No,Yes,3.9,7
+C0800,Male,50,Beauty,254.09,Express,Yes,No,4.5,42
+C0801,Female,32,Electronics,3322.84,Next Day,Yes,No,3.8,9
+C0802,Female,36,Clothing,155.94,Express,No,Yes,2.5,1
+C0803,Male,48,Clothing,438.33,Standard,No,No,3.9,5
+C0804,Male,53,Clothing,423.94,Express,Yes,No,4.1,17
+C0805,Male,48,Clothing,428.34,Next Day,Yes,No,4.6,37
+C0806,Female,58,Clothing,439.98,Standard,Yes,No,4.4,45
+C0807,Male,19,Books,292.36,Standard,No,Yes,2.1,8
+C0808,Male,30,Clothing,379.3,Express,Yes,No,4.2,11
+C0809,Female,50,Beauty,238.14,Express,No,No,2.1,4
+C0810,Female,18,Electronics,2295.74,Standard,No,Yes,3.5,7
+C0811,Female,31,Beauty,841.35,Express,Yes,No,3.9,12
+C0812,Female,29,Electronics,2971.74,Standard,No,Yes,1.6,8
+C0813,Male,67,Beauty,436.79,Express,Yes,No,4.8,45
+C0814,Male,37,Electronics,1576.17,Next Day,Yes,No,4.5,25
+C0815,Female,52,Clothing,146.28,Next Day,Yes,No,4.9,20
+C0816,Female,43,Electronics,705.2,Next Day,Yes,No,3.7,48
+C0817,Female,56,Sports,493.35,Standard,No,No,4.4,2
+C0818,Female,57,Clothing,171.37,Express,Yes,No,4.6,25
+C0819,Male,45,Electronics,622.66,Standard,No,Yes,2.7,1
+C0820,Female,27,Electronics,2598.99,Standard,No,No,3.7,9
+C0821,Male,28,Electronics,328.15,Express,No,Yes,3.2,9
+C0822,Male,64,Home,174.0,Express,No,No,3.2,3
+C0823,Male,50,Books,1060.2,Next Day,Yes,No,4.3,13
+C0824,Female,59,Clothing,144.39,Standard,No,Yes,1.4,4
+C0825,Female,22,Electronics,2779.71,Express,Yes,No,4.5,35
+C0826,Male,67,Sports,81.43,Standard,No,Yes,1.5,4
+C0827,Female,23,Electronics,2563.43,Next Day,Yes,No,4.0,26
+C0828,Male,23,Beauty,271.77,Standard,No,No,1.8,6
+C0829,Male,57,Clothing,100.23,Standard,No,Yes,3.0,10
+C0830,Female,28,Electronics,2392.0,Next Day,Yes,No,3.8,7
+C0831,Female,31,Beauty,681.24,Express,Yes,No,3.6,29
+C0832,Male,36,Books,1111.1,Next Day,Yes,No,4.6,5
+C0833,Female,45,Clothing,84.15,Next Day,Yes,No,3.8,37
+C0834,Female,20,Electronics,1339.8,Express,Yes,No,4.0,21
+C0835,Female,63,Sports,891.46,Next Day,Yes,No,3.5,20
+C0836,Female,34,Clothing,304.69,Standard,No,No,3.8,1
+C0837,Male,35,Electronics,2673.82,Standard,No,Yes,1.1,10
+C0838,Male,30,Electronics,1969.26,Standard,No,Yes,1.5,0
+C0839,Male,68,Beauty,86.69,Standard,Yes,No,4.9,43
+C0840,Male,51,Home,583.83,Standard,No,Yes,2.1,1
+C0841,Female,55,Clothing,164.62,Express,Yes,No,4.4,41
+C0842,Male,55,Books,91.06,Next Day,Yes,No,4.8,46
+C0843,Female,56,Beauty,211.14,Standard,No,No,2.9,1
+C0844,Female,30,Clothing,127.35,Standard,No,Yes,3.2,9
+C0845,Prefer not to say,47,Clothing,289.56,Express,No,Yes,3.8,8
+C0846,Female,26,Sports,554.74,Express,Yes,No,3.9,13
+C0847,Female,55,Home,896.35,Standard,No,Yes,2.4,4
+C0848,Male,55,Home,802.54,Standard,No,Yes,3.2,5
+C0849,Male,49,Clothing,264.34,Next Day,Yes,Yes,4.0,49
+C0850,Female,31,Beauty,318.86,Express,No,No,2.3,5
+C0851,Female,43,Clothing,306.08,Next Day,Yes,No,4.2,50
+C0852,Male,40,Beauty,355.23,Standard,No,Yes,2.8,8
+C0853,Male,69,Beauty,120.07,Standard,No,Yes,2.7,0
+C0854,Female,29,Clothing,455.98,Express,Yes,No,5.0,44
+C0855,Male,29,Electronics,3058.0,Express,No,No,1.9,10
+C0856,Female,53,Clothing,227.51,Standard,No,Yes,2.4,9
+C0857,Male,32,Beauty,309.08,Standard,No,No,1.0,0
+C0858,Male,16,Clothing,318.21,Next Day,Yes,No,4.8,22
+C0859,Female,20,Home,54.32,Express,Yes,No,4.8,45
+C0860,Male,54,Sports,356.61,Next Day,Yes,No,4.5,24
+C0861,Female,37,Clothing,423.95,Express,No,Yes,3.8,10
+C0862,Male,36,Electronics,763.96,Express,No,No,3.8,8
+C0863,Female,48,Sports,565.15,Next Day,Yes,No,3.6,35
+C0864,Male,49,Clothing,365.04,Standard,No,No,3.2,8
+C0865,Female,24,Home,390.6,Standard,No,Yes,1.5,5
+C0866,Male,26,Home,773.21,Standard,No,No,2.8,0
+C0867,Prefer not to say,43,Home,1029.93,Express,Yes,No,4.1,17
+C0868,Male,49,Clothing,358.03,Express,No,Yes,3.4,2
+C0869,Female,40,Clothing,122.69,Express,Yes,No,4.3,22
+C0870,Female,51,Clothing,74.12,Standard,No,Yes,3.9,10
+C0871,Male,47,Home,373.36,Express,No,No,3.2,5
+C0872,Female,37,Sports,132.98,Next Day,Yes,No,4.6,49
+C0873,Female,67,Beauty,688.88,Express,Yes,No,3.6,23
+C0874,Female,28,Electronics,2300.16,Express,Yes,Yes,4.4,18
+C0875,Male,32,Home,478.77,Standard,No,No,2.0,7
+C0876,Male,58,Books,1050.36,Standard,No,Yes,1.0,0
+C0877,Female,23,Electronics,2756.88,Next Day,Yes,No,3.8,37
+C0878,Female,68,Books,916.72,Next Day,Yes,No,4.9,29
+C0879,Female,40,Electronics,2121.81,Standard,No,Yes,3.6,4
+C0880,Female,33,Books,781.45,Next Day,Yes,No,4.4,6
+C0881,Male,28,Electronics,2649.9,Express,No,Yes,3.0,7
+C0882,Female,20,Electronics,1771.13,Standard,No,No,3.3,7
+C0883,Male,36,Electronics,1703.3,Express,No,Yes,4.1,10
+C0884,Female,26,Clothing,330.69,Standard,No,Yes,1.6,2
+C0885,Female,34,Clothing,99.82,Standard,No,Yes,3.0,3
+C0886,Male,23,Electronics,2209.82,Express,Yes,No,4.5,19
+C0887,Female,40,Books,1064.65,Next Day,Yes,No,4.3,48
+C0888,Male,40,Electronics,2886.11,Standard,No,Yes,2.2,8
+C0889,Female,18,Clothing,245.43,Next Day,Yes,No,4.6,6
+C0890,Male,19,Electronics,2217.29,Standard,No,Yes,2.2,5
+C0891,Female,54,Home,555.22,Standard,No,Yes,3.6,8
+C0892,Male,21,Electronics,1987.99,Next Day,Yes,No,4.0,26
+C0893,Male,24,Electronics,273.19,Next Day,Yes,No,4.8,34
+C0894,Female,68,Books,900.56,Standard,No,Yes,3.1,1
+C0895,Female,51,Clothing,241.29,Standard,No,Yes,2.4,1
+C0896,Male,47,Home,154.86,Standard,No,Yes,1.0,6
+C0897,Prefer not to say,49,Clothing,149.12,Express,Yes,No,4.0,24
+C0898,Female,38,Electronics,976.27,Standard,No,No,4.4,10
+C0899,Female,56,Beauty,822.58,Standard,No,No,3.5,7
+C0900,Female,44,Electronics,548.54,Standard,No,No,2.8,4
+C0901,Female,32,Home,448.59,Next Day,Yes,No,4.5,16
+C0902,Female,54,Home,182.5,Standard,Yes,No,5.0,42
+C0903,Female,30,Clothing,120.21,Standard,No,Yes,3.5,1
+C0904,Male,57,Clothing,197.67,Standard,No,Yes,1.3,10
+C0905,Male,50,Clothing,462.08,Express,Yes,No,3.6,38
+C0906,Male,45,Electronics,2184.76,Next Day,Yes,No,3.9,18
+C0907,Male,24,Clothing,278.82,Standard,No,Yes,3.6,7
+C0908,Female,47,Books,159.12,Standard,No,No,1.6,9
+C0909,Male,28,Clothing,414.39,Standard,Yes,Yes,3.9,47
+C0910,Male,20,Home,743.46,Express,Yes,Yes,4.4,19
+C0911,Male,54,Clothing,436.53,Express,No,Yes,4.3,8
+C0912,Female,34,Electronics,2447.52,Express,Yes,No,4.8,19
+C0913,Non-binary,69,Sports,1164.09,Standard,No,Yes,1.6,4
+C0914,Male,42,Beauty,789.4,Standard,No,Yes,1.3,10
+C0915,Female,56,Home,35.49,Next Day,Yes,Yes,4.7,49
+C0916,Female,58,Home,525.33,Express,No,Yes,4.2,5
+C0917,Male,28,Electronics,1248.76,Express,No,Yes,2.7,0
+C0918,Female,55,Clothing,99.57,Express,Yes,No,4.8,12
+C0919,Female,44,Books,281.78,Express,No,Yes,2.5,10
+C0920,Female,53,Clothing,33.51,Next Day,Yes,No,5.0,48
+C0921,Female,38,Sports,772.48,Express,No,Yes,2.4,4
+C0922,Female,39,Electronics,1054.07,Standard,No,Yes,2.7,0
+C0923,Male,44,Clothing,434.88,Express,No,No,3.2,0
+C0924,Male,47,Clothing,25.92,Standard,No,Yes,2.1,4
+C0925,Male,41,Electronics,3375.36,Express,No,No,4.4,10
+C0926,Female,45,Electronics,1606.34,Express,No,Yes,3.5,8
+C0927,Male,23,Sports,424.81,Standard,No,No,4.0,8
+C0928,Male,56,Clothing,250.73,Standard,No,Yes,3.8,10
+C0929,Male,50,Books,113.55,Standard,No,No,3.4,1
+C0930,Male,21,Clothing,64.13,Next Day,Yes,No,3.6,30
+C0931,Male,27,Sports,213.29,Express,No,Yes,1.2,1
+C0932,Female,32,Clothing,215.77,Standard,No,Yes,1.7,6
+C0933,Male,51,Home,361.61,Express,Yes,No,4.1,8
+C0934,Female,47,Clothing,98.02,Next Day,Yes,No,4.7,21
+C0935,Female,35,Home,1194.97,Standard,No,No,2.7,7
+C0936,Female,30,Beauty,489.43,Standard,No,No,2.4,10
+C0937,Female,51,Clothing,369.9,Standard,No,Yes,2.7,3
+C0938,Female,51,Beauty,740.07,Standard,No,Yes,3.4,2
+C0939,Female,19,Beauty,1075.27,Standard,No,No,4.1,9
+C0940,Female,27,Home,395.49,Standard,No,Yes,2.6,6
+C0941,Female,44,Electronics,828.37,Express,Yes,No,4.0,28
+C0942,Female,52,Sports,1124.37,Express,No,Yes,1.4,1
+C0943,Female,56,Clothing,101.21,Standard,No,Yes,2.1,0
+C0944,Male,19,Electronics,675.71,Standard,No,Yes,1.2,8
+C0945,Male,55,Beauty,741.0,Next Day,Yes,No,4.7,39
+C0946,Male,27,Clothing,234.29,Express,Yes,No,4.4,45
+C0947,Female,28,Clothing,288.09,Next Day,No,Yes,4.1,1
+C0948,Female,17,Clothing,486.76,Next Day,Yes,No,3.7,20
+C0949,Female,33,Electronics,2098.08,Express,Yes,No,4.0,13
+C0950,Female,64,Home,1133.9,Next Day,Yes,No,3.9,40
+C0951,Male,21,Beauty,1001.06,Express,No,Yes,2.7,5
+C0952,Male,22,Electronics,1247.38,Next Day,Yes,No,4.3,31
+C0953,Male,23,Electronics,3053.31,Express,Yes,No,3.5,34
+C0954,Female,38,Electronics,3031.8,Next Day,Yes,No,4.2,13
+C0955,Male,32,Clothing,84.44,Standard,No,No,1.5,4
+C0956,Female,45,Beauty,293.19,Next Day,Yes,No,3.7,39
+C0957,Non-binary,50,Clothing,140.66,Express,Yes,No,3.8,30
+C0958,Male,20,Clothing,140.89,Next Day,Yes,No,4.6,10
+C0959,Female,21,Clothing,240.85,Standard,No,Yes,2.1,9
+C0960,Male,35,Clothing,476.64,Standard,Yes,No,4.8,50
+C0961,Female,69,Beauty,827.13,Standard,No,No,4.1,1
+C0962,Male,52,Clothing,248.69,Standard,No,No,1.4,8
+C0963,Female,40,Electronics,1093.83,Next Day,No,Yes,2.3,2
+C0964,Male,26,Home,1149.97,Standard,No,Yes,3.5,3
+C0965,Female,50,Clothing,218.55,Standard,No,No,1.5,1
+C0966,Female,43,Electronics,2917.3,Standard,No,No,2.3,9
+C0967,Male,48,Books,761.58,Standard,No,Yes,2.1,9
+C0968,Female,45,Clothing,428.22,Express,Yes,No,4.3,23
+C0969,Female,36,Sports,783.24,Standard,No,Yes,1.0,5
+C0970,Female,63,Sports,605.16,Standard,No,Yes,1.6,10
+C0971,Male,48,Beauty,1004.96,Next Day,Yes,No,4.0,13
+C0972,Female,30,Electronics,1579.82,Express,No,Yes,4.4,6
+C0973,Female,35,Home,890.3,Next Day,Yes,No,4.5,13
+C0974,Male,56,Clothing,423.21,Express,Yes,No,4.1,34
+C0975,Female,43,Electronics,3185.6,Standard,No,No,3.3,5
+C0976,Male,22,Electronics,1960.82,Express,No,No,2.0,4
+C0977,Female,30,Home,538.12,Express,No,No,3.4,10
+C0978,Male,56,Clothing,439.71,Next Day,Yes,No,3.6,27
+C0979,Male,31,Home,1196.89,Standard,No,Yes,3.2,0
+C0980,Female,23,Sports,754.51,Express,Yes,Yes,3.9,41
+C0981,Female,28,Electronics,2222.96,Express,Yes,No,4.1,11
+C0982,Male,62,Home,1195.21,Next Day,Yes,No,3.8,16
+C0983,Male,19,Home,709.92,Next Day,Yes,No,4.1,30
+C0984,Female,46,Home,1126.23,Next Day,Yes,No,4.1,9
+C0985,Male,41,Electronics,461.34,Next Day,Yes,No,4.1,17
+C0986,Female,61,Home,1037.85,Express,No,Yes,3.2,3
+C0987,Male,45,Electronics,333.5,Next Day,Yes,No,5.0,25
+C0988,Male,54,Books,568.3,Standard,No,Yes,2.3,4
+C0989,Male,18,Electronics,1220.86,Next Day,Yes,No,4.4,24
+C0990,Female,59,Sports,157.05,Standard,No,Yes,1.3,0
+C0991,Female,50,Beauty,217.74,Standard,No,Yes,4.4,2
+C0992,Female,30,Clothing,308.17,Express,Yes,No,3.6,24
+C0993,Male,27,Electronics,3432.59,Express,Yes,No,3.7,15
+C0994,Male,21,Books,679.81,Express,No,Yes,3.7,9
+C0995,Female,44,Electronics,1878.52,Standard,No,Yes,2.9,8
+C0996,Male,50,Clothing,479.02,Next Day,Yes,No,3.9,18
+C0997,Male,45,Electronics,1258.84,Express,No,Yes,3.3,7
+C0998,Female,44,Home,16.63,Standard,No,Yes,3.0,10
+C0999,Male,64,Sports,836.8,Next Day,Yes,No,4.2,39
+C1000,Male,25,Electronics,1570.45,Standard,No,No,4.0,0
+C1001,Male,36,Electronics,1986.14,Express,Yes,No,3.7,36
+C1002,Male,33,Clothing,144.21,Next Day,No,No,3.9,3
+C1003,Female,53,Sports,615.53,Next Day,Yes,No,4.9,44
+C1004,Female,69,Home,1162.04,Next Day,Yes,No,3.7,44
+C1005,Male,36,Books,674.14,Standard,No,No,2.6,1
+C1006,Female,63,Sports,430.42,Express,Yes,No,3.6,24
+C1007,Female,61,Home,942.45,Standard,No,Yes,3.6,8
+C1008,Male,28,Clothing,373.05,Standard,No,Yes,3.4,0
+C1009,Female,50,Beauty,676.2,Standard,No,No,3.0,1
+C1010,Male,35,Electronics,2794.89,Express,No,No,3.8,0
+C1011,Male,16,Clothing,227.28,Express,No,Yes,4.4,2
+C1012,Female,21,Clothing,494.23,Standard,Yes,No,4.2,26
+C1013,Female,57,Clothing,407.8,Express,Yes,No,3.8,5
+C1014,Male,54,Clothing,311.28,Next Day,Yes,No,4.9,40
+C1015,Male,66,Home,958.89,Express,Yes,No,4.4,27
+C1016,Female,27,Electronics,1431.69,Standard,No,Yes,2.4,0
+C1017,Female,20,Electronics,451.17,Standard,No,Yes,1.5,4
+C1018,Male,45,Electronics,2960.57,Standard,No,Yes,1.7,0
+C1019,Female,44,Sports,16.47,Standard,No,Yes,1.8,9
+C1020,Male,51,Books,30.54,Standard,No,Yes,2.3,0
+C1021,Male,30,Clothing,365.91,Standard,No,No,3.8,7
+C1022,Male,39,Home,11.16,Standard,No,Yes,3.6,2
+C1023,Female,39,Clothing,36.99,Standard,No,Yes,3.4,7
+C1024,Female,50,Clothing,93.13,Standard,No,Yes,1.7,10
+C1025,Male,18,Electronics,1429.39,Next Day,No,Yes,1.0,9
+C1026,Male,42,Electronics,3385.49,Standard,No,Yes,2.0,6
+C1027,Female,42,Electronics,1440.68,Next Day,Yes,No,4.1,34
+C1028,Male,20,Books,443.26,Next Day,Yes,No,4.5,45
+C1029,Female,18,Electronics,3463.36,Next Day,Yes,No,4.1,7
+C1030,Male,37,Clothing,362.63,Express,Yes,No,3.6,34
+C1031,Female,45,Electronics,2815.42,Express,Yes,No,3.6,19
+C1032,Female,22,Home,646.83,Standard,No,Yes,1.5,2
+C1033,Male,25,Beauty,859.73,Express,Yes,No,3.7,27
+C1034,Male,20,Electronics,1327.54,Next Day,Yes,No,4.0,26
+C1035,Male,25,Beauty,322.86,Standard,No,Yes,3.9,3
+C1036,Male,37,Clothing,451.89,Standard,No,Yes,3.4,5
+C1037,Male,26,Electronics,2487.82,Standard,No,Yes,3.0,9
+C1038,Female,31,Electronics,936.27,Standard,No,No,1.1,7
+C1039,Male,56,Clothing,487.26,Next Day,Yes,Yes,3.6,49
+C1040,Female,54,Books,290.19,Express,Yes,No,3.5,28
+C1041,Female,37,Clothing,21.07,Express,Yes,No,4.0,48
+C1042,Male,34,Electronics,2480.52,Express,Yes,Yes,4.0,29
+C1043,Female,55,Home,1153.52,Next Day,Yes,Yes,3.7,24
+C1044,Female,38,Electronics,308.92,Next Day,Yes,No,4.3,16
+C1045,Non-binary,20,Electronics,3093.17,Express,No,No,4.3,10
+C1046,Male,29,Electronics,1478.45,Express,Yes,No,4.6,13
+C1047,Male,25,Sports,1143.2,Express,No,Yes,1.7,9
+C1048,Male,42,Clothing,100.53,Express,No,No,4.4,3
+C1049,Female,30,Sports,1120.45,Express,No,Yes,4.5,10
+C1050,Female,40,Electronics,1234.71,Standard,No,Yes,1.9,3
+C1051,Female,30,Electronics,3367.01,Standard,Yes,Yes,3.7,39
+C1052,Male,47,Home,237.58,Next Day,Yes,Yes,3.8,7
+C1053,Female,21,Beauty,370.9,Next Day,Yes,No,4.2,30
+C1054,Female,24,Sports,57.66,Next Day,Yes,No,3.8,29
+C1055,Male,31,Home,937.95,Standard,No,Yes,3.3,9
+C1056,Female,40,Electronics,3459.41,Standard,No,Yes,1.9,7
+C1057,Male,32,Home,740.26,Standard,No,Yes,3.4,5
+C1058,Female,19,Clothing,425.29,Standard,No,Yes,2.3,6
+C1059,Male,37,Electronics,363.96,Standard,No,Yes,2.7,8
+C1060,Male,48,Clothing,147.2,Next Day,Yes,No,4.8,33
+C1061,Female,36,Electronics,761.58,Next Day,Yes,No,3.8,41
+C1062,Female,42,Electronics,519.31,Standard,No,Yes,1.3,4
+C1063,Male,16,Clothing,173.95,Express,Yes,No,4.2,42
+C1064,Female,61,Sports,970.07,Next Day,Yes,No,4.7,37
+C1065,Female,29,Home,661.66,Standard,No,Yes,2.8,2
+C1066,Female,43,Home,559.89,Express,Yes,No,4.0,12
+C1067,Male,32,Clothing,423.18,Next Day,Yes,Yes,3.8,33
+C1068,Male,38,Home,433.85,Next Day,Yes,No,3.7,49
+C1069,Female,44,Home,359.16,Standard,No,Yes,4.3,8
+C1070,Male,23,Electronics,204.93,Standard,No,No,1.2,8
+C1071,Female,21,Electronics,890.14,Express,No,Yes,3.6,7
+C1072,Male,41,Electronics,1535.1,Next Day,Yes,No,4.3,5
+C1073,Female,63,Home,569.78,Next Day,Yes,Yes,3.6,12
+C1074,Male,28,Home,704.73,Express,No,Yes,4.1,5
+C1075,Female,39,Books,323.51,Express,Yes,No,3.8,10
+C1076,Male,20,Electronics,1253.11,Express,No,No,4.0,2
+C1077,Female,29,Electronics,1836.68,Standard,No,No,3.7,5
+C1078,Female,36,Electronics,2416.56,Standard,No,No,1.5,0
+C1079,Male,22,Electronics,499.83,Next Day,Yes,Yes,4.7,5
+C1080,Female,63,Home,993.57,Standard,No,Yes,2.4,10
+C1081,Female,27,Electronics,1212.89,Next Day,Yes,No,4.9,46
+C1082,Female,22,Beauty,764.2,Express,Yes,No,4.2,25
+C1083,Male,61,Books,984.27,Express,No,No,1.3,10
+C1084,Male,23,Clothing,369.87,Standard,No,Yes,4.3,5
+C1085,Prefer not to say,28,Electronics,1711.05,Express,No,Yes,3.9,9
+C1086,Female,23,Clothing,311.41,Standard,No,No,2.4,1
+C1087,Male,19,Home,924.19,Express,No,Yes,4.1,2
+C1088,Male,26,Clothing,182.2,Standard,No,No,1.0,0
+C1089,Male,38,Electronics,1990.79,Express,No,No,4.5,2
+C1090,Female,42,Books,118.82,Standard,No,Yes,3.1,9
+C1091,Female,35,Home,543.66,Next Day,No,Yes,2.7,0
+C1092,Female,46,Clothing,353.4,Express,No,Yes,2.5,9
+C1093,Male,58,Books,838.8,Standard,No,Yes,2.9,2
+C1094,Male,41,Clothing,498.74,Express,No,Yes,2.6,4
+C1095,Male,58,Home,1063.56,Express,Yes,No,3.6,34
+C1096,Female,29,Electronics,3371.33,Express,Yes,No,4.8,15
+C1097,Female,59,Beauty,204.86,Next Day,Yes,No,3.9,45
+C1098,Male,42,Electronics,2085.82,Standard,No,No,3.4,4
+C1099,Female,41,Beauty,1004.74,Standard,Yes,No,4.1,28
+C1100,Male,37,Home,370.59,Standard,No,No,3.5,0
+C1101,Female,43,Electronics,3487.1,Express,No,Yes,3.8,0
+C1102,Prefer not to say,22,Home,754.68,Next Day,Yes,Yes,4.9,9
+C1103,Male,44,Electronics,3297.31,Express,No,Yes,1.8,7
+C1104,Male,51,Clothing,41.0,Express,No,Yes,1.5,9
+C1105,Male,57,Sports,689.95,Standard,No,Yes,1.0,7
+C1106,Female,48,Home,500.55,Next Day,Yes,No,4.0,6
+C1107,Female,58,Books,933.92,Next Day,Yes,No,3.8,32
+C1108,Female,18,Electronics,3287.18,Standard,No,Yes,3.6,4
+C1109,Female,35,Beauty,1066.77,Standard,No,Yes,3.5,8
+C1110,Male,61,Beauty,1156.31,Standard,No,Yes,1.4,0
+C1111,Male,33,Home,106.12,Standard,No,No,3.9,6
+C1112,Female,47,Beauty,1159.16,Standard,No,Yes,2.1,10
+C1113,Male,32,Electronics,711.4,Standard,No,Yes,1.2,9
+C1114,Female,17,Clothing,71.83,Standard,No,No,3.0,2
+C1115,Female,64,Beauty,579.17,Express,No,Yes,1.7,1
+C1116,Male,43,Electronics,1171.33,Standard,No,Yes,3.6,5
+C1117,Male,19,Clothing,354.46,Express,Yes,Yes,3.7,11
+C1118,Male,27,Electronics,182.69,Express,No,Yes,3.3,1
+C1119,Female,34,Electronics,1815.84,Express,Yes,No,4.8,42
+C1120,Male,45,Electronics,2174.09,Standard,No,Yes,4.3,1
+C1121,Female,45,Clothing,464.71,Standard,No,Yes,2.8,10
+C1122,Female,54,Sports,598.9,Next Day,Yes,No,3.8,6
+C1123,Female,28,Clothing,352.0,Standard,No,No,2.3,2
+C1124,Female,22,Electronics,2995.17,Standard,Yes,No,4.8,21
+C1125,Female,58,Books,274.96,Express,Yes,No,4.4,31
+C1126,Female,28,Electronics,1472.15,Express,No,No,2.2,3
+C1127,Female,24,Beauty,707.68,Express,Yes,No,4.7,14
+C1128,Female,39,Home,1122.56,Standard,No,No,2.2,2
+C1129,Female,37,Home,822.11,Express,No,Yes,3.8,4
+C1130,Male,21,Home,1089.17,Standard,No,Yes,3.9,7
+C1131,Male,29,Sports,747.93,Express,No,No,4.5,9
+C1132,Male,58,Home,546.62,Express,Yes,No,4.0,35
+C1133,Female,29,Electronics,3290.98,Standard,No,Yes,3.2,9
+C1134,Female,53,Clothing,292.16,Express,No,Yes,3.0,3
+C1135,Female,28,Electronics,1859.55,Express,Yes,No,4.4,36
+C1136,Male,57,Sports,1146.72,Next Day,Yes,No,3.7,7
+C1137,Male,70,Beauty,303.06,Standard,No,Yes,4.3,7
+C1138,Female,69,Beauty,518.53,Standard,Yes,No,4.4,19
+C1139,Male,35,Books,741.77,Standard,No,Yes,1.2,2
+C1140,Female,27,Clothing,268.12,Express,No,Yes,1.7,8
+C1141,Female,56,Home,557.79,Standard,No,No,1.4,3
+C1142,Female,41,Electronics,178.59,Next Day,Yes,No,4.5,25
+C1143,Female,42,Home,162.43,Express,Yes,No,4.0,31
+C1144,Female,30,Sports,1097.31,Standard,No,Yes,3.9,1
+C1145,Male,39,Electronics,2329.64,Standard,No,Yes,2.7,4
+C1146,Female,36,Beauty,396.63,Standard,No,Yes,3.6,2
+C1147,Female,44,Electronics,261.08,Express,No,Yes,4.2,7
+C1148,Male,41,Electronics,486.51,Express,Yes,No,4.1,19
+C1149,Male,18,Electronics,1225.16,Next Day,Yes,No,3.5,23
+C1150,Non-binary,53,Clothing,404.42,Standard,No,Yes,4.4,1
+C1151,Male,32,Electronics,2470.8,Standard,No,Yes,4.3,6
+C1152,Female,35,Beauty,126.96,Standard,No,Yes,1.1,2
+C1153,Male,31,Electronics,713.57,Next Day,Yes,No,4.6,32
+C1154,Female,55,Clothing,360.12,Standard,No,Yes,3.5,10
+C1155,Female,26,Electronics,2225.9,Standard,Yes,Yes,4.2,9
+C1156,Male,36,Home,833.22,Express,No,Yes,3.1,9
+C1157,Female,25,Clothing,86.04,Next Day,Yes,No,4.2,39
+C1158,Male,68,Sports,1191.67,Standard,No,Yes,3.2,9
+C1159,Male,33,Home,168.58,Next Day,Yes,No,4.7,43
+C1160,Female,42,Beauty,1086.37,Express,Yes,No,4.2,18
+C1161,Female,38,Electronics,2906.87,Standard,No,No,3.5,2
+C1162,Female,21,Electronics,677.07,Standard,No,Yes,1.4,4
+C1163,Male,57,Home,1063.96,Express,Yes,No,3.8,38
+C1164,Male,60,Books,87.32,Standard,No,No,1.3,8
+C1165,Male,33,Electronics,1843.63,Standard,No,Yes,1.8,4
+C1166,Male,27,Home,968.59,Express,No,Yes,2.4,7
+C1167,Female,24,Beauty,1042.54,Standard,No,Yes,4.3,5
+C1168,Female,47,Home,385.21,Express,Yes,No,4.8,35
+C1169,Male,18,Clothing,317.17,Standard,No,Yes,2.3,9
+C1170,Female,69,Home,1102.47,Standard,No,No,2.8,4
+C1171,Male,40,Electronics,1971.12,Standard,No,Yes,3.3,0
+C1172,Male,51,Sports,55.72,Standard,No,Yes,3.0,0
+C1173,Male,44,Sports,1103.06,Express,Yes,No,4.8,26
+C1174,Male,45,Electronics,2490.24,Standard,No,Yes,1.2,2
+C1175,Female,42,Sports,262.06,Next Day,Yes,No,4.6,31
+C1176,Female,27,Electronics,2483.29,Next Day,Yes,No,4.2,34
+C1177,Male,54,Home,1162.49,Standard,No,Yes,2.2,8
+C1178,Male,21,Electronics,769.78,Standard,No,Yes,2.0,7
+C1179,Female,58,Books,1062.02,Next Day,No,Yes,1.7,1
+C1180,Female,35,Clothing,269.49,Next Day,Yes,No,4.7,31
+C1181,Female,19,Electronics,1082.87,Standard,No,Yes,3.6,2
+C1182,Male,40,Beauty,731.47,Next Day,Yes,No,4.6,15
+C1183,Female,28,Electronics,137.36,Express,No,Yes,3.1,1
+C1184,Female,58,Books,514.5,Next Day,No,Yes,2.9,7
+C1185,Female,17,Clothing,470.83,Express,Yes,No,4.5,29
+C1186,Female,40,Electronics,2395.43,Express,No,Yes,1.1,4
+C1187,Female,37,Electronics,277.19,Express,Yes,No,4.8,10
+C1188,Male,44,Electronics,2446.78,Express,Yes,No,3.9,28
+C1189,Female,24,Electronics,3012.83,Express,No,No,3.4,8
+C1190,Male,67,Beauty,348.69,Express,Yes,No,4.1,43
+C1191,Female,30,Clothing,390.72,Express,No,Yes,1.3,5
+C1192,Female,19,Clothing,369.65,Standard,No,Yes,2.1,9
+C1193,Female,45,Sports,996.87,Standard,No,Yes,2.7,5
+C1194,Male,52,Home,427.83,Next Day,Yes,Yes,4.3,43
+C1195,Female,63,Home,745.88,Standard,No,No,2.3,8
+C1196,Male,42,Electronics,1126.36,Standard,No,No,3.0,3
+C1197,Female,45,Clothing,160.35,Next Day,Yes,No,5.0,42
+C1198,Male,26,Home,898.18,Standard,No,No,4.1,5
+C1199,Female,31,Electronics,2408.98,Standard,No,No,1.9,9
+C1200,Male,26,Sports,347.27,Express,Yes,No,4.1,28
+C1201,Female,50,Clothing,448.58,Express,No,No,2.0,2
+C1202,Male,62,Beauty,126.13,Next Day,No,Yes,4.4,6
+C1203,Male,39,Clothing,123.87,Standard,No,Yes,2.7,5
+C1204,Female,58,Home,601.72,Standard,No,Yes,3.4,3
+C1205,Male,24,Electronics,1729.3,Standard,No,Yes,4.2,4
+C1206,Female,17,Clothing,106.45,Standard,No,Yes,3.9,7
+C1207,Female,32,Clothing,395.4,Next Day,Yes,No,3.5,46
+C1208,Male,48,Clothing,209.07,Express,No,Yes,1.7,1
+C1209,Female,39,Electronics,1812.24,Standard,No,Yes,2.9,6
+C1210,Male,59,Sports,347.91,Express,Yes,No,4.2,41
+C1211,Male,53,Clothing,299.76,Express,No,Yes,3.9,3
+C1212,Female,22,Clothing,141.62,Standard,No,Yes,1.3,9
+C1213,Female,32,Sports,253.29,Standard,No,Yes,1.9,8
+C1214,Male,56,Sports,989.12,Standard,No,No,3.8,6
+C1215,Female,17,Clothing,295.48,Express,Yes,No,3.8,28
+C1216,Female,63,Home,911.01,Standard,No,Yes,2.9,7
+C1217,Female,45,Clothing,494.48,Standard,Yes,Yes,4.5,39
+C1218,Female,70,Home,980.05,Standard,No,Yes,1.4,7
+C1219,Female,18,Home,1189.58,Standard,No,Yes,1.9,4
+C1220,Female,38,Books,407.05,Standard,No,Yes,1.5,1
+C1221,Female,28,Electronics,2418.05,Standard,No,No,3.0,6
+C1222,Female,68,Home,628.6,Standard,No,Yes,3.0,0
+C1223,Female,34,Clothing,416.36,Express,Yes,No,4.3,30
+C1224,Male,20,Home,938.98,Next Day,Yes,No,4.9,47
+C1225,Female,41,Clothing,75.91,Standard,No,Yes,3.3,10
+C1226,Male,48,Sports,1179.54,Standard,No,No,1.5,1
+C1227,Male,38,Electronics,419.82,Express,No,No,2.1,5
+C1228,Male,66,Sports,924.7,Standard,Yes,No,4.2,41
+C1229,Female,52,Home,881.98,Express,Yes,No,3.7,11
+C1230,Male,42,Electronics,2446.4,Standard,No,Yes,3.9,4
+C1231,Non-binary,63,Sports,246.27,Standard,No,Yes,1.8,7
+C1232,Female,20,Books,684.42,Standard,No,Yes,1.1,7
+C1233,Male,28,Electronics,2028.7,Express,Yes,No,4.5,15
+C1234,Male,22,Books,1085.28,Standard,No,No,4.2,4
+C1235,Male,22,Electronics,1415.38,Express,Yes,No,3.7,48
+C1236,Male,58,Home,1106.06,Standard,No,Yes,2.0,10
+C1237,Male,20,Electronics,3051.04,Standard,No,Yes,2.2,7
+C1238,Female,20,Clothing,22.73,Standard,No,No,3.4,2
+C1239,Female,56,Books,1145.45,Standard,No,Yes,1.7,4
+C1240,Female,21,Clothing,191.16,Standard,No,Yes,3.4,10
+C1241,Male,22,Electronics,916.05,Next Day,Yes,No,3.7,44
+C1242,Prefer not to say,19,Books,1029.17,Standard,No,Yes,3.0,0
+C1243,Non-binary,20,Clothing,454.93,Next Day,Yes,No,4.5,47
+C1244,Female,34,Books,1133.88,Next Day,Yes,No,3.7,12
+C1245,Male,55,Clothing,358.82,Next Day,Yes,No,4.1,22
+C1246,Female,42,Electronics,3479.16,Express,No,No,1.2,1
+C1247,Male,20,Clothing,219.01,Express,Yes,No,4.4,28
+C1248,Male,60,Home,897.73,Standard,No,Yes,4.3,3
+C1249,Male,32,Clothing,136.6,Standard,No,No,3.6,8
+C1250,Female,57,Clothing,333.39,Express,No,Yes,2.3,7
+C1251,Prefer not to say,45,Clothing,459.26,Standard,No,No,2.4,0
+C1252,Male,53,Sports,276.38,Express,No,Yes,2.3,4
+C1253,Male,56,Clothing,31.76,Express,Yes,No,4.3,43
+C1254,Female,19,Electronics,510.39,Standard,Yes,No,4.3,42
+C1255,Male,37,Beauty,576.72,Standard,No,Yes,1.6,1
+C1256,Male,52,Books,1117.77,Express,Yes,No,4.8,49
+C1257,Female,40,Home,252.68,Standard,No,No,2.4,7
+C1258,Male,58,Books,362.95,Next Day,Yes,No,3.5,11
+C1259,Female,37,Electronics,1726.25,Standard,No,No,3.1,9
+C1260,Male,25,Clothing,172.56,Standard,No,No,3.5,4
+C1261,Male,20,Clothing,121.34,Express,Yes,No,4.9,26
+C1262,Female,38,Electronics,2325.29,Next Day,Yes,No,4.9,14
+C1263,Male,69,Home,902.17,Express,No,No,1.9,4
+C1264,Male,26,Electronics,2390.88,Express,No,No,2.8,1
+C1265,Female,43,Clothing,275.02,Next Day,Yes,Yes,3.7,33
+C1266,Female,46,Beauty,837.74,Next Day,Yes,No,4.3,41
+C1267,Female,45,Home,1140.65,Next Day,Yes,No,4.4,36
+C1268,Female,21,Electronics,573.66,Express,No,Yes,2.8,7
+C1269,Female,47,Beauty,660.33,Standard,No,Yes,4.4,1
+C1270,Male,33,Electronics,1610.96,Express,Yes,No,4.8,46
+C1271,Male,37,Books,307.83,Express,Yes,Yes,5.0,37
+C1272,Female,44,Sports,1059.12,Express,Yes,No,3.9,15
+C1273,Male,56,Sports,292.57,Standard,No,Yes,4.0,0
+C1274,Female,59,Clothing,432.66,Standard,No,Yes,4.3,6
+C1275,Male,29,Clothing,153.19,Next Day,Yes,No,3.7,28
+C1276,Male,42,Books,805.82,Express,No,Yes,3.3,10
+C1277,Female,39,Electronics,1163.5,Express,No,Yes,4.1,9
+C1278,Male,55,Clothing,366.39,Standard,No,Yes,4.3,7
+C1279,Male,24,Electronics,2312.71,Next Day,Yes,No,3.9,11
+C1280,Male,31,Electronics,1642.43,Express,Yes,No,4.3,45
+C1281,Female,57,Clothing,182.83,Next Day,No,No,4.0,5
+C1282,Male,55,Books,707.07,Standard,No,No,1.9,6
+C1283,Male,39,Electronics,1272.91,Express,No,Yes,4.0,1
+C1284,Female,36,Electronics,170.13,Standard,No,Yes,3.9,4
+C1285,Male,25,Electronics,2339.09,Standard,No,Yes,4.0,1
+C1286,Female,22,Electronics,1935.81,Standard,No,Yes,3.5,9
+C1287,Female,59,Sports,589.47,Next Day,Yes,No,5.0,17
+C1288,Male,37,Sports,1057.65,Standard,No,Yes,2.5,9
+C1289,Male,39,Clothing,468.25,Standard,No,Yes,1.8,1
+C1290,Male,58,Clothing,322.23,Standard,No,Yes,3.6,9
+C1291,Female,49,Books,1118.99,Next Day,No,Yes,3.6,6
+C1292,Male,36,Clothing,34.14,Next Day,Yes,No,3.5,22
+C1293,Female,24,Electronics,873.62,Next Day,Yes,No,4.2,6
+C1294,Male,56,Home,949.93,Standard,No,Yes,1.9,0
+C1295,Male,48,Sports,388.35,Next Day,Yes,No,4.3,19
+C1296,Female,42,Clothing,64.23,Standard,No,No,3.8,9
+C1297,Female,43,Clothing,249.84,Next Day,Yes,No,4.4,39
+C1298,Male,50,Home,198.45,Next Day,Yes,No,4.7,48
+C1299,Male,29,Electronics,2772.91,Express,Yes,No,4.8,37
+C1300,Female,46,Beauty,745.57,Standard,No,Yes,3.9,6
+C1301,Female,69,Sports,191.1,Next Day,Yes,Yes,4.5,37
+C1302,Female,44,Books,741.21,Standard,No,Yes,1.6,2
+C1303,Non-binary,68,Sports,430.94,Express,No,Yes,1.5,6
+C1304,Male,34,Electronics,740.4,Standard,No,Yes,2.7,2
+C1305,Male,53,Home,20.32,Express,No,No,2.9,9
+C1306,Male,65,Sports,795.26,Standard,No,Yes,1.3,8
+C1307,Female,28,Beauty,706.56,Standard,No,No,4.2,5
+C1308,Male,18,Electronics,3418.15,Next Day,Yes,Yes,3.6,43
+C1309,Female,42,Clothing,430.87,Next Day,Yes,No,3.9,20
+C1310,Male,35,Books,205.97,Express,Yes,No,4.4,23
+C1311,Male,38,Home,34.86,Standard,No,Yes,3.1,1
+C1312,Male,40,Electronics,3037.43,Standard,Yes,No,3.6,5
+C1313,Prefer not to say,52,Beauty,61.25,Standard,No,No,2.1,5
+C1314,Male,44,Clothing,387.22,Express,Yes,No,3.9,45
+C1315,Male,32,Beauty,812.89,Next Day,Yes,No,3.6,5
+C1316,Female,59,Clothing,103.32,Express,No,Yes,1.8,2
+C1317,Male,16,Clothing,77.79,Standard,No,Yes,3.7,6
+C1318,Male,48,Books,885.15,Next Day,No,Yes,2.6,7
+C1319,Female,60,Clothing,222.17,Next Day,No,Yes,2.6,1
+C1320,Male,56,Clothing,317.9,Standard,No,No,4.3,2
+C1321,Male,23,Clothing,442.98,Next Day,Yes,No,4.5,10
+C1322,Male,36,Clothing,236.26,Next Day,Yes,No,4.1,22
+C1323,Female,18,Home,572.54,Next Day,Yes,No,3.7,36
+C1324,Female,31,Clothing,462.74,Next Day,Yes,No,4.3,41
+C1325,Male,23,Sports,674.21,Express,No,Yes,1.6,5
+C1326,Female,20,Home,643.25,Next Day,Yes,No,5.0,43
+C1327,Male,70,Home,886.44,Standard,No,Yes,2.0,1
+C1328,Male,27,Electronics,1406.96,Standard,Yes,No,3.5,44
+C1329,Female,63,Beauty,508.03,Express,Yes,No,3.7,42
+C1330,Female,57,Books,498.66,Next Day,Yes,No,3.8,47
+C1331,Male,46,Beauty,488.14,Next Day,Yes,No,3.7,28
+C1332,Female,39,Electronics,2953.13,Standard,No,Yes,4.4,8
+C1333,Female,46,Clothing,204.06,Express,Yes,No,4.5,41
+C1334,Female,41,Electronics,3299.67,Standard,No,No,3.3,3
+C1335,Female,68,Books,358.5,Next Day,Yes,No,4.2,13
+C1336,Male,21,Electronics,2965.91,Standard,No,Yes,3.7,10
+C1337,Male,29,Clothing,365.49,Standard,No,Yes,1.9,0
+C1338,Female,19,Electronics,2858.02,Express,Yes,Yes,4.7,6
+C1339,Female,31,Electronics,1571.68,Next Day,Yes,No,4.5,14
+C1340,Female,39,Clothing,394.66,Next Day,Yes,No,4.2,40
+C1341,Male,26,Sports,806.9,Next Day,Yes,No,4.2,30
+C1342,Female,46,Beauty,457.64,Standard,No,No,4.2,2
+C1343,Male,42,Electronics,1359.5,Standard,No,Yes,3.8,4
+C1344,Female,47,Clothing,317.02,Express,No,Yes,2.9,1
+C1345,Female,53,Beauty,971.75,Standard,No,Yes,1.7,7
+C1346,Female,53,Clothing,187.15,Express,No,No,1.9,0
+C1347,Male,23,Electronics,1133.96,Express,Yes,No,4.8,32
+C1348,Male,21,Electronics,1318.96,Standard,No,Yes,2.9,4
+C1349,Female,32,Clothing,229.59,Standard,No,Yes,2.6,1
+C1350,Female,23,Clothing,215.86,Next Day,Yes,Yes,3.6,38
+C1351,Male,48,Home,1135.68,Next Day,Yes,No,3.9,16
+C1352,Female,52,Clothing,215.4,Express,Yes,No,4.6,15
+C1353,Male,49,Beauty,425.1,Express,Yes,No,4.2,5
+C1354,Male,20,Clothing,114.84,Next Day,Yes,No,4.5,25
+C1355,Male,18,Sports,28.6,Standard,No,No,3.2,3
+C1356,Male,26,Electronics,3046.04,Express,No,Yes,2.5,4
+C1357,Male,36,Sports,1032.34,Standard,No,Yes,1.7,10
+C1358,Male,30,Clothing,330.02,Standard,No,No,4.0,9
+C1359,Female,26,Electronics,1627.93,Standard,No,Yes,4.1,1
+C1360,Female,59,Sports,210.95,Next Day,Yes,No,3.8,42
+C1361,Prefer not to say,42,Electronics,2342.18,Next Day,Yes,Yes,3.6,10
+C1362,Male,37,Electronics,1776.88,Express,No,Yes,3.8,4
+C1363,Male,18,Home,629.24,Express,Yes,No,4.4,25
+C1364,Female,19,Sports,765.89,Standard,No,Yes,1.2,2
+C1365,Male,27,Beauty,951.03,Express,No,Yes,2.1,3
+C1366,Female,24,Electronics,871.56,Standard,No,Yes,3.2,3
+C1367,Female,37,Electronics,2597.59,Standard,No,Yes,4.2,2
+C1368,Female,51,Beauty,847.16,Standard,No,Yes,3.0,8
+C1369,Female,60,Sports,683.93,Standard,No,No,1.1,10
+C1370,Male,22,Electronics,3206.81,Standard,No,No,2.9,9
+C1371,Male,24,Electronics,2043.8,Express,No,Yes,3.7,10
+C1372,Non-binary,70,Books,371.79,Standard,No,Yes,1.5,5
+C1373,Male,55,Clothing,305.65,Standard,No,Yes,3.3,8
+C1374,Male,30,Home,266.53,Next Day,Yes,Yes,3.8,11
+C1375,Male,28,Electronics,3150.71,Express,Yes,No,4.3,37
+C1376,Female,20,Clothing,394.64,Standard,No,Yes,2.4,6
+C1377,Male,30,Electronics,2580.17,Express,No,No,2.4,4
+C1378,Male,32,Home,473.35,Express,Yes,No,4.6,49
+C1379,Male,23,Beauty,820.72,Standard,Yes,Yes,4.4,40
+C1380,Male,63,Home,1093.91,Next Day,Yes,No,4.3,27
+C1381,Male,44,Electronics,2614.85,Next Day,Yes,No,4.9,31
+C1382,Female,65,Sports,1187.61,Standard,No,Yes,1.3,0
+C1383,Female,59,Clothing,312.13,Express,No,Yes,1.3,0
+C1384,Female,19,Electronics,1830.28,Standard,No,Yes,4.2,3
+C1385,Male,40,Sports,222.31,Express,Yes,No,3.6,42
+C1386,Male,57,Clothing,400.7,Standard,No,Yes,2.7,10
+C1387,Female,35,Electronics,2227.81,Express,Yes,No,5.0,43
+C1388,Female,24,Clothing,166.47,Standard,No,Yes,3.2,0
+C1389,Male,58,Clothing,372.0,Standard,No,Yes,1.0,1
+C1390,Male,60,Home,28.32,Standard,No,Yes,3.1,7
+C1391,Female,20,Electronics,1918.76,Standard,No,Yes,1.6,2
+C1392,Male,42,Clothing,363.96,Express,No,Yes,2.3,6
+C1393,Male,24,Clothing,414.69,Next Day,Yes,No,4.3,35
+C1394,Female,22,Books,526.62,Standard,No,Yes,2.2,1
+C1395,Male,62,Sports,1036.12,Express,Yes,No,3.8,48
+C1396,Female,35,Electronics,656.67,Standard,No,No,1.4,7
+C1397,Female,49,Home,317.59,Standard,No,Yes,1.3,5
+C1398,Female,60,Clothing,277.56,Standard,No,Yes,1.5,10
+C1399,Female,16,Clothing,329.94,Standard,No,Yes,3.3,8
+C1400,Female,28,Books,1018.56,Express,No,Yes,2.1,5
+C1401,Female,26,Electronics,989.65,Next Day,Yes,No,4.4,17
+C1402,Female,46,Clothing,87.71,Standard,No,No,1.6,8
+C1403,Female,34,Electronics,2823.37,Next Day,Yes,No,4.9,12
+C1404,Male,42,Electronics,3230.54,Standard,No,Yes,3.5,10
+C1405,Female,33,Electronics,3465.83,Standard,No,Yes,4.2,2
+C1406,Male,25,Books,627.99,Next Day,Yes,Yes,3.6,9
+C1407,Male,42,Beauty,367.92,Standard,No,Yes,3.1,0
+C1408,Female,54,Clothing,270.11,Express,No,Yes,3.8,8
+C1409,Female,33,Electronics,2369.73,Next Day,Yes,No,4.2,28
+C1410,Female,27,Clothing,429.15,Next Day,No,Yes,4.3,8
+C1411,Female,64,Home,99.69,Standard,No,Yes,1.7,0
+C1412,Female,20,Electronics,366.27,Next Day,Yes,No,4.3,10
+C1413,Female,21,Beauty,763.68,Express,No,Yes,1.6,6
+C1414,Female,30,Electronics,469.78,Next Day,Yes,No,3.6,12
+C1415,Male,19,Beauty,429.1,Standard,No,Yes,3.9,10
+C1416,Male,28,Clothing,274.65,Express,Yes,No,4.6,8
+C1417,Female,43,Electronics,2928.6,Standard,No,Yes,4.4,0
+C1418,Female,41,Electronics,3025.95,Express,Yes,No,4.5,37
+C1419,Female,27,Clothing,245.32,Express,Yes,No,4.4,20
+C1420,Male,22,Sports,1058.81,Standard,Yes,No,4.4,34
+C1421,Male,26,Home,877.93,Express,No,Yes,3.6,6
+C1422,Male,24,Clothing,399.1,Standard,No,No,2.8,7
+C1423,Female,32,Electronics,864.83,Next Day,Yes,Yes,4.6,29
+C1424,Male,23,Home,469.24,Next Day,Yes,No,4.1,38
+C1425,Non-binary,23,Electronics,616.84,Standard,No,Yes,3.7,6
+C1426,Male,55,Clothing,80.37,Express,Yes,No,4.5,41
+C1427,Male,42,Beauty,472.22,Express,No,Yes,2.1,7
+C1428,Male,33,Beauty,167.32,Express,Yes,No,5.0,29
+C1429,Male,58,Clothing,394.38,Standard,No,Yes,3.1,8
+C1430,Female,29,Home,1025.06,Standard,No,Yes,1.7,1
+C1431,Male,22,Electronics,3053.36,Standard,No,No,3.4,3
+C1432,Female,18,Electronics,1259.2,Standard,No,Yes,3.6,8
+C1433,Male,22,Home,655.12,Express,Yes,No,4.6,13
+C1434,Non-binary,63,Beauty,1054.34,Standard,No,No,1.9,9
+C1435,Male,22,Sports,21.27,Standard,No,No,1.4,1
+C1436,Female,55,Clothing,155.04,Express,Yes,No,4.3,14
+C1437,Male,48,Clothing,273.17,Express,No,Yes,1.2,8
+C1438,Female,39,Clothing,398.64,Standard,No,No,1.1,8
+C1439,Male,59,Clothing,283.27,Next Day,Yes,No,4.1,32
+C1440,Male,33,Beauty,116.46,Standard,No,Yes,4.3,3
+C1441,Male,23,Clothing,354.27,Next Day,Yes,No,4.1,38
+C1442,Female,30,Electronics,3038.08,Standard,No,Yes,3.8,5
+C1443,Male,21,Electronics,633.39,Standard,No,No,3.0,10
+C1444,Male,29,Home,612.15,Standard,No,Yes,4.3,0
+C1445,Female,68,Sports,1186.42,Standard,No,Yes,1.4,8
+C1446,Male,52,Clothing,225.08,Standard,Yes,No,4.3,48
+C1447,Male,48,Clothing,495.89,Standard,No,Yes,2.6,9
+C1448,Male,39,Electronics,1959.85,Express,No,Yes,1.6,4
+C1449,Male,20,Sports,14.79,Standard,No,Yes,2.5,9
+C1450,Female,41,Electronics,675.81,Express,Yes,No,3.5,6
+C1451,Prefer not to say,27,Electronics,1494.51,Next Day,Yes,No,3.6,26
+C1452,Male,65,Home,292.96,Standard,No,Yes,4.3,8
+C1453,Female,36,Beauty,34.41,Next Day,Yes,No,4.0,10
+C1454,Female,31,Sports,929.04,Next Day,Yes,No,5.0,41
+C1455,Male,32,Electronics,2150.9,Express,Yes,No,4.3,13
+C1456,Male,53,Clothing,390.62,Standard,No,Yes,1.3,0
+C1457,Female,18,Beauty,391.88,Next Day,Yes,No,3.8,33
+C1458,Female,32,Books,679.1,Express,No,Yes,3.9,9
+C1459,Female,19,Electronics,191.9,Standard,Yes,No,4.1,6
+C1460,Male,23,Electronics,2548.38,Express,Yes,No,3.7,49
+C1461,Female,19,Electronics,1062.63,Next Day,Yes,No,4.2,39
+C1462,Male,41,Home,567.45,Express,No,Yes,3.6,0
+C1463,Female,23,Electronics,1661.08,Standard,No,Yes,1.7,1
+C1464,Female,44,Home,697.58,Next Day,Yes,No,3.6,24
+C1465,Female,40,Electronics,2991.43,Express,No,No,1.0,1
+C1466,Male,26,Electronics,2311.06,Standard,No,Yes,3.1,4
+C1467,Female,20,Home,315.01,Standard,No,Yes,2.0,2
+C1468,Male,36,Home,1147.01,Standard,No,No,2.7,2
+C1469,Male,20,Sports,194.59,Standard,No,Yes,3.3,4
+C1470,Female,55,Sports,1101.66,Next Day,Yes,No,4.5,10
+C1471,Female,22,Electronics,2206.89,Express,No,Yes,3.7,6
+C1472,Female,41,Clothing,61.85,Standard,No,Yes,3.2,4
+C1473,Male,36,Beauty,1055.26,Next Day,Yes,No,4.9,21
+C1474,Male,58,Clothing,158.85,Standard,Yes,No,4.2,49
+C1475,Female,24,Clothing,182.42,Standard,No,No,2.1,8
+C1476,Male,35,Clothing,53.59,Standard,Yes,Yes,4.5,31
+C1477,Female,29,Beauty,181.03,Standard,No,Yes,2.4,1
+C1478,Male,46,Home,572.8,Standard,No,Yes,4.1,9
+C1479,Male,61,Books,313.36,Standard,No,Yes,4.5,10
+C1480,Male,48,Home,493.12,Next Day,No,Yes,4.5,5
+C1481,Female,30,Books,684.25,Standard,No,Yes,2.3,4
+C1482,Male,49,Sports,1007.8,Standard,Yes,No,3.8,27
+C1483,Male,16,Clothing,484.01,Express,Yes,No,4.2,11
+C1484,Male,52,Home,847.57,Express,Yes,No,3.9,38
+C1485,Female,48,Sports,490.91,Standard,Yes,No,3.6,44
+C1486,Female,35,Home,1008.89,Standard,No,Yes,3.6,10
+C1487,Female,21,Electronics,2861.93,Standard,No,Yes,3.1,6
+C1488,Male,22,Electronics,2765.35,Standard,No,No,3.8,3
+C1489,Male,24,Books,516.58,Standard,No,Yes,1.9,6
+C1490,Female,52,Clothing,284.43,Express,Yes,No,4.3,12
+C1491,Male,33,Electronics,1474.21,Express,No,Yes,1.7,8
+C1492,Male,44,Electronics,614.08,Next Day,Yes,No,4.3,37
+C1493,Female,19,Electronics,1208.02,Express,Yes,No,4.9,26
+C1494,Female,60,Clothing,74.59,Next Day,Yes,Yes,3.9,10
+C1495,Female,54,Beauty,93.82,Standard,No,Yes,3.3,4
+C1496,Female,43,Electronics,1663.15,Standard,No,Yes,2.5,8
+C1497,Female,28,Home,1080.06,Express,No,Yes,1.7,5
+C1498,Female,62,Home,346.97,Next Day,Yes,No,4.9,18
+C1499,Female,30,Clothing,436.81,Standard,No,Yes,3.4,0
+C1500,Male,26,Electronics,3336.5,Standard,No,Yes,3.4,9
+C1501,Male,50,Clothing,66.56,Next Day,Yes,No,4.4,31
+C1502,Male,42,Electronics,443.17,Express,No,No,3.8,2
+C1503,Male,44,Home,814.9,Standard,No,No,4.3,7
+C1504,Male,64,Books,86.63,Express,No,Yes,1.1,3
+C1505,Male,40,Electronics,221.94,Express,Yes,No,3.9,13
+C1506,Female,59,Sports,203.89,Next Day,Yes,Yes,4.8,27
+C1507,Male,35,Electronics,441.78,Standard,No,Yes,1.3,7
+C1508,Prefer not to say,40,Electronics,2414.71,Standard,No,Yes,2.8,10
+C1509,Female,29,Electronics,814.25,Express,Yes,Yes,3.7,14
+C1510,Male,41,Electronics,794.66,Standard,No,Yes,1.9,0
+C1511,Female,24,Sports,997.31,Express,No,No,3.0,6
+C1512,Female,62,Sports,40.71,Standard,No,Yes,3.8,0
+C1513,Female,28,Clothing,442.38,Next Day,Yes,No,4.7,5
+C1514,Male,21,Clothing,299.91,Standard,No,Yes,1.5,8
+C1515,Female,23,Electronics,1693.6,Next Day,No,Yes,2.7,5
+C1516,Male,26,Books,41.37,Standard,No,Yes,2.8,1
+C1517,Male,19,Electronics,1964.43,Standard,No,No,3.8,10
+C1518,Male,39,Electronics,2177.37,Standard,No,No,3.8,2
+C1519,Male,55,Clothing,157.64,Next Day,Yes,No,3.6,39
+C1520,Female,34,Clothing,106.92,Standard,Yes,No,3.9,20
+C1521,Male,66,Books,912.4,Express,Yes,No,4.9,21
+C1522,Female,40,Home,588.84,Standard,No,No,1.7,10
+C1523,Female,34,Electronics,2981.2,Next Day,Yes,No,3.6,44
+C1524,Female,50,Sports,509.36,Express,Yes,No,3.7,5
+C1525,Female,28,Electronics,735.4,Next Day,Yes,No,4.2,46
+C1526,Male,46,Sports,943.96,Express,No,No,3.5,3
+C1527,Male,37,Electronics,1060.62,Standard,No,Yes,2.8,6
+C1528,Female,20,Books,321.45,Standard,No,Yes,3.6,6
+C1529,Male,46,Sports,770.87,Express,No,No,1.3,9
+C1530,Female,26,Clothing,385.42,Standard,Yes,No,4.4,43
+C1531,Female,52,Clothing,133.98,Express,Yes,No,4.9,20
+C1532,Male,28,Electronics,707.24,Standard,No,Yes,3.7,2
+C1533,Male,46,Clothing,191.8,Express,No,Yes,2.9,10
+C1534,Female,56,Clothing,109.9,Express,No,Yes,3.4,4
+C1535,Male,44,Clothing,435.54,Express,No,Yes,3.7,6
+C1536,Male,43,Sports,1047.26,Express,Yes,No,3.6,23
+C1537,Male,45,Clothing,26.97,Standard,No,Yes,2.7,10
+C1538,Male,30,Electronics,2437.28,Standard,No,Yes,1.9,6
+C1539,Male,50,Clothing,289.28,Express,No,Yes,3.1,9
+C1540,Female,57,Books,779.65,Standard,No,Yes,1.6,1
+C1541,Male,54,Clothing,474.95,Standard,No,Yes,3.6,10
+C1542,Male,63,Sports,949.02,Standard,No,Yes,3.2,9
+C1543,Male,65,Beauty,932.73,Standard,No,Yes,2.7,1
+C1544,Female,36,Electronics,3201.47,Express,Yes,No,4.6,11
+C1545,Female,45,Clothing,383.12,Standard,No,Yes,1.7,9
+C1546,Female,36,Home,412.98,Standard,No,Yes,2.3,1
+C1547,Male,39,Electronics,1361.13,Express,No,Yes,1.5,10
+C1548,Female,24,Electronics,3388.0,Next Day,Yes,No,5.0,18
+C1549,Female,30,Electronics,2189.89,Next Day,No,Yes,2.1,1
+C1550,Male,46,Sports,637.58,Express,No,No,2.5,5
+C1551,Female,61,Books,632.1,Express,Yes,No,4.0,17
+C1552,Male,36,Electronics,3317.55,Standard,No,Yes,1.9,5
+C1553,Male,59,Sports,205.35,Standard,No,Yes,2.7,7
+C1554,Female,21,Electronics,3221.63,Standard,No,No,3.7,5
+C1555,Male,20,Electronics,2056.29,Express,Yes,No,4.0,47
+C1556,Male,24,Beauty,288.25,Standard,No,No,4.3,6
+C1557,Non-binary,18,Clothing,360.11,Express,No,Yes,1.6,4
+C1558,Male,21,Clothing,229.22,Express,No,Yes,2.2,6
+C1559,Male,48,Clothing,119.88,Next Day,No,Yes,4.4,0
+C1560,Male,43,Electronics,1790.85,Standard,No,No,1.1,9
+C1561,Male,63,Beauty,364.02,Standard,No,No,3.6,6
+C1562,Female,18,Electronics,2393.6,Standard,No,Yes,1.4,6
+C1563,Female,41,Clothing,311.42,Standard,No,Yes,2.0,6
+C1564,Male,54,Clothing,120.92,Express,No,Yes,2.3,1
+C1565,Male,18,Electronics,3401.16,Express,No,Yes,2.1,6
+C1566,Female,44,Electronics,937.03,Standard,No,Yes,2.7,8
+C1567,Male,21,Sports,490.91,Standard,No,Yes,4.3,2
+C1568,Male,56,Beauty,957.59,Standard,No,No,1.2,3
+C1569,Male,35,Electronics,2908.68,Express,Yes,No,4.4,34
+C1570,Male,32,Clothing,172.79,Standard,No,No,1.9,7
+C1571,Male,65,Home,177.44,Express,Yes,No,4.0,11
+C1572,Male,22,Electronics,1649.69,Express,No,No,1.4,1
+C1573,Male,25,Electronics,1102.0,Next Day,Yes,No,4.4,41
+C1574,Female,37,Electronics,2412.15,Express,Yes,No,4.5,30
+C1575,Male,53,Home,649.68,Next Day,Yes,Yes,5.0,9
+C1576,Female,58,Sports,344.35,Express,Yes,No,4.4,21
+C1577,Female,32,Electronics,830.64,Next Day,No,No,1.8,3
+C1578,Female,37,Home,996.29,Standard,No,Yes,1.6,7
+C1579,Male,56,Clothing,58.91,Next Day,Yes,No,3.7,5
+C1580,Male,21,Home,312.22,Standard,Yes,No,3.9,15
+C1581,Male,36,Electronics,1887.31,Standard,No,Yes,3.4,4
+C1582,Male,57,Clothing,81.48,Next Day,Yes,No,3.6,50
+C1583,Male,24,Electronics,2143.48,Standard,Yes,No,4.1,12
+C1584,Male,34,Clothing,176.51,Next Day,Yes,No,4.1,46
+C1585,Male,29,Beauty,518.52,Next Day,Yes,No,4.2,30
+C1586,Male,45,Sports,1023.49,Express,Yes,No,3.9,42
+C1587,Female,46,Clothing,235.49,Express,Yes,No,3.6,29
+C1588,Male,64,Books,518.48,Express,No,No,4.0,3
+C1589,Male,60,Clothing,39.61,Express,No,No,1.1,9
+C1590,Male,20,Electronics,1654.29,Next Day,Yes,No,4.9,23
+C1591,Male,34,Electronics,2137.92,Standard,No,No,1.7,2
+C1592,Female,20,Electronics,1219.1,Standard,No,Yes,2.9,10
+C1593,Female,31,Electronics,3310.42,Express,Yes,No,4.1,11
+C1594,Male,48,Beauty,952.83,Express,Yes,No,3.8,31
+C1595,Male,18,Electronics,2325.71,Standard,No,Yes,3.3,8
+C1596,Female,36,Electronics,2555.55,Next Day,Yes,No,4.9,49
+C1597,Female,19,Electronics,1232.67,Standard,No,No,3.1,9
+C1598,Prefer not to say,39,Electronics,1664.15,Express,Yes,No,4.9,18
+C1599,Female,34,Electronics,1682.3,Next Day,Yes,No,3.6,8
+C1600,Male,23,Electronics,3454.29,Standard,No,No,2.9,1
+C1601,Female,34,Home,535.02,Standard,No,Yes,4.0,3
+C1602,Female,48,Home,190.82,Express,Yes,Yes,3.7,14
+C1603,Female,42,Beauty,588.05,Express,No,Yes,1.7,2
+C1604,Male,68,Books,43.82,Standard,No,Yes,2.4,8
+C1605,Male,22,Electronics,3271.92,Standard,No,Yes,2.5,2
+C1606,Male,42,Beauty,751.26,Express,Yes,No,4.4,24
+C1607,Male,20,Electronics,2146.9,Standard,Yes,No,4.8,35
+C1608,Male,42,Electronics,348.59,Express,No,Yes,1.3,5
+C1609,Female,35,Electronics,2091.11,Standard,No,Yes,3.3,8
+C1610,Male,33,Electronics,3269.31,Next Day,Yes,No,4.1,50
+C1611,Male,27,Electronics,2681.89,Express,Yes,No,4.8,22
+C1612,Female,34,Clothing,455.15,Express,No,Yes,2.1,3
+C1613,Male,34,Electronics,726.94,Express,No,Yes,1.9,4
+C1614,Male,67,Home,765.25,Standard,No,Yes,3.5,7
+C1615,Non-binary,23,Electronics,3290.48,Standard,No,Yes,3.4,1
+C1616,Female,30,Beauty,915.57,Next Day,Yes,No,4.9,10
+C1617,Male,50,Clothing,98.18,Standard,No,No,4.2,6
+C1618,Prefer not to say,47,Books,598.25,Express,No,No,2.0,6
+C1619,Female,18,Electronics,613.57,Next Day,Yes,No,4.8,14
+C1620,Female,27,Sports,99.06,Express,No,No,3.0,8
+C1621,Female,43,Electronics,856.68,Standard,No,No,2.6,6
+C1622,Female,19,Electronics,2209.27,Express,No,No,2.2,8
+C1623,Male,35,Home,863.4,Next Day,Yes,No,4.7,33
+C1624,Male,33,Electronics,494.91,Standard,No,Yes,1.6,7
+C1625,Female,39,Beauty,641.59,Next Day,Yes,No,3.9,49
+C1626,Male,65,Home,828.58,Express,No,Yes,1.4,6
+C1627,Male,24,Electronics,2890.99,Standard,Yes,No,4.3,47
+C1628,Female,45,Electronics,2074.44,Express,Yes,No,4.7,40
+C1629,Female,30,Beauty,783.92,Standard,No,No,2.0,3
+C1630,Female,39,Electronics,3310.13,Express,No,Yes,3.0,2
+C1631,Male,38,Beauty,560.12,Standard,No,Yes,3.4,7
+C1632,Male,40,Books,1072.85,Standard,No,No,3.4,8
+C1633,Male,54,Beauty,874.03,Express,No,Yes,4.4,7
+C1634,Female,38,Home,1048.03,Standard,No,Yes,3.1,1
+C1635,Female,43,Clothing,28.25,Standard,No,No,3.0,2
+C1636,Male,64,Books,378.0,Next Day,No,Yes,4.2,8
+C1637,Male,20,Electronics,2225.86,Standard,No,No,2.9,7
+C1638,Female,37,Electronics,237.67,Next Day,No,No,3.4,9
+C1639,Female,35,Home,1071.98,Standard,No,No,2.5,10
+C1640,Female,31,Electronics,2056.19,Standard,No,Yes,1.5,3
+C1641,Male,67,Beauty,883.97,Standard,No,Yes,4.3,5
+C1642,Male,50,Beauty,18.49,Standard,No,Yes,2.7,6
+C1643,Non-binary,25,Electronics,2415.81,Express,No,Yes,1.8,1
+C1644,Female,39,Clothing,65.42,Next Day,Yes,No,3.5,30
+C1645,Female,53,Clothing,185.73,Standard,No,No,3.9,8
+C1646,Non-binary,25,Home,966.36,Next Day,Yes,Yes,4.1,39
+C1647,Male,56,Beauty,191.95,Standard,No,Yes,2.4,6
+C1648,Female,22,Beauty,917.46,Standard,No,No,4.5,6
+C1649,Male,18,Clothing,360.99,Next Day,Yes,No,3.5,42
+C1650,Male,54,Clothing,31.42,Standard,No,Yes,3.0,3
+C1651,Female,29,Clothing,56.62,Next Day,Yes,Yes,4.3,18
+C1652,Female,37,Clothing,186.77,Express,Yes,No,4.3,23
+C1653,Female,44,Home,601.09,Standard,No,No,2.0,2
+C1654,Female,58,Clothing,497.32,Express,No,Yes,4.4,9
+C1655,Male,39,Clothing,143.33,Standard,No,Yes,3.7,7
+C1656,Male,36,Home,839.69,Standard,No,Yes,1.9,6
+C1657,Female,44,Sports,309.27,Next Day,Yes,No,3.9,13
+C1658,Female,19,Clothing,401.0,Standard,No,No,3.9,9
+C1659,Female,22,Clothing,272.9,Standard,No,Yes,3.1,2
+C1660,Female,41,Sports,1061.83,Express,Yes,No,4.3,45
+C1661,Male,46,Clothing,118.27,Express,Yes,No,4.8,9
+C1662,Female,19,Clothing,492.49,Express,Yes,No,4.4,16
+C1663,Male,48,Home,1037.21,Standard,No,No,2.1,2
+C1664,Female,30,Books,997.16,Standard,No,Yes,2.4,9
+C1665,Female,43,Electronics,2682.54,Standard,No,Yes,3.0,4
+C1666,Female,18,Electronics,455.33,Express,No,Yes,1.0,6
+C1667,Female,40,Electronics,3301.27,Express,No,Yes,2.7,0
+C1668,Male,43,Clothing,462.32,Standard,No,Yes,3.8,10
+C1669,Female,42,Clothing,294.09,Express,Yes,No,4.0,22
+C1670,Male,17,Clothing,78.46,Express,No,Yes,3.8,1
+C1671,Male,26,Electronics,895.8,Express,No,Yes,2.3,9
+C1672,Female,32,Beauty,785.59,Standard,No,Yes,2.4,6
+C1673,Prefer not to say,51,Home,486.57,Express,Yes,No,3.9,39
+C1674,Female,45,Clothing,184.49,Express,No,No,3.9,5
+C1675,Male,36,Books,161.4,Standard,No,Yes,1.4,2
+C1676,Female,31,Electronics,334.64,Express,No,Yes,1.1,0
+C1677,Female,40,Electronics,686.63,Standard,No,Yes,2.2,6
+C1678,Female,23,Electronics,3375.22,Express,Yes,No,4.4,38
+C1679,Male,41,Electronics,1618.75,Express,No,Yes,2.2,7
+C1680,Female,39,Sports,420.77,Standard,Yes,Yes,4.0,15
+C1681,Female,26,Electronics,896.48,Next Day,Yes,No,3.6,19
+C1682,Male,39,Electronics,1928.43,Standard,No,No,4.0,3
+C1683,Female,28,Clothing,116.88,Standard,No,Yes,1.1,6
+C1684,Male,54,Clothing,476.7,Next Day,Yes,No,4.3,30
+C1685,Female,48,Clothing,114.6,Standard,No,Yes,2.3,4
+C1686,Female,33,Beauty,437.33,Express,Yes,No,4.6,35
+C1687,Female,21,Home,684.66,Express,Yes,No,5.0,11
+C1688,Male,44,Electronics,794.53,Next Day,Yes,No,4.5,6
+C1689,Female,46,Sports,358.95,Express,No,Yes,4.3,6
+C1690,Female,36,Beauty,20.26,Express,No,Yes,2.3,1
+C1691,Male,36,Books,408.31,Express,No,Yes,1.4,10
+C1692,Male,32,Electronics,1231.48,Standard,No,Yes,1.4,1
+C1693,Male,37,Electronics,3396.45,Standard,No,Yes,1.5,7
+C1694,Female,23,Electronics,1061.34,Standard,No,Yes,1.1,8
+C1695,Female,42,Electronics,1146.27,Standard,No,No,1.1,2
+C1696,Male,23,Electronics,3315.72,Express,Yes,No,4.0,28
+C1697,Female,40,Electronics,3282.49,Standard,No,Yes,2.0,1
+C1698,Female,37,Electronics,2520.86,Express,Yes,No,4.6,41
+C1699,Male,36,Electronics,144.81,Next Day,Yes,No,4.8,7
+C1700,Female,39,Electronics,3188.72,Standard,No,No,1.8,4
+C1701,Male,33,Electronics,1399.15,Standard,No,Yes,1.2,3
+C1702,Female,23,Clothing,449.73,Standard,No,Yes,3.3,3
+C1703,Female,41,Electronics,3088.38,Express,No,No,1.5,5
+C1704,Female,38,Electronics,3355.79,Standard,No,Yes,1.5,9
+C1705,Male,20,Electronics,2600.47,Next Day,Yes,No,4.0,38
+C1706,Female,31,Home,693.25,Next Day,No,Yes,1.0,10
+C1707,Male,42,Electronics,1994.64,Next Day,Yes,No,3.5,25
+C1708,Female,58,Clothing,108.95,Standard,No,No,1.2,8
+C1709,Female,18,Electronics,1909.71,Standard,No,Yes,4.0,2
+C1710,Male,41,Clothing,386.29,Standard,No,No,2.4,7
+C1711,Female,37,Electronics,991.72,Express,No,No,1.6,7
+C1712,Female,30,Clothing,398.29,Express,Yes,No,4.0,22
+C1713,Male,18,Books,411.84,Standard,No,Yes,2.2,5
+C1714,Male,20,Electronics,557.8,Standard,No,Yes,3.9,10
+C1715,Male,45,Electronics,937.8,Next Day,Yes,No,3.8,26
+C1716,Male,30,Home,1188.63,Next Day,No,Yes,2.1,8
+C1717,Male,41,Clothing,370.05,Express,No,Yes,3.5,4
+C1718,Male,19,Electronics,1174.76,Next Day,Yes,No,3.6,43
+C1719,Male,26,Electronics,812.95,Express,Yes,No,3.5,35
+C1720,Female,35,Clothing,147.88,Standard,Yes,No,3.7,48
+C1721,Female,23,Electronics,3189.23,Express,Yes,No,4.2,32
+C1722,Female,38,Books,300.48,Standard,No,No,4.5,4
+C1723,Female,28,Electronics,1753.18,Standard,No,No,2.7,2
+C1724,Female,50,Clothing,21.09,Standard,No,Yes,3.0,2
+C1725,Female,45,Electronics,571.96,Standard,No,No,1.5,3
+C1726,Female,66,Beauty,235.27,Express,No,No,1.7,7
+C1727,Male,43,Sports,1194.57,Next Day,Yes,No,3.8,50
+C1728,Male,38,Electronics,1852.46,Standard,No,Yes,4.3,8
+C1729,Female,27,Beauty,1181.01,Standard,Yes,No,4.6,22
+C1730,Prefer not to say,40,Electronics,1951.71,Express,No,No,3.8,9
+C1731,Female,38,Home,790.64,Express,Yes,No,3.7,42
+C1732,Female,33,Clothing,218.84,Next Day,Yes,No,4.8,11
+C1733,Male,41,Clothing,488.36,Express,Yes,No,3.6,28
+C1734,Female,40,Clothing,369.67,Standard,No,Yes,3.6,4
+C1735,Female,37,Clothing,273.04,Standard,No,Yes,2.9,9
+C1736,Male,29,Clothing,461.84,Express,No,Yes,3.2,2
+C1737,Female,29,Electronics,1618.95,Express,No,Yes,4.4,8
+C1738,Female,45,Books,1169.29,Express,Yes,No,4.2,8
+C1739,Female,35,Electronics,1587.48,Express,Yes,No,4.1,12
+C1740,Male,36,Electronics,1143.21,Next Day,Yes,No,4.4,6
+C1741,Male,56,Clothing,385.89,Standard,No,No,3.3,3
+C1742,Male,37,Electronics,1826.1,Standard,No,No,4.3,9
+C1743,Male,28,Home,475.29,Next Day,Yes,No,3.6,34
+C1744,Female,25,Sports,865.78,Standard,No,Yes,2.1,7
+C1745,Male,38,Books,1128.93,Standard,No,Yes,2.4,1
+C1746,Non-binary,54,Clothing,392.08,Next Day,Yes,No,4.6,23
+C1747,Male,41,Clothing,208.21,Next Day,Yes,No,4.0,21
+C1748,Female,20,Beauty,1043.63,Next Day,Yes,No,3.8,28
+C1749,Male,59,Books,196.92,Express,Yes,No,5.0,13
+C1750,Male,26,Sports,328.92,Next Day,Yes,No,4.5,42
+C1751,Female,37,Clothing,324.04,Standard,No,No,3.2,7
+C1752,Female,35,Electronics,2186.23,Next Day,Yes,No,4.3,31
+C1753,Female,21,Home,542.21,Standard,No,Yes,4.3,2
+C1754,Male,33,Electronics,228.43,Standard,No,Yes,2.1,4
+C1755,Male,36,Electronics,1948.1,Express,Yes,Yes,3.9,45
+C1756,Female,33,Beauty,616.6,Standard,No,No,1.8,6
+C1757,Male,35,Clothing,67.13,Express,No,No,2.4,4
+C1758,Male,42,Electronics,1245.4,Express,No,Yes,1.1,6
+C1759,Female,40,Clothing,442.38,Standard,No,Yes,2.5,1
+C1760,Female,23,Clothing,375.4,Standard,No,Yes,3.3,4
+C1761,Female,48,Beauty,265.75,Next Day,Yes,No,3.7,37
+C1762,Female,39,Clothing,281.38,Express,No,No,3.4,3
+C1763,Non-binary,59,Home,429.74,Standard,No,Yes,3.9,7
+C1764,Male,44,Electronics,747.96,Next Day,No,Yes,3.7,7
+C1765,Female,29,Sports,812.47,Express,No,No,1.8,4
+C1766,Female,28,Electronics,2062.82,Standard,No,Yes,3.5,7
+C1767,Male,49,Beauty,30.16,Standard,No,Yes,3.5,0
+C1768,Male,41,Clothing,489.7,Next Day,Yes,Yes,4.7,24
+C1769,Male,21,Sports,1134.8,Express,Yes,No,4.8,31
+C1770,Male,21,Sports,1199.79,Express,No,Yes,1.9,1
+C1771,Male,20,Clothing,474.47,Next Day,Yes,No,4.6,23
+C1772,Female,47,Books,398.71,Standard,No,Yes,3.7,3
+C1773,Male,66,Home,561.09,Standard,No,Yes,4.2,3
+C1774,Male,37,Books,1073.74,Standard,No,Yes,2.7,10
+C1775,Male,21,Electronics,2608.68,Standard,No,No,1.8,8
+C1776,Female,42,Electronics,3383.63,Express,No,Yes,2.5,10
+C1777,Female,38,Beauty,472.34,Standard,No,Yes,4.0,1
+C1778,Female,20,Electronics,3295.62,Express,Yes,No,4.2,37
+C1779,Female,33,Clothing,41.37,Next Day,Yes,No,4.8,7
+C1780,Male,21,Electronics,3325.63,Next Day,Yes,No,3.6,20
+C1781,Male,44,Electronics,2379.95,Express,No,Yes,1.7,5
+C1782,Male,22,Beauty,613.65,Next Day,Yes,No,4.9,20
+C1783,Male,41,Electronics,2257.25,Next Day,Yes,No,4.7,41
+C1784,Male,35,Electronics,2317.22,Next Day,Yes,No,4.1,33
+C1785,Female,64,Beauty,731.23,Standard,No,Yes,3.2,1
+C1786,Female,29,Beauty,351.5,Next Day,No,Yes,1.3,0
+C1787,Female,55,Clothing,124.45,Standard,No,Yes,3.5,7
+C1788,Male,43,Beauty,707.4,Standard,No,Yes,2.7,10
+C1789,Male,38,Home,197.14,Express,Yes,No,4.5,41
+C1790,Female,35,Clothing,119.6,Express,No,Yes,1.7,0
+C1791,Female,38,Home,39.92,Standard,No,Yes,2.4,7
+C1792,Female,37,Electronics,2827.68,Next Day,Yes,No,3.5,19
+C1793,Male,22,Sports,1109.37,Next Day,Yes,No,4.6,17
+C1794,Male,26,Books,550.92,Express,No,Yes,3.6,5
+C1795,Male,39,Home,1187.33,Standard,No,Yes,1.8,9
+C1796,Male,35,Electronics,2822.31,Express,No,No,2.0,2
+C1797,Female,30,Home,758.12,Standard,No,No,2.4,1
+C1798,Female,60,Sports,345.16,Next Day,Yes,No,4.3,5
+C1799,Male,21,Books,260.19,Express,No,Yes,1.8,1
+C1800,Male,19,Beauty,242.13,Express,No,Yes,1.4,4
+C1801,Female,45,Electronics,2560.85,Next Day,Yes,Yes,4.0,31
+C1802,Male,38,Home,996.46,Standard,No,Yes,1.9,10
+C1803,Male,25,Sports,995.28,Standard,No,Yes,1.9,1
+C1804,Female,24,Home,1125.21,Standard,No,Yes,4.5,0
+C1805,Male,54,Sports,680.53,Express,No,Yes,4.2,4
+C1806,Male,41,Electronics,1481.58,Standard,No,No,1.9,5
+C1807,Male,64,Home,203.03,Express,Yes,No,4.1,12
+C1808,Male,51,Home,350.61,Express,Yes,No,4.1,44
+C1809,Female,43,Electronics,668.55,Next Day,Yes,No,4.6,47
+C1810,Female,18,Clothing,354.76,Standard,No,Yes,1.4,4
+C1811,Male,36,Electronics,1797.39,Next Day,Yes,No,4.5,18
+C1812,Male,37,Electronics,354.46,Next Day,Yes,No,4.6,39
+C1813,Male,20,Electronics,1416.89,Standard,No,No,3.4,1
+C1814,Female,33,Home,21.69,Next Day,Yes,No,4.9,23
+C1815,Female,52,Clothing,178.21,Next Day,Yes,No,3.5,26
+C1816,Male,57,Beauty,767.06,Next Day,Yes,No,5.0,9
+C1817,Female,32,Electronics,3364.86,Express,Yes,No,4.9,34
+C1818,Female,41,Electronics,2301.74,Standard,Yes,No,3.7,11
+C1819,Male,51,Clothing,170.14,Standard,No,No,3.0,9
+C1820,Prefer not to say,42,Sports,456.25,Standard,No,Yes,2.3,8
+C1821,Male,22,Electronics,1309.0,Express,No,No,1.5,3
+C1822,Female,35,Clothing,298.33,Standard,No,No,4.5,3
+C1823,Male,41,Home,899.44,Express,No,No,3.4,6
+C1824,Male,38,Home,250.89,Next Day,Yes,No,4.6,31
+C1825,Non-binary,47,Books,481.8,Standard,No,Yes,3.5,0
+C1826,Male,27,Electronics,976.56,Standard,No,No,2.9,7
+C1827,Male,37,Beauty,1166.76,Next Day,Yes,No,4.1,23
+C1828,Male,55,Clothing,52.17,Next Day,Yes,No,3.5,5
+C1829,Male,34,Clothing,297.82,Standard,No,Yes,1.7,3
+C1830,Female,48,Home,798.79,Standard,No,Yes,1.4,4
+C1831,Female,40,Electronics,2479.25,Standard,No,Yes,2.1,8
+C1832,Female,42,Electronics,364.94,Standard,No,Yes,3.1,9
+C1833,Female,28,Electronics,3338.21,Standard,No,No,3.5,2
+C1834,Male,47,Sports,977.99,Standard,No,Yes,2.5,0
+C1835,Male,65,Beauty,1176.05,Standard,No,Yes,1.4,9
+C1836,Female,29,Electronics,1654.27,Next Day,Yes,No,4.7,38
+C1837,Female,68,Sports,781.33,Standard,No,Yes,4.0,5
+C1838,Male,33,Home,389.26,Standard,No,Yes,2.5,7
+C1839,Female,34,Home,474.17,Express,No,Yes,2.9,8
+C1840,Male,26,Clothing,381.86,Standard,No,No,3.9,7
+C1841,Female,43,Electronics,3270.49,Next Day,Yes,No,4.8,26
+C1842,Male,33,Electronics,2404.37,Express,Yes,No,4.4,41
+C1843,Male,20,Sports,953.0,Express,Yes,No,4.3,32
+C1844,Female,47,Home,164.92,Standard,No,Yes,4.4,8
+C1845,Female,24,Electronics,900.93,Next Day,Yes,No,3.8,38
+C1846,Male,68,Sports,708.75,Standard,No,Yes,3.4,2
+C1847,Female,44,Electronics,745.21,Express,Yes,No,4.7,22
+C1848,Female,30,Clothing,452.43,Standard,No,Yes,4.1,7
+C1849,Female,42,Sports,91.31,Express,No,Yes,1.7,2
+C1850,Male,64,Home,568.92,Express,Yes,No,3.8,36
+C1851,Male,46,Books,1114.23,Standard,No,No,1.4,3
+C1852,Female,38,Electronics,582.54,Standard,No,No,1.0,3
+C1853,Male,33,Sports,1193.38,Express,Yes,No,4.4,43
+C1854,Female,53,Home,1126.71,Express,No,No,1.2,2
+C1855,Female,34,Clothing,55.83,Standard,No,Yes,3.7,0
+C1856,Female,30,Beauty,323.46,Standard,No,Yes,3.8,8
+C1857,Male,63,Sports,1054.93,Next Day,Yes,No,3.8,23
+C1858,Male,38,Clothing,26.92,Express,Yes,No,4.7,48
+C1859,Female,44,Electronics,979.52,Express,No,Yes,2.5,10
+C1860,Male,36,Electronics,3384.99,Next Day,Yes,No,3.7,49
+C1861,Female,25,Electronics,2699.04,Standard,No,No,1.3,3
+C1862,Male,65,Beauty,270.65,Express,No,Yes,1.4,8
+C1863,Male,22,Home,1128.12,Standard,No,Yes,3.0,2
+C1864,Male,42,Electronics,1561.42,Standard,No,No,3.3,8
+C1865,Female,52,Clothing,260.69,Express,No,Yes,1.5,0
+C1866,Female,36,Electronics,2193.53,Express,No,Yes,1.8,2
+C1867,Female,68,Home,415.63,Express,Yes,No,4.8,45
+C1868,Female,56,Beauty,1147.91,Standard,No,Yes,1.8,9
+C1869,Female,46,Clothing,499.34,Express,No,Yes,4.3,10
+C1870,Female,23,Clothing,364.01,Standard,No,No,2.7,10
+C1871,Female,33,Beauty,76.08,Standard,No,No,1.6,1
+C1872,Female,58,Sports,345.41,Express,No,Yes,2.5,2
+C1873,Male,42,Books,894.78,Next Day,Yes,No,3.6,48
+C1874,Female,37,Clothing,292.73,Standard,No,Yes,3.8,4
+C1875,Male,62,Sports,473.35,Standard,No,Yes,1.2,5
+C1876,Female,69,Home,114.89,Express,Yes,No,4.9,6
+C1877,Male,31,Electronics,1094.13,Standard,No,Yes,4.0,5
+C1878,Female,22,Clothing,318.01,Standard,Yes,No,5.0,35
+C1879,Male,70,Home,744.03,Express,No,No,3.3,0
+C1880,Male,58,Clothing,344.02,Standard,No,No,2.5,6
+C1881,Male,44,Electronics,3228.72,Next Day,Yes,No,4.0,7
+C1882,Female,21,Clothing,366.83,Standard,Yes,No,4.1,5
+C1883,Female,63,Sports,131.0,Next Day,Yes,Yes,4.7,23
+C1884,Male,37,Beauty,414.98,Standard,No,No,3.6,0
+C1885,Female,30,Electronics,2303.25,Standard,No,Yes,2.4,5
+C1886,Male,22,Clothing,422.47,Express,Yes,No,4.8,18
+C1887,Female,50,Beauty,515.91,Standard,No,Yes,4.1,7
+C1888,Male,33,Electronics,542.18,Express,Yes,No,4.2,32
+C1889,Male,21,Books,779.44,Standard,No,No,2.2,3
+C1890,Female,44,Clothing,249.88,Express,Yes,No,4.2,39
+C1891,Male,52,Home,958.98,Standard,No,No,1.1,8
+C1892,Female,42,Electronics,3334.47,Express,Yes,No,5.0,14
+C1893,Female,58,Sports,840.15,Standard,No,Yes,2.9,1
+C1894,Female,49,Home,288.03,Standard,No,Yes,1.8,9
+C1895,Male,65,Home,799.12,Standard,No,Yes,3.5,1
+C1896,Male,29,Electronics,2769.41,Next Day,Yes,No,3.5,29
+C1897,Male,39,Electronics,106.51,Standard,No,Yes,3.3,2
+C1898,Male,34,Sports,375.23,Next Day,Yes,No,4.5,37
+C1899,Male,41,Books,610.38,Express,Yes,Yes,3.8,6
+C1900,Female,40,Electronics,2969.21,Standard,No,No,3.2,9
+C1901,Male,28,Clothing,421.71,Standard,No,No,4.2,7
+C1902,Female,57,Clothing,48.93,Next Day,No,Yes,2.6,0
+C1903,Female,37,Electronics,403.14,Standard,No,Yes,1.1,7
+C1904,Female,26,Clothing,295.41,Standard,No,Yes,1.4,8
+C1905,Female,17,Clothing,475.46,Express,No,Yes,2.2,1
+C1906,Male,65,Books,1072.95,Next Day,Yes,Yes,4.6,34
+C1907,Female,59,Home,403.27,Standard,No,No,2.4,4
+C1908,Female,49,Beauty,637.04,Express,No,No,3.7,7
+C1909,Male,38,Sports,1185.81,Next Day,Yes,No,4.2,12
+C1910,Male,55,Clothing,325.26,Standard,No,Yes,1.8,2
+C1911,Female,41,Beauty,111.49,Standard,No,Yes,3.3,7
+C1912,Female,36,Electronics,1511.73,Standard,No,Yes,3.0,5
+C1913,Female,19,Clothing,22.73,Express,Yes,No,3.6,25
+C1914,Female,32,Electronics,3318.45,Standard,No,No,4.2,6
+C1915,Male,25,Electronics,2338.93,Express,No,Yes,3.1,9
+C1916,Male,31,Sports,91.97,Next Day,Yes,No,4.6,22
+C1917,Female,48,Home,932.24,Standard,No,No,1.5,5
+C1918,Female,35,Clothing,69.31,Standard,No,Yes,3.3,0
+C1919,Female,22,Electronics,2830.07,Express,No,Yes,3.0,5
+C1920,Female,28,Electronics,1661.1,Standard,No,No,1.7,5
+C1921,Male,42,Electronics,470.87,Express,Yes,No,4.5,12
+C1922,Male,34,Electronics,210.21,Standard,No,Yes,3.4,4
+C1923,Male,28,Beauty,625.64,Standard,No,Yes,4.2,1
+C1924,Female,36,Electronics,2148.98,Next Day,Yes,No,3.5,48
+C1925,Female,25,Sports,1052.06,Standard,No,Yes,3.9,10
+C1926,Male,21,Clothing,356.98,Standard,No,No,2.7,6
+C1927,Female,39,Sports,908.2,Standard,No,Yes,4.0,3
+C1928,Male,53,Home,592.46,Standard,No,No,4.1,2
+C1929,Female,23,Sports,1164.56,Express,No,No,3.1,10
+C1930,Male,69,Home,1085.5,Standard,No,Yes,4.5,5
+C1931,Female,32,Clothing,188.6,Next Day,Yes,No,3.6,29
+C1932,Female,22,Beauty,839.13,Next Day,Yes,No,4.6,45
+C1933,Male,65,Beauty,67.85,Standard,No,No,3.0,2
+C1934,Male,54,Sports,666.06,Express,No,No,2.0,7
+C1935,Female,42,Beauty,644.98,Express,No,Yes,3.5,5
+C1936,Female,70,Home,935.74,Standard,Yes,No,4.0,13
+C1937,Male,19,Electronics,2690.56,Standard,No,Yes,1.2,6
+C1938,Male,22,Home,270.14,Standard,No,Yes,2.5,2
+C1939,Male,49,Home,126.22,Standard,No,Yes,3.5,10
+C1940,Female,58,Home,409.54,Standard,No,Yes,1.4,0
+C1941,Female,33,Home,369.05,Express,Yes,No,4.2,45
+C1942,Female,31,Electronics,1121.07,Express,No,No,2.1,3
+C1943,Male,70,Books,1082.23,Standard,No,Yes,1.9,6
+C1944,Male,19,Clothing,162.38,Express,No,Yes,2.9,3
+C1945,Male,35,Electronics,3083.48,Express,No,No,2.9,6
+C1946,Female,45,Books,343.03,Standard,Yes,No,5.0,18
+C1947,Non-binary,64,Sports,760.86,Next Day,No,No,2.0,6
+C1948,Male,28,Clothing,103.15,Standard,No,Yes,4.0,3
+C1949,Female,35,Electronics,2342.45,Standard,No,No,3.9,8
+C1950,Male,24,Clothing,139.03,Standard,No,Yes,2.6,8
+C1951,Male,28,Electronics,1500.04,Express,Yes,No,3.8,32
+C1952,Female,67,Sports,96.73,Standard,No,Yes,1.5,2
+C1953,Male,41,Clothing,56.94,Express,Yes,No,4.5,12
+C1954,Male,35,Electronics,518.02,Express,Yes,No,4.0,40
+C1955,Female,25,Books,522.22,Standard,No,Yes,1.3,7
+C1956,Female,24,Electronics,2260.68,Standard,No,Yes,4.4,2
+C1957,Female,45,Books,429.56,Next Day,Yes,No,4.5,17
+C1958,Non-binary,37,Sports,1050.25,Standard,No,No,3.4,2
+C1959,Female,38,Home,501.92,Standard,No,Yes,1.7,8
+C1960,Male,57,Beauty,669.41,Express,No,Yes,2.2,7
+C1961,Female,42,Home,1099.89,Standard,No,Yes,2.3,1
+C1962,Female,58,Clothing,107.62,Standard,No,No,3.7,2
+C1963,Male,23,Home,172.98,Next Day,Yes,No,4.7,6
+C1964,Female,46,Clothing,308.6,Next Day,Yes,Yes,4.6,37
+C1965,Female,30,Beauty,758.2,Express,Yes,No,3.7,17
+C1966,Female,43,Sports,411.53,Express,No,No,1.4,9
+C1967,Female,43,Electronics,1017.93,Standard,No,Yes,1.8,10
+C1968,Male,21,Electronics,3387.1,Standard,No,Yes,2.9,4
+C1969,Female,40,Clothing,78.34,Express,Yes,Yes,3.7,25
+C1970,Male,59,Clothing,472.52,Standard,No,Yes,2.3,7
+C1971,Female,26,Clothing,22.8,Express,No,No,3.0,6
+C1972,Female,52,Clothing,111.52,Next Day,Yes,No,3.9,45
+C1973,Female,42,Clothing,351.77,Standard,No,Yes,2.2,4
+C1974,Female,21,Clothing,38.74,Standard,No,Yes,2.9,6
+C1975,Male,56,Clothing,286.75,Standard,Yes,No,4.8,38
+C1976,Female,22,Clothing,34.53,Express,Yes,No,4.4,32
+C1977,Male,69,Sports,315.88,Standard,No,Yes,1.5,10
+C1978,Male,30,Books,434.19,Next Day,Yes,Yes,4.8,10
+C1979,Female,39,Clothing,458.9,Express,Yes,No,4.5,44
+C1980,Non-binary,20,Electronics,2213.57,Standard,No,Yes,1.5,5
+C1981,Male,46,Clothing,429.26,Express,Yes,No,4.7,41
+C1982,Female,63,Sports,678.45,Express,No,Yes,2.5,1
+C1983,Prefer not to say,43,Books,77.65,Express,No,No,1.4,9
+C1984,Male,25,Electronics,2759.04,Express,No,Yes,2.0,1
+C1985,Male,24,Electronics,3363.85,Express,Yes,No,4.2,7
+C1986,Male,44,Electronics,2870.7,Next Day,No,No,3.6,5
+C1987,Female,18,Electronics,3120.3,Express,Yes,No,4.8,19
+C1988,Female,21,Books,865.7,Express,Yes,No,4.1,16
+C1989,Female,25,Electronics,2970.91,Next Day,Yes,No,4.9,11
+C1990,Male,49,Home,938.99,Next Day,Yes,No,4.5,9
+C1991,Male,41,Electronics,457.02,Standard,Yes,No,4.0,7
+C1992,Male,40,Electronics,2583.82,Express,Yes,No,3.9,42
+C1993,Male,47,Home,709.92,Express,No,Yes,2.2,2
+C1994,Male,19,Electronics,1276.23,Express,No,Yes,1.3,2
+C1995,Female,36,Electronics,2121.05,Next Day,Yes,No,3.9,19
+C1996,Female,65,Home,703.05,Standard,No,Yes,3.2,5
+C1997,Male,22,Electronics,3049.48,Next Day,Yes,No,4.2,21
+C1998,Female,17,Clothing,132.98,Next Day,Yes,No,4.0,15
+C1999,Male,22,Home,1025.32,Standard,No,No,1.8,9
+C2000,Female,53,Clothing,400.82,Standard,No,Yes,1.8,4
+C2001,Female,36,Electronics,1311.99,Standard,No,Yes,3.5,2
+C2002,Female,53,Home,382.71,Next Day,Yes,No,4.1,30
+C2003,Female,28,Clothing,484.68,Standard,No,Yes,3.7,2
+C2004,Female,56,Beauty,642.33,Standard,No,Yes,1.8,1
+C2005,Non-binary,29,Electronics,600.8,Express,Yes,No,3.8,14
+C2006,Non-binary,45,Clothing,271.49,Standard,No,Yes,2.6,5
+C2007,Female,39,Electronics,749.74,Standard,No,Yes,2.0,8
+C2008,Female,31,Electronics,364.57,Standard,No,Yes,2.4,8
+C2009,Male,44,Clothing,467.44,Express,Yes,No,4.8,24
+C2010,Female,57,Clothing,317.72,Standard,No,Yes,1.8,2
+C2011,Male,38,Beauty,773.61,Express,No,Yes,4.0,0
+C2012,Female,26,Electronics,1158.25,Express,Yes,No,3.9,11
+C2013,Female,41,Electronics,172.15,Standard,Yes,No,3.7,18
+C2014,Female,18,Clothing,149.51,Standard,No,No,2.9,9
+C2015,Female,30,Home,138.61,Standard,No,Yes,4.3,8
+C2016,Male,39,Home,657.3,Express,No,No,4.3,6
+C2017,Male,39,Home,178.76,Standard,No,Yes,4.2,3
+C2018,Male,69,Sports,426.55,Next Day,Yes,No,3.9,6
+C2019,Male,47,Clothing,182.41,Next Day,Yes,No,3.8,31
+C2020,Female,49,Clothing,78.23,Standard,No,No,1.0,9
+C2021,Male,34,Electronics,3250.26,Next Day,Yes,No,5.0,50
+C2022,Female,30,Electronics,2468.26,Standard,No,Yes,3.9,7
+C2023,Male,43,Clothing,310.79,Express,Yes,No,4.0,23
+C2024,Male,22,Clothing,104.75,Express,No,No,1.0,2
+C2025,Male,21,Clothing,467.19,Express,No,Yes,1.4,5
+C2026,Male,53,Beauty,94.26,Standard,No,No,3.0,10
+C2027,Female,60,Home,422.39,Next Day,Yes,No,4.0,40
+C2028,Male,45,Electronics,2379.46,Standard,No,Yes,1.1,10
+C2029,Male,63,Books,719.1,Standard,No,Yes,2.8,10
+C2030,Male,42,Clothing,376.83,Express,No,Yes,2.4,0
+C2031,Male,20,Books,724.35,Express,Yes,No,4.5,35
+C2032,Male,20,Electronics,2428.4,Next Day,No,Yes,1.6,6
+C2033,Female,65,Books,1152.86,Standard,No,Yes,1.4,6
+C2034,Male,32,Electronics,2751.08,Express,No,Yes,1.4,3
+C2035,Female,66,Beauty,855.82,Standard,No,Yes,2.1,2
+C2036,Male,23,Beauty,136.84,Standard,No,No,3.8,0
+C2037,Female,31,Sports,160.53,Standard,No,Yes,4.2,6
+C2038,Female,18,Electronics,2088.69,Standard,No,Yes,1.3,4
+C2039,Female,25,Beauty,983.12,Standard,No,No,2.1,1
+C2040,Female,49,Clothing,87.98,Express,Yes,No,4.8,15
+C2041,Female,62,Books,457.64,Standard,No,No,4.0,3
+C2042,Female,68,Beauty,172.2,Standard,Yes,Yes,4.0,26
+C2043,Male,26,Clothing,461.74,Standard,No,Yes,2.7,6
+C2044,Male,68,Sports,317.27,Express,Yes,No,3.6,30
+C2045,Male,23,Electronics,1330.31,Express,No,No,2.3,1
+C2046,Female,61,Books,921.85,Standard,No,No,2.5,2
+C2047,Male,20,Electronics,1884.83,Standard,No,Yes,2.2,10
+C2048,Male,36,Sports,230.26,Express,No,Yes,2.0,0
+C2049,Female,18,Clothing,495.55,Next Day,Yes,No,5.0,49
+C2050,Male,38,Electronics,1164.65,Express,No,Yes,3.0,9
+C2051,Male,22,Clothing,493.35,Next Day,No,Yes,3.7,6
+C2052,Female,44,Clothing,350.92,Standard,No,No,2.4,10
+C2053,Female,57,Home,647.45,Express,Yes,Yes,4.9,42
+C2054,Male,51,Home,380.42,Standard,No,Yes,3.8,10
+C2055,Female,61,Beauty,432.41,Standard,No,No,3.4,7
+C2056,Male,44,Books,607.44,Express,No,Yes,3.5,5
+C2057,Female,31,Clothing,389.61,Standard,No,Yes,3.4,4
+C2058,Female,37,Electronics,3449.0,Standard,No,No,3.9,10
+C2059,Male,19,Beauty,1184.21,Express,Yes,No,4.5,47
+C2060,Male,66,Sports,48.87,Standard,No,No,3.7,1
+C2061,Male,31,Clothing,326.66,Next Day,Yes,No,4.5,19
+C2062,Male,41,Clothing,456.37,Standard,No,Yes,2.5,10
+C2063,Male,65,Home,140.54,Next Day,Yes,No,3.7,6
+C2064,Female,27,Electronics,597.49,Standard,Yes,No,3.5,27
+C2065,Female,56,Home,1149.95,Next Day,Yes,No,3.5,22
+C2066,Female,34,Clothing,83.58,Next Day,Yes,Yes,4.4,33
+C2067,Female,41,Electronics,588.49,Next Day,No,Yes,3.2,7
+C2068,Male,37,Beauty,1141.21,Express,Yes,No,4.2,10
+C2069,Male,53,Sports,50.22,Standard,No,No,1.3,5
+C2070,Female,24,Clothing,292.94,Standard,No,No,3.0,9
+C2071,Female,40,Electronics,1425.64,Standard,Yes,No,4.0,14
+C2072,Male,22,Electronics,2197.02,Standard,Yes,No,3.7,44
+C2073,Male,36,Books,662.49,Express,No,Yes,4.4,1
+C2074,Male,36,Electronics,1283.89,Next Day,No,No,2.3,0
+C2075,Female,37,Clothing,465.86,Express,Yes,No,4.0,46
+C2076,Female,50,Beauty,718.57,Next Day,No,No,3.9,1
+C2077,Female,69,Beauty,290.2,Standard,No,Yes,3.4,6
+C2078,Female,53,Clothing,179.83,Standard,No,No,2.2,7
+C2079,Female,31,Electronics,640.52,Standard,No,No,2.9,2
+C2080,Female,47,Home,988.68,Standard,Yes,No,4.7,40
+C2081,Female,28,Electronics,3077.85,Express,Yes,No,4.9,33
+C2082,Female,18,Electronics,2969.25,Standard,No,Yes,3.7,5
+C2083,Male,23,Electronics,3450.67,Standard,No,No,1.7,7
+C2084,Male,24,Electronics,236.19,Next Day,Yes,No,4.8,27
+C2085,Male,30,Electronics,3403.58,Standard,No,Yes,4.3,2
+C2086,Female,44,Clothing,38.7,Express,No,No,2.9,2
+C2087,Female,53,Clothing,184.93,Next Day,Yes,No,4.9,32
+C2088,Female,26,Sports,385.83,Next Day,Yes,No,4.4,25
+C2089,Male,40,Clothing,353.31,Standard,No,Yes,2.8,4
+C2090,Male,18,Clothing,196.72,Express,No,Yes,2.6,0
+C2091,Female,41,Sports,512.24,Next Day,No,Yes,3.3,1
+C2092,Female,41,Books,89.56,Standard,No,Yes,2.0,3
+C2093,Male,49,Sports,472.35,Next Day,Yes,No,4.6,43
+C2094,Male,55,Clothing,235.12,Next Day,No,Yes,2.9,8
+C2095,Female,19,Sports,1131.14,Standard,No,Yes,4.2,2
+C2096,Male,21,Books,1007.64,Standard,No,No,2.0,3
+C2097,Male,41,Electronics,3412.42,Standard,No,No,3.7,2
+C2098,Male,41,Home,316.91,Standard,No,Yes,1.4,4
+C2099,Male,32,Electronics,3289.57,Standard,No,Yes,3.5,10
+C2100,Female,34,Electronics,2619.02,Next Day,Yes,No,4.8,22
+C2101,Female,32,Electronics,2084.21,Standard,No,Yes,2.0,5
+C2102,Male,58,Clothing,183.49,Standard,No,Yes,2.8,10
+C2103,Male,34,Sports,684.51,Next Day,Yes,No,3.6,20
+C2104,Male,40,Clothing,140.92,Express,Yes,No,4.4,5
+C2105,Male,30,Home,1115.56,Next Day,No,No,1.8,3
+C2106,Female,61,Home,538.24,Standard,No,Yes,1.7,5
+C2107,Male,25,Electronics,1578.87,Standard,No,Yes,1.0,2
+C2108,Male,40,Home,520.53,Express,Yes,No,3.5,33
+C2109,Male,32,Books,371.24,Next Day,Yes,No,4.6,13
+C2110,Non-binary,32,Clothing,270.52,Express,Yes,No,4.9,5
+C2111,Female,38,Sports,728.67,Standard,No,Yes,4.1,5
+C2112,Male,22,Home,702.3,Next Day,Yes,No,4.7,5
+C2113,Female,52,Sports,646.1,Express,No,No,1.7,3
+C2114,Female,47,Home,706.38,Next Day,Yes,Yes,5.0,45
+C2115,Male,60,Clothing,121.65,Express,Yes,No,4.4,28
+C2116,Female,19,Electronics,3038.33,Express,No,Yes,2.9,1
+C2117,Male,50,Home,235.12,Express,No,Yes,1.2,5
+C2118,Female,43,Home,348.0,Next Day,Yes,No,3.9,13
+C2119,Male,47,Home,608.96,Express,No,Yes,2.4,3
+C2120,Female,65,Home,807.53,Standard,No,No,4.1,1
+C2121,Male,45,Home,174.26,Standard,No,Yes,3.6,6
+C2122,Male,24,Sports,152.01,Express,No,Yes,3.0,4
+C2123,Male,29,Electronics,3413.87,Standard,No,Yes,1.4,9
+C2124,Male,25,Electronics,3394.35,Standard,No,Yes,2.0,6
+C2125,Male,53,Home,1086.4,Express,No,No,4.4,7
+C2126,Female,29,Sports,1067.83,Standard,No,Yes,2.2,10
+C2127,Male,16,Clothing,408.64,Next Day,Yes,No,3.8,38
+C2128,Male,25,Sports,1102.97,Standard,No,Yes,3.6,1
+C2129,Female,55,Clothing,247.65,Next Day,Yes,No,4.8,29
+C2130,Female,41,Electronics,1579.53,Express,No,Yes,1.9,10
+C2131,Female,49,Clothing,469.68,Standard,No,No,1.6,0
+C2132,Female,28,Clothing,242.19,Next Day,Yes,No,4.8,32
+C2133,Female,38,Electronics,1589.78,Express,No,No,1.2,10
+C2134,Male,55,Home,1147.63,Standard,No,Yes,4.4,0
+C2135,Male,24,Clothing,196.22,Next Day,Yes,Yes,4.5,6
+C2136,Male,67,Beauty,528.47,Standard,No,No,4.1,3
+C2137,Female,18,Electronics,1806.41,Standard,No,Yes,2.7,3
+C2138,Male,66,Books,436.93,Express,No,Yes,2.0,4
+C2139,Female,37,Clothing,417.46,Express,No,Yes,2.0,3
+C2140,Female,68,Home,293.77,Express,Yes,No,4.4,17
+C2141,Male,56,Books,1138.08,Express,Yes,No,3.8,11
+C2142,Male,34,Clothing,374.33,Standard,No,Yes,3.2,9
+C2143,Female,41,Electronics,331.44,Express,Yes,No,4.1,27
+C2144,Male,31,Home,845.41,Standard,No,No,2.9,9
+C2145,Female,32,Books,534.72,Standard,No,No,3.8,10
+C2146,Male,16,Clothing,118.39,Next Day,Yes,No,4.0,42
+C2147,Female,39,Clothing,121.32,Express,Yes,No,3.6,50
+C2148,Female,27,Electronics,1874.3,Express,No,Yes,3.9,6
+C2149,Female,25,Books,358.6,Standard,No,No,1.4,2
+C2150,Male,20,Electronics,2795.44,Standard,No,Yes,3.5,5
+C2151,Male,56,Clothing,218.93,Next Day,Yes,No,4.3,5
+C2152,Male,51,Sports,49.83,Standard,No,Yes,1.8,4
+C2153,Male,41,Electronics,766.84,Standard,No,Yes,3.7,4
+C2154,Male,31,Electronics,1451.54,Express,No,Yes,4.2,10
+C2155,Female,23,Home,694.46,Express,Yes,Yes,4.5,43
+C2156,Male,65,Home,1093.45,Standard,No,Yes,2.3,2
+C2157,Male,53,Home,167.21,Standard,No,No,1.0,3
+C2158,Female,39,Electronics,981.74,Express,No,Yes,3.0,8
+C2159,Female,27,Home,408.14,Standard,No,Yes,2.7,2
+C2160,Male,65,Sports,404.91,Express,Yes,No,3.7,29
+C2161,Male,55,Beauty,630.34,Express,No,Yes,3.8,9
+C2162,Female,45,Electronics,383.52,Express,Yes,No,3.9,29
+C2163,Female,32,Electronics,937.11,Express,Yes,Yes,4.1,32
+C2164,Female,50,Books,1169.97,Standard,Yes,No,3.6,46
+C2165,Female,47,Beauty,611.79,Express,Yes,No,4.8,33
+C2166,Female,40,Clothing,441.01,Express,No,Yes,2.3,3
+C2167,Male,43,Electronics,1533.52,Next Day,Yes,No,4.8,27
+C2168,Male,67,Home,471.17,Standard,No,Yes,1.5,2
+C2169,Female,23,Electronics,270.67,Express,Yes,No,4.9,6
+C2170,Male,59,Clothing,180.69,Standard,No,Yes,3.6,4
+C2171,Male,48,Clothing,139.21,Standard,No,Yes,1.3,5
+C2172,Male,45,Electronics,1253.04,Standard,No,Yes,4.5,8
+C2173,Female,36,Electronics,3347.95,Standard,No,Yes,1.1,5
+C2174,Female,44,Electronics,717.55,Next Day,Yes,No,4.4,21
+C2175,Male,21,Home,732.27,Express,Yes,No,5.0,16
+C2176,Female,26,Sports,277.24,Next Day,Yes,No,3.7,8
+C2177,Female,51,Home,534.11,Next Day,Yes,Yes,4.7,12
+C2178,Male,29,Electronics,523.35,Standard,No,Yes,1.1,8
+C2179,Male,51,Clothing,420.13,Standard,No,No,1.1,0
+C2180,Female,70,Home,954.38,Next Day,No,Yes,1.6,9
+C2181,Female,31,Books,67.82,Standard,No,Yes,4.2,2
+C2182,Male,31,Home,287.05,Express,No,No,1.3,7
+C2183,Male,23,Electronics,2167.64,Standard,No,No,1.0,0
+C2184,Female,33,Beauty,835.5,Standard,No,No,1.4,6
+C2185,Male,33,Beauty,742.66,Express,No,No,3.7,1
+C2186,Female,48,Clothing,115.22,Next Day,No,Yes,3.8,9
+C2187,Female,31,Electronics,579.33,Standard,No,Yes,2.1,0
+C2188,Non-binary,49,Clothing,396.47,Express,Yes,No,4.9,11
+C2189,Male,34,Electronics,757.03,Express,No,Yes,3.0,3
+C2190,Female,21,Books,168.61,Standard,No,Yes,2.9,5
+C2191,Female,22,Clothing,365.21,Next Day,No,Yes,2.1,5
+C2192,Male,40,Books,1149.68,Express,Yes,No,3.9,47
+C2193,Male,39,Clothing,315.37,Next Day,Yes,No,4.8,27
+C2194,Male,59,Clothing,131.21,Standard,No,No,2.3,7
+C2195,Male,18,Electronics,3316.14,Next Day,Yes,No,3.6,38
+C2196,Male,67,Beauty,115.35,Standard,Yes,No,3.6,14
+C2197,Female,20,Clothing,321.84,Express,Yes,No,4.6,23
+C2198,Female,31,Clothing,422.45,Express,No,Yes,2.5,5
+C2199,Female,41,Home,548.76,Next Day,Yes,No,4.1,32
+C2200,Male,24,Electronics,1688.46,Standard,No,No,2.4,1
+C2201,Male,24,Books,442.59,Standard,No,Yes,2.4,0
+C2202,Female,39,Home,1186.2,Next Day,Yes,No,4.8,45
+C2203,Male,39,Electronics,1242.82,Next Day,Yes,No,3.8,33
+C2204,Female,26,Sports,136.53,Express,No,No,1.5,0
+C2205,Prefer not to say,67,Beauty,472.68,Express,Yes,No,4.1,40
+C2206,Female,16,Clothing,135.66,Standard,No,No,3.0,10
+C2207,Male,19,Home,109.24,Next Day,Yes,No,4.4,41
+C2208,Male,69,Home,121.23,Next Day,Yes,No,3.9,21
+C2209,Female,21,Books,807.79,Next Day,Yes,Yes,3.8,45
+C2210,Female,42,Electronics,3220.5,Next Day,Yes,No,3.8,37
+C2211,Female,31,Electronics,2169.5,Express,No,No,2.8,0
+C2212,Male,26,Sports,767.93,Next Day,No,No,3.5,10
+C2213,Male,18,Clothing,497.15,Next Day,Yes,No,4.6,50
+C2214,Female,62,Beauty,154.26,Express,Yes,No,4.5,7
+C2215,Female,32,Books,307.56,Standard,No,Yes,3.8,6
+C2216,Female,54,Home,761.96,Standard,No,Yes,3.3,4
+C2217,Female,56,Beauty,889.45,Next Day,Yes,Yes,4.9,31
+C2218,Male,30,Clothing,346.55,Standard,No,Yes,4.2,0
+C2219,Female,67,Beauty,218.33,Standard,No,Yes,3.9,6
+C2220,Female,44,Clothing,405.73,Standard,Yes,No,3.5,49
+C2221,Female,27,Electronics,3415.65,Standard,No,No,1.7,5
+C2222,Female,25,Electronics,3019.62,Express,No,Yes,1.8,6
+C2223,Female,40,Clothing,218.99,Next Day,Yes,No,5.0,48
+C2224,Female,32,Electronics,553.17,Standard,No,Yes,3.6,0
+C2225,Male,57,Sports,121.94,Express,Yes,No,4.1,21
+C2226,Female,27,Books,200.99,Standard,No,Yes,2.7,3
+C2227,Male,43,Sports,84.35,Next Day,Yes,No,5.0,11
+C2228,Female,46,Home,90.24,Standard,Yes,No,4.6,40
+C2229,Female,62,Beauty,329.66,Standard,No,Yes,3.3,3
+C2230,Male,58,Clothing,139.29,Standard,No,No,2.8,9
+C2231,Male,22,Electronics,2115.88,Standard,No,Yes,3.6,7
+C2232,Female,30,Electronics,2117.9,Standard,No,No,3.5,7
+C2233,Male,36,Electronics,3479.21,Next Day,Yes,No,4.8,44
+C2234,Female,31,Clothing,453.12,Next Day,Yes,No,4.2,48
+C2235,Female,29,Electronics,655.45,Standard,No,Yes,2.4,2
+C2236,Male,42,Clothing,369.41,Express,No,No,2.6,5
+C2237,Female,70,Home,570.71,Standard,No,No,4.4,0
+C2238,Female,28,Electronics,256.64,Standard,Yes,No,4.3,6
+C2239,Female,61,Home,1161.91,Standard,No,Yes,1.8,10
+C2240,Male,37,Electronics,3166.12,Standard,No,Yes,2.5,10
+C2241,Female,34,Clothing,468.93,Express,No,Yes,1.3,8
+C2242,Male,42,Electronics,2023.78,Standard,No,Yes,4.3,4
+C2243,Female,24,Books,831.81,Standard,No,Yes,2.8,9
+C2244,Female,58,Beauty,953.46,Standard,No,No,2.3,1
+C2245,Male,69,Home,938.51,Next Day,Yes,No,4.4,40
+C2246,Female,65,Beauty,1121.59,Next Day,No,No,2.4,7
+C2247,Male,41,Books,651.77,Standard,No,Yes,4.5,6
+C2248,Male,42,Electronics,3365.07,Standard,No,Yes,3.0,8
+C2249,Female,23,Clothing,210.04,Next Day,Yes,No,3.6,21
+C2250,Male,23,Electronics,2321.69,Standard,No,No,2.1,7
+C2251,Female,49,Clothing,486.7,Standard,No,Yes,3.8,0
+C2252,Male,26,Books,1084.6,Standard,No,No,1.9,1
+C2253,Male,66,Beauty,851.02,Standard,No,No,2.2,7
+C2254,Male,45,Electronics,1612.17,Next Day,Yes,No,4.4,27
+C2255,Male,23,Electronics,3255.19,Standard,No,Yes,4.1,3
+C2256,Prefer not to say,24,Clothing,289.53,Standard,No,Yes,1.8,10
+C2257,Male,57,Sports,785.56,Standard,No,No,3.0,2
+C2258,Female,55,Clothing,116.65,Standard,No,No,3.8,3
+C2259,Male,38,Clothing,382.06,Next Day,Yes,No,4.5,38
+C2260,Female,29,Electronics,2337.92,Standard,No,No,1.1,4
+C2261,Male,39,Electronics,2497.29,Express,Yes,No,3.5,43
+C2262,Male,23,Electronics,2392.85,Standard,No,No,1.0,5
+C2263,Female,38,Clothing,278.46,Standard,No,Yes,3.5,1
+C2264,Male,18,Clothing,248.84,Standard,No,Yes,3.2,3
+C2265,Female,37,Electronics,3105.67,Standard,No,Yes,1.6,7
+C2266,Female,26,Electronics,571.28,Standard,No,Yes,4.5,7
+C2267,Female,45,Beauty,916.99,Standard,No,No,3.4,1
+C2268,Male,47,Clothing,396.9,Standard,No,Yes,3.6,4
+C2269,Female,61,Home,1033.56,Next Day,Yes,No,3.9,27
+C2270,Male,40,Electronics,1155.99,Next Day,Yes,Yes,5.0,31
+C2271,Male,25,Home,1175.25,Next Day,Yes,No,4.6,13
+C2272,Male,66,Books,558.82,Next Day,Yes,No,3.7,32
+C2273,Female,36,Books,329.53,Standard,No,Yes,2.0,1
+C2274,Female,39,Sports,1131.28,Express,Yes,No,3.7,6
+C2275,Female,18,Electronics,2287.2,Next Day,Yes,No,4.8,34
+C2276,Male,60,Clothing,418.08,Express,No,No,2.2,9
+C2277,Female,41,Electronics,3464.15,Express,Yes,No,4.5,5
+C2278,Male,22,Clothing,142.85,Express,Yes,No,4.2,16
+C2279,Female,18,Clothing,142.73,Standard,No,Yes,2.9,4
+C2280,Male,56,Beauty,414.54,Express,Yes,No,4.4,34
+C2281,Male,34,Electronics,2788.3,Next Day,Yes,No,5.0,17
+C2282,Non-binary,23,Home,932.82,Standard,No,No,4.4,10
+C2283,Female,39,Beauty,504.24,Express,Yes,No,3.5,45
+C2284,Female,44,Electronics,313.58,Express,No,Yes,3.3,0
+C2285,Male,39,Home,540.27,Express,No,No,1.2,0
+C2286,Female,41,Books,425.37,Standard,No,Yes,3.4,4
+C2287,Female,43,Clothing,250.25,Express,Yes,No,3.7,33
+C2288,Male,54,Beauty,334.22,Standard,No,Yes,3.6,8
+C2289,Female,36,Electronics,2128.93,Standard,No,Yes,2.4,9
+C2290,Male,61,Beauty,545.17,Standard,No,Yes,3.3,8
+C2291,Female,44,Home,1005.74,Express,Yes,No,4.0,10
+C2292,Female,30,Electronics,1327.99,Next Day,Yes,No,4.8,14
+C2293,Female,67,Home,370.48,Next Day,No,Yes,1.1,9
+C2294,Female,65,Sports,783.82,Standard,No,Yes,4.1,6
+C2295,Male,28,Clothing,480.66,Express,No,Yes,1.7,6
+C2296,Female,28,Clothing,299.16,Standard,No,Yes,4.4,7
+C2297,Male,65,Beauty,242.26,Express,No,Yes,2.1,1
+C2298,Female,44,Electronics,1614.97,Standard,No,Yes,1.9,0
+C2299,Female,55,Clothing,338.72,Standard,Yes,No,4.0,21
+C2300,Male,45,Clothing,265.14,Express,Yes,Yes,4.4,10
+C2301,Female,64,Beauty,451.19,Express,No,Yes,1.2,7
+C2302,Female,68,Books,815.77,Express,Yes,No,4.4,47
+C2303,Male,45,Beauty,332.81,Express,No,No,2.7,3
+C2304,Female,57,Home,99.59,Standard,No,Yes,4.2,3
+C2305,Female,21,Electronics,760.92,Next Day,Yes,No,4.4,21
+C2306,Female,27,Electronics,1220.83,Next Day,Yes,No,4.3,28
+C2307,Male,34,Sports,308.12,Express,Yes,No,4.8,14
+C2308,Male,31,Electronics,3067.52,Standard,No,Yes,1.9,1
+C2309,Female,24,Electronics,131.58,Standard,Yes,No,3.7,50
+C2310,Male,20,Clothing,443.98,Express,Yes,No,4.5,7
+C2311,Male,19,Electronics,1910.66,Next Day,Yes,No,4.9,46
+C2312,Female,25,Clothing,228.33,Next Day,Yes,No,4.0,29
+C2313,Female,52,Clothing,392.71,Next Day,Yes,No,3.9,36
+C2314,Male,64,Sports,689.31,Standard,No,Yes,2.5,9
+C2315,Female,22,Clothing,90.46,Standard,Yes,No,4.1,15
+C2316,Female,35,Electronics,1268.27,Next Day,Yes,No,4.3,44
+C2317,Prefer not to say,34,Clothing,387.59,Standard,No,Yes,3.3,4
+C2318,Male,28,Clothing,164.22,Express,Yes,No,4.1,50
+C2319,Male,32,Books,521.63,Express,Yes,No,4.2,5
+C2320,Female,18,Electronics,2675.62,Express,No,No,1.2,8
+C2321,Female,23,Sports,507.98,Next Day,Yes,No,4.9,38
+C2322,Female,36,Clothing,258.87,Standard,No,No,2.0,1
+C2323,Male,39,Electronics,2858.42,Standard,No,Yes,3.4,5
+C2324,Female,22,Electronics,3146.32,Standard,No,No,2.4,3
+C2325,Female,39,Electronics,117.24,Express,No,Yes,3.2,8
+C2326,Male,27,Beauty,610.56,Express,Yes,No,3.7,27
+C2327,Male,48,Clothing,233.85,Express,No,No,4.4,7
+C2328,Male,45,Books,815.04,Express,Yes,No,5.0,41
+C2329,Non-binary,20,Electronics,1462.98,Next Day,Yes,No,3.8,17
+C2330,Male,27,Electronics,3309.46,Standard,Yes,No,3.9,34
+C2331,Male,43,Beauty,967.52,Standard,Yes,No,4.4,40
+C2332,Male,31,Electronics,650.11,Express,No,Yes,3.8,2
+C2333,Male,29,Clothing,215.54,Express,Yes,No,3.7,41
+C2334,Male,44,Clothing,268.51,Standard,No,No,1.5,1
+C2335,Male,35,Beauty,1105.54,Standard,No,No,2.3,8
+C2336,Male,28,Clothing,190.5,Standard,No,No,2.2,2
+C2337,Female,38,Electronics,1717.99,Standard,No,Yes,2.4,3
+C2338,Male,30,Home,260.14,Standard,No,No,1.4,3
+C2339,Male,19,Electronics,2949.21,Standard,No,Yes,4.0,4
+C2340,Female,52,Beauty,266.78,Express,Yes,No,4.2,22
+C2341,Female,19,Clothing,397.04,Standard,No,Yes,3.2,7
+C2342,Male,51,Sports,809.37,Standard,Yes,No,4.4,23
+C2343,Non-binary,37,Electronics,1507.49,Standard,No,Yes,4.4,3
+C2344,Male,54,Clothing,154.49,Express,Yes,Yes,3.6,41
+C2345,Male,60,Beauty,1070.02,Next Day,No,No,3.9,9
+C2346,Male,24,Home,754.99,Express,Yes,No,5.0,21
+C2347,Male,47,Clothing,92.77,Express,No,No,3.0,8
+C2348,Male,61,Home,398.58,Express,No,Yes,1.3,7
+C2349,Male,31,Clothing,494.32,Next Day,Yes,No,3.8,44
+C2350,Female,41,Electronics,1687.68,Standard,No,Yes,2.7,6
+C2351,Non-binary,19,Clothing,81.65,Express,No,No,3.7,9
+C2352,Female,55,Books,359.4,Next Day,Yes,No,4.4,49
+C2353,Male,47,Books,1182.25,Standard,No,Yes,4.2,5
+C2354,Male,63,Books,333.4,Next Day,Yes,No,4.1,25
+C2355,Female,32,Beauty,936.24,Next Day,No,Yes,2.6,8
+C2356,Female,27,Electronics,2960.91,Standard,No,Yes,2.6,0
+C2357,Male,20,Electronics,171.64,Standard,No,No,2.0,4
+C2358,Female,23,Clothing,165.47,Standard,No,Yes,3.4,9
+C2359,Male,24,Electronics,573.94,Next Day,Yes,Yes,3.6,8
+C2360,Female,37,Books,358.47,Next Day,Yes,No,3.9,11
+C2361,Female,59,Books,68.47,Express,No,Yes,4.0,2
+C2362,Female,53,Beauty,1059.54,Express,No,Yes,2.2,1
+C2363,Male,37,Home,200.62,Standard,No,Yes,3.8,7
+C2364,Male,57,Sports,1198.61,Standard,No,Yes,3.1,0
+C2365,Male,33,Electronics,909.84,Express,No,Yes,1.7,7
+C2366,Male,38,Electronics,2498.67,Next Day,Yes,No,4.0,41
+C2367,Female,32,Electronics,1403.06,Express,No,Yes,1.2,4
+C2368,Male,42,Electronics,2209.62,Express,No,Yes,1.2,0
+C2369,Male,21,Sports,611.31,Standard,No,No,1.6,1
+C2370,Female,46,Clothing,418.82,Standard,No,No,1.3,10
+C2371,Male,46,Books,456.84,Standard,No,Yes,2.0,5
+C2372,Male,54,Sports,628.01,Standard,No,Yes,2.5,9
+C2373,Female,55,Beauty,145.73,Express,Yes,No,4.0,17
+C2374,Male,59,Home,702.84,Next Day,Yes,No,4.5,30
+C2375,Male,35,Electronics,455.11,Standard,No,Yes,1.2,10
+C2376,Male,62,Home,380.28,Express,Yes,No,5.0,14
+C2377,Female,36,Electronics,635.83,Express,Yes,No,4.1,43
+C2378,Male,41,Clothing,364.72,Standard,No,Yes,1.3,4
+C2379,Male,22,Electronics,1711.52,Express,Yes,No,4.5,46
+C2380,Male,35,Electronics,487.84,Standard,No,Yes,4.1,1
+C2381,Female,24,Clothing,54.93,Next Day,Yes,No,3.7,46
+C2382,Male,37,Beauty,487.87,Standard,No,Yes,2.9,4
+C2383,Female,51,Clothing,283.75,Standard,No,Yes,4.5,4
+C2384,Male,59,Books,1069.32,Express,No,No,4.5,9
+C2385,Male,39,Electronics,768.79,Next Day,Yes,No,4.3,41
+C2386,Female,39,Home,969.4,Express,No,Yes,3.4,0
+C2387,Male,42,Home,898.64,Express,No,Yes,1.3,4
+C2388,Female,47,Home,591.13,Next Day,Yes,No,4.5,28
+C2389,Female,29,Electronics,3169.51,Next Day,Yes,No,3.9,25
+C2390,Male,17,Clothing,205.97,Next Day,Yes,No,3.8,36
+C2391,Female,25,Clothing,94.67,Express,No,Yes,3.8,0
+C2392,Male,54,Home,794.83,Express,No,No,3.4,10
+C2393,Male,65,Home,477.21,Standard,No,No,1.3,9
+C2394,Male,27,Clothing,335.29,Standard,No,Yes,1.1,3
+C2395,Female,57,Home,11.94,Express,Yes,Yes,5.0,48
+C2396,Male,31,Electronics,2961.54,Next Day,Yes,No,3.9,44
+C2397,Male,35,Sports,186.52,Express,Yes,No,3.5,40
+C2398,Male,43,Electronics,600.27,Express,Yes,Yes,4.1,11
+C2399,Male,46,Beauty,584.09,Express,No,Yes,2.7,10
+C2400,Female,68,Books,924.68,Express,No,Yes,1.1,8
+C2401,Prefer not to say,43,Sports,662.39,Express,No,No,3.6,1
+C2402,Female,57,Books,16.97,Next Day,Yes,Yes,4.5,15
+C2403,Male,48,Sports,41.27,Express,No,Yes,3.7,3
+C2404,Male,22,Home,266.42,Next Day,Yes,No,4.1,26
+C2405,Male,66,Books,578.09,Standard,No,No,4.3,10
+C2406,Female,43,Electronics,1435.87,Standard,No,Yes,2.3,4
+C2407,Male,30,Clothing,130.86,Express,Yes,No,4.2,40
+C2408,Female,36,Beauty,1158.7,Next Day,No,Yes,1.4,0
+C2409,Female,18,Beauty,725.87,Standard,No,No,2.8,5
+C2410,Female,31,Electronics,1517.56,Next Day,No,No,4.2,1
+C2411,Male,29,Beauty,643.82,Express,Yes,No,3.7,26
+C2412,Female,29,Home,183.03,Standard,No,Yes,1.2,6
+C2413,Female,59,Books,519.42,Standard,No,Yes,1.4,5
+C2414,Male,65,Sports,102.75,Next Day,No,Yes,3.0,1
+C2415,Female,19,Clothing,107.6,Express,No,Yes,4.2,4
+C2416,Female,18,Electronics,763.42,Express,Yes,No,4.6,31
+C2417,Male,55,Home,841.69,Standard,No,Yes,1.1,4
+C2418,Male,49,Clothing,56.09,Standard,No,No,2.9,1
+C2419,Female,40,Beauty,213.17,Standard,No,No,4.0,8
+C2420,Female,46,Home,745.54,Next Day,Yes,No,4.3,48
+C2421,Female,62,Home,969.78,Next Day,Yes,No,4.8,24
+C2422,Female,46,Home,216.07,Standard,No,Yes,1.0,3
+C2423,Male,59,Beauty,489.19,Standard,No,No,1.0,0
+C2424,Female,19,Electronics,2659.31,Express,Yes,No,4.3,42
+C2425,Female,48,Beauty,1138.16,Express,No,Yes,2.5,2
+C2426,Female,42,Clothing,41.42,Standard,No,Yes,3.3,6
+C2427,Male,42,Electronics,1171.82,Express,Yes,No,4.0,7
+C2428,Male,22,Beauty,645.98,Standard,No,Yes,1.1,1
+C2429,Female,48,Clothing,344.16,Express,Yes,No,3.7,21
+C2430,Female,70,Sports,1179.24,Next Day,Yes,No,3.8,14
+C2431,Female,50,Clothing,314.89,Next Day,Yes,Yes,4.7,24
+C2432,Male,39,Clothing,164.76,Standard,No,No,3.3,6
+C2433,Female,39,Clothing,162.66,Next Day,Yes,No,4.7,15
+C2434,Male,52,Home,981.34,Standard,No,Yes,1.8,8
+C2435,Male,32,Beauty,487.28,Express,No,Yes,4.0,10
+C2436,Male,70,Beauty,1003.64,Next Day,Yes,No,4.3,21
+C2437,Male,40,Electronics,1533.83,Express,No,No,1.4,10
+C2438,Prefer not to say,36,Clothing,487.91,Next Day,Yes,Yes,4.6,23
+C2439,Female,22,Clothing,39.02,Standard,No,Yes,2.7,1
+C2440,Female,38,Books,53.26,Standard,Yes,No,3.6,17
+C2441,Female,30,Clothing,124.26,Next Day,Yes,No,4.2,30
+C2442,Male,35,Electronics,2232.15,Standard,No,Yes,3.4,8
+C2443,Male,65,Home,1105.79,Next Day,Yes,No,3.8,31
+C2444,Male,53,Books,906.34,Next Day,Yes,No,3.5,12
+C2445,Female,40,Electronics,2120.95,Standard,No,Yes,3.8,7
+C2446,Male,25,Beauty,318.49,Express,Yes,No,4.3,14
+C2447,Male,22,Electronics,406.21,Standard,No,Yes,2.7,9
+C2448,Female,23,Clothing,312.17,Standard,No,Yes,2.4,2
+C2449,Female,49,Clothing,159.82,Standard,No,Yes,2.7,6
+C2450,Female,23,Electronics,1810.07,Standard,No,Yes,1.5,7
+C2451,Male,28,Clothing,268.34,Standard,No,Yes,3.3,6
+C2452,Male,22,Clothing,347.4,Express,Yes,No,4.3,34
+C2453,Female,33,Clothing,166.15,Express,Yes,No,3.8,23
+C2454,Male,56,Clothing,151.76,Next Day,Yes,No,4.5,10
+C2455,Female,41,Home,580.5,Express,No,Yes,2.2,2
+C2456,Male,44,Clothing,86.14,Standard,No,Yes,1.2,10
+C2457,Female,38,Electronics,2282.94,Standard,No,No,3.0,5
+C2458,Male,34,Electronics,680.91,Standard,No,Yes,3.8,0
+C2459,Male,61,Sports,869.44,Next Day,Yes,No,4.4,22
+C2460,Male,66,Home,1044.58,Standard,No,Yes,4.1,9
+C2461,Female,31,Electronics,1111.82,Express,Yes,No,3.8,41
+C2462,Female,28,Clothing,82.28,Standard,No,Yes,4.2,10
+C2463,Male,66,Home,368.27,Standard,No,No,1.7,10
+C2464,Male,49,Clothing,78.79,Express,No,Yes,3.8,5
+C2465,Male,33,Home,116.59,Express,No,No,3.6,4
+C2466,Male,34,Electronics,1753.47,Standard,No,Yes,2.7,3
+C2467,Male,28,Electronics,2070.92,Express,No,No,1.5,8
+C2468,Female,19,Clothing,429.06,Standard,No,Yes,1.3,10
+C2469,Male,32,Home,547.13,Next Day,Yes,No,4.4,6
+C2470,Female,44,Electronics,1734.06,Standard,No,Yes,1.4,9
+C2471,Male,44,Clothing,28.3,Next Day,Yes,No,3.7,21
+C2472,Male,28,Electronics,2769.19,Standard,No,Yes,3.6,0
+C2473,Male,38,Sports,1034.92,Express,Yes,No,4.9,49
+C2474,Male,19,Sports,787.63,Standard,No,Yes,3.1,7
+C2475,Male,20,Electronics,2648.04,Next Day,Yes,No,4.1,15
+C2476,Female,26,Beauty,458.79,Next Day,Yes,No,4.3,17
+C2477,Male,44,Books,1159.84,Express,Yes,No,4.7,11
+C2478,Female,44,Electronics,3058.87,Express,Yes,No,4.7,48
+C2479,Female,54,Home,628.71,Standard,No,No,1.8,1
+C2480,Female,36,Beauty,372.9,Next Day,Yes,No,4.4,31
+C2481,Female,24,Electronics,2566.87,Next Day,Yes,No,4.7,25
+C2482,Female,68,Home,725.97,Standard,No,Yes,3.2,1
+C2483,Male,42,Beauty,1168.49,Express,Yes,No,4.7,49
+C2484,Male,61,Beauty,583.03,Next Day,Yes,No,4.9,19
+C2485,Male,31,Beauty,1146.18,Next Day,Yes,No,4.7,32
+C2486,Male,37,Electronics,3353.81,Standard,Yes,No,3.9,9
+C2487,Female,19,Clothing,167.03,Next Day,Yes,No,4.1,31
+C2488,Female,29,Clothing,189.97,Express,No,Yes,2.8,6
+C2489,Male,63,Home,950.13,Standard,No,Yes,1.2,8
+C2490,Female,26,Electronics,2153.82,Next Day,Yes,No,3.5,8
+C2491,Female,18,Electronics,3408.09,Express,Yes,No,3.6,17
+C2492,Female,59,Clothing,356.08,Express,Yes,Yes,4.0,23
+C2493,Male,28,Clothing,156.23,Express,Yes,No,4.1,50
+C2494,Male,25,Books,651.09,Standard,No,Yes,1.5,6
+C2495,Male,29,Clothing,123.69,Standard,Yes,No,3.8,12
+C2496,Male,21,Clothing,70.3,Standard,No,Yes,3.5,2
+C2497,Male,33,Electronics,3424.37,Next Day,Yes,No,4.7,28
+C2498,Female,22,Clothing,276.28,Express,Yes,No,4.5,12
+C2499,Male,43,Electronics,1192.36,Next Day,Yes,No,4.9,43
+C2500,Male,23,Electronics,1559.17,Next Day,No,Yes,2.0,0
